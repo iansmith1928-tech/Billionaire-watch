@@ -11,39 +11,40 @@
 <body>
 <header>
   <div class="eyebrow">PUBLIC INFORMATION MONITOR</div>
-  <h1> B<em>W</em> &nbsp; Billionaire Watch</h1>
-  <p>Verified reporting. Clear sources. No speculation.</p>
+  <h1>B<em>W</em> &nbsp; Billionaire Watch</h1>
+  <p>Public reporting. Clear sources. No speculation.</p>
 </header>
 <main>
   <section class="status">
-    <div><span class="dot"></span><strong>Monitoring dashboard</strong></div>
-    <small>Prototype · Not connected to a live news feed</small>
+    <div><span class="dot"></span><strong>News monitor</strong></div>
+    <small id="feed-status">Connecting to the headline feed…</small>
   </section>
   <section class="controls">
     <label for="filter">Show reports</label>
     <select id="filter">
-      <option value="all">All categories</option>
-      <option value="bunkers">Bunker construction</option>
-      <option value="preparedness">Emergency preparedness</option>
-      <option value="infrastructure">Resilient infrastructure</option>
+      <option value="all">All topics</option>
+      <option value="general">Billionaire news</option>
+      <option value="wealth">Wealth</option>
+      <option value="influence">Political influence</option>
+      <option value="technology">Technology</option>
     </select>
   </section>
   <section class="notice">
-    <strong>How alerts work</strong>
-    <p>Only public reports with identifiable sources should become alerts. This prototype does not track private movements, private addresses or security locations.</p>
+    <strong>Important</strong>
+    <p>These are public news headlines collected from Google News RSS. A headline is not proof that a claim is true. Check the original article before drawing conclusions. This app does not track private movements, private addresses or security locations.</p>
   </section>
   <section>
-    <div class="section-head"><h2>Latest reports</h2><span class="tag">DEMO CONTENT</span></div>
-    <div id="reports" class="reports"></div>
+    <div class="section-head"><h2>Latest reports</h2><span class="tag" id="feed-tag">LOADING</span></div>
+    <div id="reports" class="reports" aria-live="polite"><p>Loading public headlines…</p></div>
   </section>
   <section class="notify">
     <h2>Notifications</h2>
-    <p>Allow notifications and send a test alert to check that your phone is set up correctly.</p>
+    <p>Allow notifications and send a test alert to check that your phone is set up correctly. Automatic news alerts are not connected yet.</p>
     <button id="enable">Enable notifications</button>
     <button id="test" class="secondary" disabled>Send test notification</button>
     <p id="permission" class="small">Notification permission has not been requested.</p>
   </section>
-  <footer>Evidence first · Reports must be independently checked before alerts are sent.</footer>
+  <footer>Evidence first · Headlines are not independently verified.</footer>
 </main>
 <script src="app.js"></script>
 </body>
