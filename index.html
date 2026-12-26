@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Billionaire Watch</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="eyebrow">PUBLIC INFORMATION MONITOR</div>
+  <h1> B<em>W</em> &nbsp; Billionaire Watch</h1>
+  <p>Verified reporting. Clear sources. No speculation.</p>
+</header>
+<main>
+  <section class="status">
+    <div><span class="dot"></span><strong>Monitoring dashboard</strong></div>
+    <small>Prototype · Not connected to a live news feed</small>
+  </section>
+  <section class="controls">
+    <label for="filter">Show reports</label>
+    <select id="filter">
+      <option value="all">All categories</option>
+      <option value="bunkers">Bunker construction</option>
+      <option value="preparedness">Emergency preparedness</option>
+      <option value="infrastructure">Resilient infrastructure</option>
+    </select>
+  </section>
+  <section class="notice">
+    <strong>How alerts work</strong>
+    <p>Only public reports with identifiable sources should become alerts. This prototype does not track private movements, private addresses or security locations.</p>
+  </section>
+  <section>
+    <div class="section-head"><h2>Latest reports</h2><span class="tag">DEMO CONTENT</span></div>
+    <div id="reports" class="reports"></div>
+  </section>
+  <section class="notify">
+    <h2>Notifications</h2>
+    <p>Allow notifications and send a test alert to check that your phone is set up correctly.</p>
+    <button id="enable">Enable notifications</button>
+    <button id="test" class="secondary" disabled>Send test notification</button>
+    <p id="permission" class="small">Notification permission has not been requested.</p>
+  </section>
+  <footer>Evidence first · Reports must be independently checked before alerts are sent.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

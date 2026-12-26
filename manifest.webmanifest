@@ -1,0 +1,10 @@
+{
+  "name": "Billionaire Watch",
+  "short_name": "BW Watch",
+  "description": "A public-information dashboard for verified reporting.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "icons": []
+}

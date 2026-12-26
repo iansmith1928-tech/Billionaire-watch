@@ -1,0 +1,3 @@
+self.addEventListener("install",event=>event.waitUntil(caches.open("bw-v1").then(cache=>cache.addAll(["./","./index.html","./styles.css","./app.js","./manifest.webmanifest"]))));
+self.addEventListener("fetch",event=>{if(event.request.method==="GET")event.respondWith(caches.match(event.request).then(hit=>hit||fetch(event.request)));});
+self.addEventListener("notificationclick",event=>{event.notification.close();event.waitUntil(clients.openWindow("./"));});
