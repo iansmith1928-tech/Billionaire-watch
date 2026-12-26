@@ -1,35 +1,109 @@
-const demoReports = [
- {type:"bunkers",label:"Bunker construction",title:"Example: publicly reported shelter project",summary:"A placeholder showing how a sourced report will appear. No current event is being asserted.",date:"DEMO ONLY",source:"Source link will appear here after verification."},
- {type:"preparedness",label:"Emergency preparedness",title:"Example: executive discusses disaster readiness",summary:"A placeholder for an attributable public interview, filing or official statement.",date:"DEMO ONLY",source:"Source link will appear here after verification."},
- {type:"infrastructure",label:"Resilient infrastructure",title:"Example: investment in resilient infrastructure",summary:"A placeholder for documented investment in continuity, backup power or disaster resilience.",date:"DEMO ONLY",source:"Source link will appear here after verification."}
-];
 const reports = document.getElementById("reports");
-function render(){
- const f=document.getElementById("filter").value;
- reports.innerHTML="";
- demoReports.filter(r=>f==="all"||r.type===f).forEach(r=>{
-  const el=document.createElement("article");el.className="report";
-  el.innerHTML=`<span class="kind">${r.label}</span><h3>${r.title}</h3><p>${r.summary}</p><div class="meta">${r.date} · ${r.source}</div>`;
-  reports.appendChild(el);
- });
+const filter = document.getElementById("filter");
+const feedStatus = document.getElementById("feed-status");
+const feedTag = document.getElementById("feed-tag");
+let articles = [];
+
+function formatDate(value) {
+  if (!value) return "Date not supplied";
+  const parsed = new Date(value);
+  return Number.isNaN(parsed.getTime()) ? value : parsed.toLocaleString();
 }
-document.getElementById("filter").addEventListener("change",render);render();
-const enable=document.getElementById("enable"),test=document.getElementById("test"),permission=document.getElementById("permission");
-function updatePermission(){
- if(!("Notification" in window)){permission.textContent="This browser does not support notifications.";return;}
- permission.textContent="Notification permission: "+Notification.permission;
- test.disabled=Notification.permission!=="granted";
+
+function render() {
+  const selected = filter.value;
+  reports.replaceChildren();
+  const visible = articles.filter(article => selected === "all" || article.category === selected);
+
+  if (!visible.length) {
+    const message = document.createElement("p");
+    message.textContent = articles.length ? "No headlines in this topic yet." : "No headlines are available yet. The next scheduled check runs automatically.";
+    reports.appendChild(message);
+    return;
+  }
+
+  visible.forEach(article => {
+    const card = document.createElement("article");
+    card.className = "report";
+
+    const kind = document.createElement("span");
+    kind.className = "kind";
+    kind.textContent = article.topic || "Public news";
+
+    const title = document.createElement("h3");
+    title.textContent = article.title || "Untitled report";
+
+    const meta = document.createElement("div");
+    meta.className = "meta";
+    meta.textContent = formatDate(article.published);
+
+    const link = document.createElement("a");
+    link.href = article.link;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = "Read original article";
+
+    card.append(kind, title, meta, link);
+    reports.appendChild(card);
+  });
 }
-enable.addEventListener("click",async()=>{
- if(!("Notification" in window)){permission.textContent="Notifications are not supported in this browser.";return;}
- const result=await Notification.requestPermission();updatePermission();
- if(result==="granted") permission.textContent="Notifications enabled. Use the test button to check your phone.";
+
+async function loadHeadlines() {
+  try {
+    const response = await fetch("./news.json?updated=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) throw new Error("News feed not published yet");
+    const data = await response.json();
+    articles = Array.isArray(data.articles) ? data.articles : [];
+    render();
+    feedTag.textContent = "PUBLIC HEADLINES";
+    feedStatus.textContent = data.updated ? "Feed updated " + formatDate(data.updated) : "Feed connected";
+  } catch (error) {
+    articles = [];
+    render();
+    feedTag.textContent = "FEED PENDING";
+    feedStatus.textContent = "Waiting for the first published headline file";
+  }
+}
+
+filter.addEventListener("change", render);
+loadHeadlines();
+
+const enable = document.getElementById("enable");
+const test = document.getElementById("test");
+const permission = document.getElementById("permission");
+
+function updatePermission() {
+  if (!("Notification" in window)) {
+    permission.textContent = "This browser does not support notifications.";
+    return;
+  }
+  permission.textContent = "Notification permission: " + Notification.permission;
+  test.disabled = Notification.permission !== "granted";
+}
+
+enable.addEventListener("click", async () => {
+  if (!("Notification" in window)) {
+    permission.textContent = "Notifications are not supported in this browser.";
+    return;
+  }
+  const result = await Notification.requestPermission();
+  updatePermission();
+  if (result === "granted") permission.textContent = "Notifications enabled. The test button checks your phone; automatic news alerts are a later step.";
 });
-test.addEventListener("click",()=>{
- if(Notification.permission==="granted"){
-  if("serviceWorker" in navigator){navigator.serviceWorker.ready.then(reg=>reg.showNotification("Billionaire Watch",{body:"Test alert: notifications are working. This is not a news alert.",icon:"icons/icon-192.png"}));}
-  else new Notification("Billionaire Watch",{body:"Test alert: notifications are working."});
- }
+
+test.addEventListener("click", () => {
+  if (Notification.permission === "granted") {
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.ready.then(registration => registration.showNotification("Billionaire Watch", {
+        body: "Test alert: notifications are working. This is not a news alert."
+      }));
+    } else {
+      new Notification("Billionaire Watch", { body: "Test alert: notifications are working." });
+    }
+  }
 });
-if("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+}
 updatePermission();
