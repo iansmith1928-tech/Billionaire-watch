@@ -25,24 +25,19 @@ function render() {
   visible.forEach(article => {
     const card = document.createElement("article");
     card.className = "report";
-
     const kind = document.createElement("span");
     kind.className = "kind";
     kind.textContent = article.topic || "Public news";
-
     const title = document.createElement("h3");
     title.textContent = article.title || "Untitled report";
-
     const meta = document.createElement("div");
     meta.className = "meta";
     meta.textContent = formatDate(article.published);
-
     const link = document.createElement("a");
     link.href = article.link;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = "Read original article";
-
     card.append(kind, title, meta, link);
     reports.appendChild(card);
   });
@@ -75,6 +70,7 @@ const permission = document.getElementById("permission");
 function updatePermission() {
   if (!("Notification" in window)) {
     permission.textContent = "This browser does not support notifications.";
+    test.disabled = true;
     return;
   }
   permission.textContent = "Notification permission: " + Notification.permission;
@@ -86,24 +82,47 @@ enable.addEventListener("click", async () => {
     permission.textContent = "Notifications are not supported in this browser.";
     return;
   }
-  const result = await Notification.requestPermission();
-  updatePermission();
-  if (result === "granted") permission.textContent = "Notifications enabled. The test button checks your phone; automatic news alerts are a later step.";
+  try {
+    const result = await Notification.requestPermission();
+    updatePermission();
+    if (result === "granted") permission.textContent = "Notifications enabled. You can now send a test alert.";
+  } catch (error) {
+    permission.textContent = "Could not request permission: " + (error.message || error.name);
+  }
 });
 
-test.addEventListener("click", () => {
-  if (Notification.permission === "granted") {
+test.addEventListener("click", async () => {
+  if (!("Notification" in window) || Notification.permission !== "granted") {
+    updatePermission();
+    return;
+  }
+  test.disabled = true;
+  permission.textContent = "Sending test notification…";
+  try {
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.ready.then(registration => registration.showNotification("Billionaire Watch", {
+      const registration = await navigator.serviceWorker.register("./sw.js");
+      await navigator.serviceWorker.ready;
+      await registration.showNotification("Billionaire Watch", {
         body: "Test alert: notifications are working. This is not a news alert."
-      }));
+      });
     } else {
-      new Notification("Billionaire Watch", { body: "Test alert: notifications are working." });
+      new Notification("Billionaire Watch", {
+        body: "Test alert: notifications are working. This is not a news alert."
+      });
     }
+    permission.textContent = "Test alert sent. Check your phone's notification shade.";
+  } catch (error) {
+    permission.textContent = "Test alert failed: " + (error.message || error.name || "Unknown error");
+  } finally {
+    test.disabled = Notification.permission !== "granted";
   }
 });
 
 if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(error => {
+      permission.textContent = "Service worker setup failed: " + (error.message || error.name);
+    });
+  });
 }
 updatePermission();
