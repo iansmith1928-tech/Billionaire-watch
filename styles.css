@@ -11,3 +11,5 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 .picture-card{touch-action:manipulation}
 
 .back-to-top{text-align:right;margin:18px 0 28px;font-size:13px}.back-to-top a{display:inline-block;padding:8px 12px;border:1px solid #40536c;border-radius:20px;text-decoration:none;color:#bdc9d7}.back-to-top a:hover,.back-to-top a:focus-visible{border-color:#d9ad63;color:#f1c77e;outline:2px solid #d9ad63;outline-offset:2px}
+
+.floating-top{position:fixed;right:16px;bottom:18px;z-index:1000;display:block;padding:11px 16px;background:#d9ad63;color:#17202c;border:2px solid #f1c77e;border-radius:24px;text-decoration:none;font-size:14px;font-weight:800;box-shadow:0 4px 16px rgba(0,0,0,.45)}.floating-top:focus-visible,.floating-top:hover{background:#f1c77e;outline:2px solid #fff;outline-offset:2px}
