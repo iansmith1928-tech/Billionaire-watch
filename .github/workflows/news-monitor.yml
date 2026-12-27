@@ -156,14 +156,65 @@ jobs:
           with open("property.json", "w", encoding="utf-8") as file:
               json.dump(property_output, file, ensure_ascii=False, indent=2)
 
-          print("Saved", len(articles), "news headlines and", len(jet_articles), "public aviation reports and public disclosure reports")
+
+          # Collect broad public-information indicators. These are news-coverage signals,
+          # not intelligence, live movement tracking, or a prediction of danger.
+          signal_topics = [
+              ("Emergency announcements", "government emergency warning announcement worldwide"),
+              ("Evacuation and civil defence", "civil defence evacuation preparedness public announcement"),
+              ("Airspace and aviation disruption", "major airspace closure aviation disruption NOTAM"),
+              ("Critical infrastructure", "major critical infrastructure disruption power communications transport"),
+              ("Official travel and safety advisories", "government travel safety advisory international security")
+          ]
+          signal_articles = []
+          signal_seen = set()
+          signal_groups = []
+
+          for label, topic in signal_topics:
+              query = urllib.parse.quote(topic)
+              url = "https://news.google.com/rss/search?q=" + query + "&hl=en-GB&gl=GB&ceid=GB:en"
+              group_items = []
+              try:
+                  request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                  with urllib.request.urlopen(request, timeout=20) as response:
+                      root = ET.fromstring(response.read())
+                  for item in root.findall(".//item")[:6]:
+                      title = item.findtext("title", "").strip()
+                      link = item.findtext("link", "").strip()
+                      published = item.findtext("pubDate", "").strip()
+                      if not title or not link or link in signal_seen:
+                          continue
+                      signal_seen.add(link)
+                      source = item.findtext("source", "").strip()
+                      record = {"topic": label, "title": title, "link": link, "published": published, "source": source}
+                      signal_articles.append(record)
+                      group_items.append(record)
+              except Exception as error:
+                  print("Global signal feed error for", label, ":", error)
+              if group_items:
+                  signal_groups.append({
+                      "label": label,
+                      "headline": str(len(group_items)) + " recent public reports found",
+                      "articles": group_items
+                  })
+
+          global_output = {
+              "updated": datetime.now(timezone.utc).isoformat(),
+              "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
+              "groups": signal_groups,
+              "articles": signal_articles
+          }
+          with open("global-watch.json", "w", encoding="utf-8") as file:
+              json.dump(global_output, file, ensure_ascii=False, indent=2)
+
+          print("Saved", len(articles), "news headlines and", len(jet_articles), "public aviation reports and public disclosure reports and global public signals")
           PY
 
       - name: Publish headlines to the repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json jets.json property.json
+          git add news.json jets.json property.json global-watch.json
           if git diff --cached --quiet; then
             echo "No headline changes to publish."
           else
