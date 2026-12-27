@@ -1,4 +1,7 @@
 const reports = document.getElementById("reports");
+const jetReports = document.getElementById("jet-reports");
+const jetTag = document.getElementById("jet-tag");
+const jetStatus = document.getElementById("jet-status");
 const filter = document.getElementById("filter");
 const feedStatus = document.getElementById("feed-status");
 const feedTag = document.getElementById("feed-tag");
@@ -60,8 +63,48 @@ async function loadHeadlines() {
   }
 }
 
+async function loadJetReports() {
+  try {
+    const response = await fetch("./jets.json?updated=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) throw new Error("Aviation report feed is not published yet");
+    const data = await response.json();
+    const items = Array.isArray(data.articles) ? data.articles : [];
+    jetReports.replaceChildren();
+    if (!items.length) {
+      jetReports.textContent = "No public aviation reports found in the latest check.";
+    } else {
+      items.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "report";
+        const kind = document.createElement("span");
+        kind.className = "kind";
+        kind.textContent = "Public aviation reporting";
+        const title = document.createElement("h3");
+        title.textContent = item.title || "Untitled report";
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        meta.textContent = formatDate(item.published) + (item.source ? " · " + item.source : "");
+        const link = document.createElement("a");
+        link.href = item.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Read original report";
+        card.append(kind, title, meta, link);
+        jetReports.appendChild(card);
+      });
+    }
+    jetTag.textContent = "PUBLIC REPORTS";
+    jetStatus.textContent = data.updated ? "Aviation feed checked " + formatDate(data.updated) : "Aviation feed connected";
+  } catch (error) {
+    jetTag.textContent = "FEED PENDING";
+    jetReports.textContent = "Public aviation reports will appear after the next scheduled feed check.";
+    jetStatus.textContent = error.message || "Aviation feed unavailable";
+  }
+}
+
 filter.addEventListener("change", render);
 loadHeadlines();
+loadJetReports();
 
 const enable = document.getElementById("enable");
 const test = document.getElementById("test");
