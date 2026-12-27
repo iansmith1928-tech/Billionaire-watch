@@ -150,6 +150,54 @@ async function loadPropertyReports() {
 }
 
 
+
+const globalSummary = document.getElementById("global-summary");
+const globalTag = document.getElementById("global-tag");
+const globalStatus = document.getElementById("global-status");
+
+async function loadGlobalMonitor() {
+  try {
+    const response = await fetch("./global-watch.json?updated=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) throw new Error("Global public-signal feed is not published yet");
+    const data = await response.json();
+    const groups = Array.isArray(data.groups) ? data.groups : [];
+    globalSummary.replaceChildren();
+    if (!groups.length) {
+      globalSummary.textContent = "No matching public signal headlines were found in the latest check.";
+    } else {
+      groups.forEach(group => {
+        const card = document.createElement("article");
+        card.className = "report";
+        const kind = document.createElement("span");
+        kind.className = "kind";
+        kind.textContent = group.label + " · " + (group.articles || []).length + " reports";
+        const title = document.createElement("h3");
+        title.textContent = group.headline || "Public reports collected";
+        const detail = document.createElement("p");
+        detail.textContent = (group.articles || []).slice(0, 3).map(item => item.title).join(" · ");
+        const link = document.createElement("a");
+        const first = (group.articles || [])[0];
+        if (first && first.link) {
+          link.href = first.link;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "Read a supporting report";
+          card.append(kind, title, detail, link);
+        } else {
+          card.append(kind, title, detail);
+        }
+        globalSummary.appendChild(card);
+      });
+    }
+    globalTag.textContent = groups.length ? groups.length + " SIGNAL GROUPS" : "NO MATCHES";
+    globalStatus.textContent = data.updated ? "Public signal feed checked " + formatDate(data.updated) + ". Coverage is not a threat score." : "Public signal feed connected.";
+  } catch (error) {
+    globalTag.textContent = "FEED PENDING";
+    globalSummary.textContent = "Public global signals will appear after the next scheduled feed check.";
+    globalStatus.textContent = error.message || "Global signal feed unavailable";
+  }
+}
+
 async function loadAircraftRegister() {
   try {
     const response = await fetch("./aircraft.json?updated=" + Date.now(), { cache: "no-store" });
@@ -191,6 +239,7 @@ filter.addEventListener("change", render);
 loadHeadlines();
 loadJetReports();
 loadPropertyReports();
+loadGlobalMonitor();
 loadAircraftRegister();
 checkAviationAlerts(false);
 window.setInterval(() => checkAviationAlerts(true), 15 * 60 * 1000);
@@ -218,6 +267,7 @@ function classifyPublicAlert(item, source) {
   const aircraftTerms = /aircraft|private jet|jet ownership|plane|gulfstream|bombardier|boeing|airbus|pilatus/;
   const ownershipTerms = /ownership|owns|owned|owner|acquire|acquired|purchase|purchased|buys|bought|register|registration/;
 
+  if (source === "global") return { key: "global", label: "GLOBAL PUBLIC SIGNALS" };
   if (source === "property" && propertyTerms.test(text) && purchaseTerms.test(text)) {
     return { key: "property", label: "PROPERTY NEWS" };
   }
@@ -232,15 +282,17 @@ function classifyPublicAlert(item, source) {
 
 async function checkAviationAlerts(isBackgroundCheck = false) {
   try {
-    const [jetsResponse, propertyResponse] = await Promise.all([
+    const [jetsResponse, propertyResponse, globalResponse] = await Promise.all([
       fetch("./jets.json?alertcheck=" + Date.now(), { cache: "no-store" }),
-      fetch("./property.json?alertcheck=" + Date.now(), { cache: "no-store" })
+      fetch("./property.json?alertcheck=" + Date.now(), { cache: "no-store" }),
+      fetch("./global-watch.json?alertcheck=" + Date.now(), { cache: "no-store" })
     ]);
-    if (!jetsResponse.ok || !propertyResponse.ok) return;
-    const [jetsData, propertyData] = await Promise.all([jetsResponse.json(), propertyResponse.json()]);
+    if (!jetsResponse.ok || !propertyResponse.ok || !globalResponse.ok) return;
+    const [jetsData, propertyData, globalData] = await Promise.all([jetsResponse.json(), propertyResponse.json(), globalResponse.json()]);
     const items = [
       ...(Array.isArray(jetsData.articles) ? jetsData.articles : []).map(item => ({ ...item, alertSource: "jets" })),
-      ...(Array.isArray(propertyData.articles) ? propertyData.articles : []).map(item => ({ ...item, alertSource: "property" }))
+      ...(Array.isArray(propertyData.articles) ? propertyData.articles : []).map(item => ({ ...item, alertSource: "property" })),
+      ...(Array.isArray(globalData.articles) ? globalData.articles : []).map(item => ({ ...item, alertSource: "global" }))
     ];
     const seen = getSeenAviationLinks();
     const currentLinks = items.map(item => item.link).filter(Boolean);
