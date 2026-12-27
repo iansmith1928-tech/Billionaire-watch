@@ -111,7 +111,52 @@ jobs:
           with open("jets.json", "w", encoding="utf-8") as file:
               json.dump(jet_output, file, ensure_ascii=False, indent=2)
 
-          print("Saved", len(articles), "news headlines and", len(jet_articles), "public aviation reports")
+
+          property_topics = [
+              "billionaire property ownership public records",
+              "billionaire mansion property disclosure",
+              "billionaire estate planning permission public records",
+              "billionaire private aircraft ownership disclosure",
+              "billionaire aviation emissions private jets"
+          ]
+          property_articles = []
+          property_seen = set()
+
+          for topic in property_topics:
+              query = urllib.parse.quote(topic)
+              url = "https://news.google.com/rss/search?q=" + query + "&hl=en-GB&gl=GB&ceid=GB:en"
+              try:
+                  request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                  with urllib.request.urlopen(request, timeout=20) as response:
+                      root = ET.fromstring(response.read())
+
+                  for item in root.findall(".//item")[:5]:
+                      title = item.findtext("title", "").strip()
+                      link = item.findtext("link", "").strip()
+                      published = item.findtext("pubDate", "").strip()
+                      if not title or not link or link in property_seen:
+                          continue
+                      property_seen.add(link)
+                      source = item.findtext("source", "").strip()
+                      property_articles.append({
+                          "topic": topic,
+                          "title": title,
+                          "link": link,
+                          "published": published,
+                          "source": source
+                      })
+              except Exception as error:
+                  print("Property/disclosure feed error for", topic, ":", error)
+
+          property_output = {
+              "updated": datetime.now(timezone.utc).isoformat(),
+              "notice": "Historical public reporting and disclosures only. No live arrival-to-property matching or private location data.",
+              "articles": property_articles
+          }
+          with open("property.json", "w", encoding="utf-8") as file:
+              json.dump(property_output, file, ensure_ascii=False, indent=2)
+
+          print("Saved", len(articles), "news headlines and", len(jet_articles), "public aviation reports and public disclosure reports")
           PY
 
       - name: Publish headlines to the repository
