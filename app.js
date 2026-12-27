@@ -16,6 +16,22 @@ function formatDate(value) {
   return Number.isNaN(parsed.getTime()) ? value : parsed.toLocaleString();
 }
 
+function feedFreshness(value, isReference = false) {
+  if (!value) return { label: "Update time not supplied", state: "unknown", detail: "" };
+  const timestamp = new Date(value).getTime();
+  if (Number.isNaN(timestamp)) return { label: "Update time not supplied", state: "unknown", detail: "" };
+  const ageHours = Math.max(0, (Date.now() - timestamp) / 3600000);
+  const ageLabel = ageHours < 1
+    ? Math.max(1, Math.round(ageHours * 60)) + " min ago"
+    : ageHours < 48
+      ? Math.floor(ageHours) + " hr ago"
+      : Math.floor(ageHours / 24) + " days ago";
+  if (isReference) return { label: "Reference updated " + ageLabel, state: "reference", detail: formatDate(value) };
+  if (ageHours <= 8) return { label: "Fresh · " + ageLabel, state: "fresh", detail: formatDate(value) };
+  if (ageHours <= 14) return { label: "Update due · " + ageLabel, state: "due", detail: formatDate(value) };
+  return { label: "Older feed · " + ageLabel, state: "stale", detail: formatDate(value) };
+}
+
 function render() {
   const selected = filter.value;
   reports.replaceChildren();
@@ -89,15 +105,27 @@ async function loadBiggerPicture() {
     count.textContent = result.ok ? String(result.count) : "—";
     const detail = document.createElement("p");
     detail.textContent = result.ok
-      ? (result.updated ? "Feed updated " + formatDate(result.updated) : "Feed available; update time not supplied")
+      ? (result.updated ? "Last checked " + formatDate(result.updated) : "Feed available; update time not supplied")
       : "Waiting for this public data feed";
-    card.append(heading, count, detail);
+    const freshness = document.createElement("span");
+    freshness.className = "freshness";
+    if (result.ok) {
+      const status = feedFreshness(result.updated, result.file === "aircraft.json");
+      freshness.classList.add("freshness-" + status.state);
+      freshness.textContent = status.label;
+    } else {
+      freshness.classList.add("freshness-unknown");
+      freshness.textContent = "Unavailable";
+    }
+    card.append(heading, count, detail, freshness);
     pictureSummary.appendChild(card);
   });
   const available = results.filter(item => item.ok).length;
   const total = results.reduce((sum, item) => sum + (item.ok ? item.count : 0), 0);
   pictureTag.textContent = available + " OF " + feeds.length + " FEEDS";
-  pictureStatus.textContent = total + " entries across " + available + " available feeds. Counts show feed contents, not importance, risk or connections.";
+  const scheduled = results.filter(item => item.ok && item.file !== "aircraft.json");
+  const freshCount = scheduled.filter(item => item.updated && (Date.now() - new Date(item.updated).getTime()) <= 8 * 3600000).length;
+  pictureStatus.textContent = total + " entries across " + available + " available feeds. " + freshCount + " of 4 scheduled feeds updated within 8 hours. Counts show feed contents, not importance, risk or connections.";
 }
 
 async function loadHeadlines() {
