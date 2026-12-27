@@ -207,6 +207,13 @@ jobs:
           with open("global-watch.json", "w", encoding="utf-8") as file:
               json.dump(global_output, file, ensure_ascii=False, indent=2)
 
+          system_status = {
+              "last_successful_feed_build": datetime.now(timezone.utc).isoformat(),
+              "description": "Time the scheduled public-feed collection completed successfully."
+          }
+          with open("system-status.json", "w", encoding="utf-8") as file:
+              json.dump(system_status, file, ensure_ascii=False, indent=2)
+
           print("Saved", len(articles), "news headlines and", len(jet_articles), "public aviation reports and public disclosure reports and global public signals")
           PY
 
@@ -214,7 +221,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json jets.json property.json global-watch.json
+          git add news.json jets.json property.json global-watch.json system-status.json
           if git diff --cached --quiet; then
             echo "No headline changes to publish."
           else
