@@ -18,6 +18,7 @@
   <section class="bigger-picture">
     <div class="section-head"><h2>The Bigger Picture</h2><span class="tag" id="picture-tag">PUBLIC OVERVIEW</span></div>
     <p>A joined-up overview of the latest public reporting across news, aviation, property disclosures and global events.</p>
+    <p class="small">Tap any category below to jump straight to its section.</p>
     <div id="picture-summary" class="picture-grid" aria-live="polite"><p>Building the public-information overview…</p></div>
     <div class="notice"><strong>What the overview can and cannot tell us</strong><p>It brings separate public feeds into one place. Similar timing or multiple headlines do not establish a connection, cause or threat. Each report must be checked against its original source; no prediction or intelligence assessment is made.</p></div>
     <p id="picture-status" class="small">Checking the latest available public feeds…</p>
@@ -41,7 +42,7 @@
     <strong>Important</strong>
     <p>These are public news headlines collected from Google News RSS. A headline is not proof that a claim is true. Check the original article before drawing conclusions. This app does not track private movements, private addresses or security locations.</p>
   </section>
-  <section>
+  <section id="reports-section">
     <div class="section-head"><h2>Latest reports</h2><span class="tag" id="feed-tag">LOADING</span></div>
     <div id="reports" class="reports" aria-live="polite"><p>Loading public headlines…</p></div>
   </section>
@@ -55,7 +56,7 @@
     <p class="small">A record for material corrections, clarifications and withdrawn items, added when identified and checked.</p>
     <div id="corrections-list" class="reports" aria-live="polite"><p>Checking the correction register…</p></div>
   </section>
-  <section class="jet-watch">
+  <section class="jet-watch" id="jet-watch">
     <div class="section-head"><h2>Billionaire Jet Watch — Global</h2><span class="tag" id="jet-tag">AVIATION REPORTS</span></div>
     <p class="jet-intro">A worldwide watch on public reporting about billionaire-linked private aircraft, ownership disclosures and aviation activity.</p>
     <div class="notice">
@@ -66,7 +67,7 @@
     <div id="jet-reports" class="reports" aria-live="polite"><p>Loading public aviation reports…</p></div>
     <p id="jet-status" class="small">Checking the public aviation news feed…</p>
   </section>
-  <section class="property-aviation">
+  <section class="property-aviation" id="property-aviation">
     <div class="section-head"><h2>Property &amp; Aviation Monitor</h2><span class="tag" id="property-tag">PUBLIC DISCLOSURES</span></div>
     <p>Historical and published reporting about publicly disclosed property ownership, property records, aircraft ownership and aviation issues.</p>
     <div class="notice">
@@ -76,7 +77,7 @@
     <div id="property-reports" class="reports" aria-live="polite"><p>Loading public property and aviation reports…</p></div>
     <p id="property-status" class="small">Checking public disclosure reports…</p>
   </section>
-  <section class="global-monitor">
+  <section class="global-monitor" id="global-monitor">
     <div class="section-head"><h2>Global Unusual Activity Monitor</h2><span class="tag" id="global-tag">PUBLIC SIGNALS</span></div>
     <p>Tracks public reporting about major emergency announcements, airspace disruption, civil-defence guidance and critical infrastructure events.</p>
     <div class="notice">
@@ -86,7 +87,7 @@
     <div id="global-summary" class="reports" aria-live="polite"><p>Loading public global signals…</p></div>
     <p id="global-status" class="small">Checking public global information sources…</p>
   </section>
-  <section class="aircraft-register">
+  <section class="aircraft-register" id="aircraft-register">
     <div class="section-head"><h2>Billionaire Aircraft Register</h2><span class="tag" id="aircraft-tag">PUBLIC SOURCES</span></div>
     <p>A reference list of aircraft publicly associated with billionaires. Ownership status is described carefully because aircraft may be held by companies, trusts or operators.</p>
     <div class="notice"><strong>Evidence guide</strong><p>“Documented company link” means an official record or government document links the person to an owning or controlling entity. “Reported association” means reputable reporting identifies an aircraft, but direct personal ownership is not established here. Neither label tells us who is aboard.</p></div>
@@ -102,6 +103,6 @@
   </section>
   <footer>Evidence first · Headlines are not independently verified.</footer>
 </main>
-<script src="app.js?v=20261227-5"></script>
+<script src="app.js?v=20261227-6"></script>
 </body>
 </html>
