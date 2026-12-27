@@ -199,7 +199,7 @@ const enable = document.getElementById("enable");
 const test = document.getElementById("test");
 const permission = document.getElementById("permission");
 let aviationAlertBaselineReady = false;
-const aviationSeenKey = "bw-aviation-seen-links";
+const aviationSeenKey = "bw-alert-seen-links-v2";
 
 function getSeenAviationLinks() {
   try { return new Set(JSON.parse(localStorage.getItem(aviationSeenKey) || "[]")); }
@@ -207,16 +207,41 @@ function getSeenAviationLinks() {
 }
 
 function saveSeenAviationLinks(links) {
-  try { localStorage.setItem(aviationSeenKey, JSON.stringify([...links].slice(-300))); }
-  catch (error) { console.warn("Could not save aviation alert history", error); }
+  try { localStorage.setItem(aviationSeenKey, JSON.stringify([...links].slice(-500))); }
+  catch (error) { console.warn("Could not save alert history", error); }
+}
+
+function classifyPublicAlert(item, source) {
+  const text = ((item.topic || "") + " " + (item.title || "")).toLowerCase();
+  const propertyTerms = /property|estate|mansion|home|real estate|land purchase|planning permission/;
+  const purchaseTerms = /buy|buys|bought|purchase|purchases|purchased|acquire|acquires|acquired|sale|sells|sold/;
+  const aircraftTerms = /aircraft|private jet|jet ownership|plane|gulfstream|bombardier|boeing|airbus|pilatus/;
+  const ownershipTerms = /ownership|owns|owned|owner|acquire|acquired|purchase|purchased|buys|bought|register|registration/;
+
+  if (source === "property" && propertyTerms.test(text) && purchaseTerms.test(text)) {
+    return { key: "property", label: "PROPERTY NEWS" };
+  }
+  if (aircraftTerms.test(text) && ownershipTerms.test(text)) {
+    return { key: "ownership", label: "AIRCRAFT OWNERSHIP" };
+  }
+  if (source === "property" && propertyTerms.test(text)) {
+    return { key: "property", label: "PROPERTY & OWNERSHIP DISCLOSURE" };
+  }
+  return { key: "aviation", label: "AVIATION NEWS" };
 }
 
 async function checkAviationAlerts(isBackgroundCheck = false) {
   try {
-    const response = await fetch("./jets.json?alertcheck=" + Date.now(), { cache: "no-store" });
-    if (!response.ok) return;
-    const data = await response.json();
-    const items = Array.isArray(data.articles) ? data.articles : [];
+    const [jetsResponse, propertyResponse] = await Promise.all([
+      fetch("./jets.json?alertcheck=" + Date.now(), { cache: "no-store" }),
+      fetch("./property.json?alertcheck=" + Date.now(), { cache: "no-store" })
+    ]);
+    if (!jetsResponse.ok || !propertyResponse.ok) return;
+    const [jetsData, propertyData] = await Promise.all([jetsResponse.json(), propertyResponse.json()]);
+    const items = [
+      ...(Array.isArray(jetsData.articles) ? jetsData.articles : []).map(item => ({ ...item, alertSource: "jets" })),
+      ...(Array.isArray(propertyData.articles) ? propertyData.articles : []).map(item => ({ ...item, alertSource: "property" }))
+    ];
     const seen = getSeenAviationLinks();
     const currentLinks = items.map(item => item.link).filter(Boolean);
     if (!aviationAlertBaselineReady) {
@@ -229,15 +254,29 @@ async function checkAviationAlerts(isBackgroundCheck = false) {
     currentLinks.forEach(link => seen.add(link));
     saveSeenAviationLinks(seen);
     if (!isBackgroundCheck || !fresh.length || !("Notification" in window) || Notification.permission !== "granted") return;
-    const registration = await navigator.serviceWorker.ready;
-    await registration.showNotification("Billionaire Watch — Aviation update", {
-      body: fresh.length === 1 ? (fresh[0].title || "A new public aviation report is available.") : fresh.length + " new public aviation reports are available.",
-      tag: "bw-aviation-news",
-      data: { url: "./" }
+
+    const groups = new Map();
+    fresh.forEach(item => {
+      const category = classifyPublicAlert(item, item.alertSource);
+      if (!groups.has(category.key)) groups.set(category.key, { ...category, items: [] });
+      groups.get(category.key).items.push(item);
     });
-    permission.textContent = fresh.length + " new public aviation report(s) found. Alert sent.";
+
+    const registration = await navigator.serviceWorker.ready;
+    for (const group of groups.values()) {
+      const firstTitle = group.items[0].title || "A new public report is available.";
+      const body = group.items.length === 1
+        ? firstTitle
+        : group.items.length + " new reports. Latest: " + firstTitle;
+      await registration.showNotification("Billionaire Watch — " + group.label, {
+        body,
+        tag: "bw-" + group.key + "-news",
+        data: { url: "./" }
+      });
+    }
+    permission.textContent = fresh.length + " new public report(s) found across " + groups.size + " alert categor" + (groups.size === 1 ? "y." : "ies.");
   } catch (error) {
-    console.warn("Aviation alert check failed", error);
+    console.warn("Public alert check failed", error);
   }
 }
 
