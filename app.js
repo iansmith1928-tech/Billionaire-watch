@@ -102,9 +102,54 @@ async function loadJetReports() {
   }
 }
 
+
+const propertyReports = document.getElementById("property-reports");
+const propertyTag = document.getElementById("property-tag");
+const propertyStatus = document.getElementById("property-status");
+
+async function loadPropertyReports() {
+  try {
+    const response = await fetch("./property.json?updated=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) throw new Error("Public disclosure feed is not published yet");
+    const data = await response.json();
+    const items = Array.isArray(data.articles) ? data.articles : [];
+    propertyReports.replaceChildren();
+    if (!items.length) {
+      propertyReports.textContent = "No matching public disclosure reports found in the latest check.";
+    } else {
+      items.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "report";
+        const kind = document.createElement("span");
+        kind.className = "kind";
+        kind.textContent = item.topic || "Public disclosure";
+        const title = document.createElement("h3");
+        title.textContent = item.title || "Untitled report";
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        meta.textContent = formatDate(item.published) + (item.source ? " · " + item.source : "");
+        const link = document.createElement("a");
+        link.href = item.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Read original report";
+        card.append(kind, title, meta, link);
+        propertyReports.appendChild(card);
+      });
+    }
+    propertyTag.textContent = "PUBLIC DISCLOSURES";
+    propertyStatus.textContent = data.updated ? "Disclosure feed checked " + formatDate(data.updated) : "Disclosure feed connected";
+  } catch (error) {
+    propertyTag.textContent = "FEED PENDING";
+    propertyReports.textContent = "Public property and aviation disclosure reports will appear after the next scheduled feed check.";
+    propertyStatus.textContent = error.message || "Disclosure feed unavailable";
+  }
+}
+
 filter.addEventListener("change", render);
 loadHeadlines();
 loadJetReports();
+loadPropertyReports();
 
 const enable = document.getElementById("enable");
 const test = document.getElementById("test");
