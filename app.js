@@ -49,6 +49,52 @@ function render() {
   });
 }
 
+
+const pictureSummary = document.getElementById("picture-summary");
+const pictureTag = document.getElementById("picture-tag");
+const pictureStatus = document.getElementById("picture-status");
+
+async function loadBiggerPicture() {
+  const feeds = [
+    { file: "news.json", label: "Latest public news", field: "articles" },
+    { file: "jets.json", label: "Public aviation reports", field: "articles" },
+    { file: "property.json", label: "Property & aviation disclosures", field: "articles" },
+    { file: "global-watch.json", label: "Global public signals", field: "articles" },
+    { file: "aircraft.json", label: "Aircraft register references", field: "aircraft" }
+  ];
+  pictureSummary.replaceChildren();
+  const results = await Promise.all(feeds.map(async feed => {
+    try {
+      const response = await fetch("./" + feed.file + "?overview=" + Date.now(), { cache: "no-store" });
+      if (!response.ok) throw new Error("not published");
+      const data = await response.json();
+      const items = Array.isArray(data[feed.field]) ? data[feed.field] : [];
+      return { ...feed, count: items.length, updated: data.updated || null, ok: true };
+    } catch {
+      return { ...feed, count: 0, updated: null, ok: false };
+    }
+  }));
+  results.forEach(result => {
+    const card = document.createElement("article");
+    card.className = "picture-card";
+    const heading = document.createElement("h3");
+    heading.textContent = result.label;
+    const count = document.createElement("strong");
+    count.className = "picture-count";
+    count.textContent = result.ok ? String(result.count) : "—";
+    const detail = document.createElement("p");
+    detail.textContent = result.ok
+      ? (result.updated ? "Feed updated " + formatDate(result.updated) : "Feed available; update time not supplied")
+      : "Waiting for this public data feed";
+    card.append(heading, count, detail);
+    pictureSummary.appendChild(card);
+  });
+  const available = results.filter(item => item.ok).length;
+  const total = results.reduce((sum, item) => sum + (item.ok ? item.count : 0), 0);
+  pictureTag.textContent = available + " OF " + feeds.length + " FEEDS";
+  pictureStatus.textContent = total + " entries across " + available + " available feeds. Counts show feed contents, not importance, risk or connections.";
+}
+
 async function loadHeadlines() {
   try {
     const response = await fetch("./news.json?updated=" + Date.now(), { cache: "no-store" });
@@ -236,6 +282,7 @@ async function loadAircraftRegister() {
 }
 
 filter.addEventListener("change", render);
+loadBiggerPicture();
 loadHeadlines();
 loadJetReports();
 loadPropertyReports();
