@@ -3,6 +3,9 @@ const jetReports = document.getElementById("jet-reports");
 const jetTag = document.getElementById("jet-tag");
 const jetStatus = document.getElementById("jet-status");
 const filter = document.getElementById("filter");
+const aircraftList = document.getElementById("aircraft-register-list");
+const aircraftTag = document.getElementById("aircraft-tag");
+const aircraftStatus = document.getElementById("aircraft-status");
 const feedStatus = document.getElementById("feed-status");
 const feedTag = document.getElementById("feed-tag");
 let articles = [];
@@ -146,10 +149,49 @@ async function loadPropertyReports() {
   }
 }
 
+
+async function loadAircraftRegister() {
+  try {
+    const response = await fetch("./aircraft.json?updated=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) throw new Error("Aircraft register is not published yet");
+    const data = await response.json();
+    const items = Array.isArray(data.aircraft) ? data.aircraft : [];
+    aircraftList.replaceChildren();
+    items.forEach(item => {
+      const card = document.createElement("article");
+      card.className = "report";
+      const kind = document.createElement("span");
+      kind.className = "kind";
+      kind.textContent = item.evidence || "Evidence status not stated";
+      const title = document.createElement("h3");
+      title.textContent = item.person || "Unspecified individual";
+      const detail = document.createElement("p");
+      detail.textContent = [item.aircraft, item.relationship].filter(Boolean).join(" · ");
+      const note = document.createElement("p");
+      note.className = "small";
+      note.textContent = item.note || "";
+      const link = document.createElement("a");
+      link.href = item.source;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "View supporting source";
+      card.append(kind, title, detail, note, link);
+      aircraftList.appendChild(card);
+    });
+    aircraftTag.textContent = "REFERENCE LIST";
+    aircraftStatus.textContent = "Register reviewed " + formatDate(data.updated) + ". Entries are not live location information.";
+  } catch (error) {
+    aircraftTag.textContent = "REGISTER PENDING";
+    aircraftList.textContent = "The aircraft register will appear when its data file is published.";
+    aircraftStatus.textContent = error.message || "Aircraft register unavailable";
+  }
+}
+
 filter.addEventListener("change", render);
 loadHeadlines();
 loadJetReports();
 loadPropertyReports();
+loadAircraftRegister();
 
 const enable = document.getElementById("enable");
 const test = document.getElementById("test");
