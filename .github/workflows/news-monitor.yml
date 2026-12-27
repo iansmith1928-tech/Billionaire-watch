@@ -68,14 +68,57 @@ jobs:
           with open("news.json", "w", encoding="utf-8") as file:
               json.dump(output, file, ensure_ascii=False, indent=2)
 
-          print("Saved", len(articles), "public headlines to news.json")
+          jet_topics = [
+              "billionaire private jet aircraft",
+              "billionaire private jet flight tracking",
+              "billionaire aircraft ownership disclosure",
+              "private jet billionaire aviation emissions"
+          ]
+          jet_articles = []
+          jet_seen = set()
+
+          for topic in jet_topics:
+              query = urllib.parse.quote(topic)
+              url = "https://news.google.com/rss/search?q=" + query + "&hl=en-GB&gl=GB&ceid=GB:en"
+              try:
+                  request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                  with urllib.request.urlopen(request, timeout=20) as response:
+                      root = ET.fromstring(response.read())
+
+                  for item in root.findall(".//item")[:6]:
+                      title = item.findtext("title", "").strip()
+                      link = item.findtext("link", "").strip()
+                      published = item.findtext("pubDate", "").strip()
+                      if not title or not link or link in jet_seen:
+                          continue
+                      jet_seen.add(link)
+                      source = item.findtext("source", "").strip()
+                      jet_articles.append({
+                          "topic": topic,
+                          "title": title,
+                          "link": link,
+                          "published": published,
+                          "source": source
+                      })
+              except Exception as error:
+                  print("Aviation feed error for", topic, ":", error)
+
+          jet_output = {
+              "updated": datetime.now(timezone.utc).isoformat(),
+              "notice": "Public aviation news only. No inference that a person is aboard an aircraft.",
+              "articles": jet_articles
+          }
+          with open("jets.json", "w", encoding="utf-8") as file:
+              json.dump(jet_output, file, ensure_ascii=False, indent=2)
+
+          print("Saved", len(articles), "news headlines and", len(jet_articles), "public aviation reports")
           PY
 
       - name: Publish headlines to the repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json
+          git add news.json jets.json
           if git diff --cached --quiet; then
             echo "No headline changes to publish."
           else
