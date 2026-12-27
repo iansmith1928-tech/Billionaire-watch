@@ -1,0 +1,458 @@
+{
+  "updated": "2026-12-27T12:12:04.983264+00:00",
+  "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
+  "groups": [
+    {
+      "label": "Emergency announcements",
+      "headline": "6 recent public reports found",
+      "articles": [
+        {
+          "topic": "Emergency announcements",
+          "title": "UK steps up support for global efforts to prepare for El Niño following devastating extreme weather - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMi1IdDBaUHlXZlZlLTg0Zmp4Q2pMNFhhVVdBZmU0ekN0LWVwTEdXRDFIT3JqSVBGejQtX2E3X2VRTG5BSVhPTi10QndsQTRBT3JhZkh0d1VYZFlIMk5VYzI1ZUJ1RTNRYXV1OEc3aDYwaWNlY3VUUVBNX29OTHlJdnRKNkRVMnI4YWdCQlJ1ZXBhd1NNN3A3YXRQczNXaUFoX1NCNWVHQnhGckdYMTAzbVBBSnAyYk1MZlpKM1FQUGhjd2pfelBSVzNnbTdhSXM?oc=5",
+          "published": "Mon, 14 Sep 2026 07:00:00 GMT",
+          "source": "GOV.UK"
+        },
+        {
+          "topic": "Emergency announcements",
+          "title": "Prepare for supply chain disruption from cyber or climate emergencies, Streeting warns - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14cERCNmZUcnBWbGcwSUozRlpTc0VGazlHV2ZHMm4wMFYzTGYxZHVOTk1yUHZWM2NCZElsZHU1T1AxUDhuMWNHbE5pdWg3RVZmQmc3LXIyM0o1WHhIU1E?oc=5",
+          "published": "Thu, 22 Oct 2026 07:00:00 GMT",
+          "source": "BBC"
+        },
+        {
+          "topic": "Emergency announcements",
+          "title": "How to prepare for an emergency: What households in different countries stock up on - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hd21uT0FBT0ZZMzhZaDhkR1BZa1kzZVh5WWc0QUF6bEpUTVBtbi1HaWo2OHpfUVIySWJIQnhDbG5LNU9iRUl5aUdrRlozdFpqcEFkT0p1SURFUm8?oc=5",
+          "published": "Sat, 31 Oct 2026 07:00:00 GMT",
+          "source": "BBC"
+        },
+        {
+          "topic": "Emergency announcements",
+          "title": "UK tells public to keep three days' emergency supplies at home - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVmRBVlhXaFdmTFBac29hb2o0NWNXRlJsYWRNYUJKeWtPLWN1c3FqcVh6RWhsemJPeFFzZThhM0dUWnNRTVFoWlNxemgtcGVfTnNBYy1vNlF1aEc0QU44Zy1KdVhiNGstRFFOU0JqVk1XMzFrQ1RTcUJvNmcwYVo5RUI1bkZBTFFDUERMYlRLdXh0VFU1Z0p0UlRySjk2QkxhX2Mya3NPaEw5TFR2b0o0T0VpWlRJRjJZTUE?oc=5",
+          "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "topic": "Emergency announcements",
+          "title": "You can go your own way: US diverges from world on emergency preparedness - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzdzcXR0SkxnNkpMQ1hZcHJNY2FSakZ2cjNTZUN5Uzk2N1lLNW1aSWJxemJwMURiaG9XYU8tZjFlZEM1UXE3Q1JibjlxQVdSVWpPbUx3cFB5Q2hvRk9SNm4zWmlxU3FZMm92YXBCOFRPY2JnVGZSUW0zVEJWdTRLaC01R19QZFo2Q1E?oc=5",
+          "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+          "source": "The Guardian"
+        },
+        {
+          "topic": "Emergency announcements",
+          "title": "UK households urged to prepare for emergencies and ‘attacks’. Here’s what to buy - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTEzbk1jQWp3Ymh5dUJyZU9qN1VlZUdKY0pXM29qS0Y1TmN5Z1pKT1VqUGMtWnhQdmtzLU9qclFtNURwU0Qyc0lIbXdzRUFEZlltUU16OXFSbWtvT2ItRElqUW5oQ2YwbXczc3B5ei1ib3d3NGhfbklpQTM3MXhjdHdaTU5Na290ampONlVVNVlwaWRCOV9WUmpfYWh6VVBySnJVcXBMUDI3QjRFTklGY09rbw?oc=5",
+          "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "source": "The Independent"
+        }
+      ]
+    },
+    {
+      "label": "Evacuation and civil defence",
+      "headline": "6 recent public reports found",
+      "articles": [
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "source": "European Civil Protection and Humanitarian Aid Operations"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
+          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "source": "European Civil Protection and Humanitarian Aid Operations"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
+          "published": "Fri, 30 Oct 2026 15:55:49 GMT",
+          "source": "EU Perspectives"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
+          "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+          "source": "DIPR Nagaland"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "𝗙𝗶𝗿𝗲 𝗦𝘁𝗮𝗿𝘁𝘀 𝗪𝗵𝗲𝗻 𝗔𝘁𝘁𝗲𝗻𝘁𝗶𝗼𝗻 𝗦𝘁𝗼𝗽𝘀 | 𝗕𝗲𝘄𝗮𝗿𝗲 𝗼𝗳 𝗨𝗻𝗮𝘁𝘁𝗲𝗻𝗱𝗲𝗱 𝗖𝗼𝗼𝗸𝗶𝗻𝗴 \n\nMeet the Flamions! These mischievous flame-like characters are here to show how a little distraction in the kitchen can lead to a fire. \n\nUnattended cooking is one of the top three causes of residential fires in Singapore. Stay fire-safe by observing the fire safety tips in the video. \n\nThis video is also available in other languages:\nChinese: https://youtu.be/dNXIaqzdsoA\nMalay: https://youtu.be/gzotMybQbek\nTamil: https://youtu.be/atce5DR0BY8\nHokkien: https://youtu.be/2Fjwqt-csBs\nCantonese: https://youtu.be/ySKT1ClnFC4\n\nRemember, fire safety is our collective responsibility. Let’s keep our homes and loved ones safe. - Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
+          "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+          "source": "Facebook"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "Several exercises on Gotland - Krisinformation.se",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWk5vdUQ5eHdlZERnSjlSOE5UUjczV2lmZTJNTG1RYnVfM1NlQXA1MVVkR2gtUTcwa2J1ZVF3RGV6VmhDMkJjSzRkMnhrYlRDc1lrTU1UaXduSExzbVJJNmFFam5yalNUTjlFNjJVVlJZSlAtSkFYOXJCNkV2eGdMZQ?oc=5",
+          "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+          "source": "Krisinformation.se"
+        }
+      ]
+    },
+    {
+      "label": "Airspace and aviation disruption",
+      "headline": "6 recent public reports found",
+      "articles": [
+        {
+          "topic": "Airspace and aviation disruption",
+          "title": "SpaceX Starship Launches: Major Airspace Disruption – International Ops 2026 - OpsGroup",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVZlRLWUpzNFFXNmpIX2Y4ci1sZENCck5EVm9DM0ZLNl9ydGw4Ym1MRWFrTU9CSGlVb0c1VS1yNE85dVRHMmpJZ2xlZ3JHUXAwVTI0YzBWVGxvU0pBZndKUDN5OW1hZlZIMF9CWi1hQzdfUGZGUHFBRjZiY2J0em8?oc=5",
+          "published": "Tue, 18 Aug 2026 07:00:00 GMT",
+          "source": "OpsGroup"
+        },
+        {
+          "topic": "Airspace and aviation disruption",
+          "title": "UPDATED: Middle East airspace closures ground major airlines and disrupt flights worldwide - Airline Ratings",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYU95dGh3VHV6UDh3TFg1bjJ3UnlNMlYtSkNSbk9QZHMwckVnMWxGcXpVNHR6QXlSR1FYanZpZy0xNWRZOWszWlZ4ZkxkU3hHd0RtN2VPTEk4eHcycTROem1DSmJTVl84X0t2Y3o5bkRtdndyLVlIYm56TGNsVlhlcmlGRkNTT3FXbEdHZy1YUDF6R2RCdjhDQVdYLUl4U0tLWVk5ZTdsb1QtUXVHQ3IwNmtuUEpnTW50TDBVU09ZNld6cHBUaldTMDlUaERwNF9jOUVjbQ?oc=5",
+          "published": "Mon, 02 Mar 2026 08:00:00 GMT",
+          "source": "Airline Ratings"
+        },
+        {
+          "topic": "Airspace and aviation disruption",
+          "title": "Riyadh airport closure extended as airlines suspend flights - ITIJ",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTDF4Vm5xbVpVVldLbTdjLTVKUGs2NHpBTDFncG8wS2VOWlJ4ckZHdjg2Y0VVVndaUG9xSTFyb25FT1JxZzU2bThObDNGTV81UU1pVDU0Z2F6NXBoZVdzbm1tMUIxSXBrSmRJSU1vUnAzT0NfVmdNUmh1M3BQZHN5cGVUYXpEYUUxV0o4ZlJCdlg0OVE?oc=5",
+          "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+          "source": "ITIJ"
+        },
+        {
+          "topic": "Airspace and aviation disruption",
+          "title": "Airport in Texas closed after Mexican drone breaches US airspace - Sky News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVpjaF9ZWFU1ZE4ta3BUa1BZTlowWUZva3FpUUk1YVFHN0p0U1YtY3VTQWlYaW5XUWVROVlLVjVxY3kyaEVzY0xMdVBSZXFzV3RlOWY5bDZhUVNIS1oyVTMyN2JqQklXc2NwMVFDTWFFS3ExUnlVbnMyNGh5M1RoV2REYktwTUdzWE15UUE5WG03RGs?oc=5",
+          "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+          "source": "Sky News"
+        },
+        {
+          "topic": "Airspace and aviation disruption",
+          "title": "Riyadh airport to remain closed until October 17 as airlines cancel hundreds of flights - Air Data News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2hTeExsLURxNkNHdjFkTmg1TG13bzVqeTFxeHFKcGpGVGlodmE3OWpkNUp6VXYzaVFrMU14TWd2cXFqbEJvdzZwdGVKVG9JVHhJeE5lN2hBRmxJaVFaTGhXSU1VUjl0V25xZGZQU1lZXy1PR1VpZDZRMUhUTWN4MEc1NlREV3JJV2NMY1pQUFNacC1VNU1mRnAzZ0lXZ1lWTG9OZDJJUWJBNkVBeEVlQ1lSMjR5OUU?oc=5",
+          "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+          "source": "Air Data News"
+        },
+        {
+          "topic": "Airspace and aviation disruption",
+          "title": "Iran impact: These airlines have cut or adjusted Middle East flights - Aerospace Global News",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm5BZi13aFFkUURfNDBacVpyX0RaUlR4MFRsV3pzbFV3WnFDV0ViLUVYYVlacE1YWUJZR0FCTjhtY3RqdE1seXlpa09DeFZoYUFMLTR5UGE3NGtsRkQ3UF93LU5VYUxnX243Y3pPMy1SQ2Nra3pIc3dmSE13S0l2RFVnTUl1MDJfOWc?oc=5",
+          "published": "Fri, 27 Feb 2026 08:00:00 GMT",
+          "source": "Aerospace Global News"
+        }
+      ]
+    },
+    {
+      "label": "Critical infrastructure",
+      "headline": "6 recent public reports found",
+      "articles": [
+        {
+          "topic": "Critical infrastructure",
+          "title": "Energy Resilience Strategy - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGJsNmhLWWlZSlJVVi1KZmxaUVY5Sk1UX3hpcE14X1dYcnZVaXpVcjNSMEx1QkVsZGUyT1NxRy1WUVVyZTlZTWQ1cFhFcVlTUzduYlFsZU1SSzN5UldkcWJ0YU5rTGY0YndzSDZxNllmUG03M2tZWHRGam5DT1hTSElHZERyOXhYYUlWelc4WnVNMER0UFZZYjdMNHE?oc=5",
+          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "source": "GOV.UK"
+        },
+        {
+          "topic": "Critical infrastructure",
+          "title": "How the EU is transforming disaster management and emergency response - Innovation News Network",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXlnZmxoZl9PQVBVVjF1TTBWZ19IRDB4WklYMmU4SGxSZ2pvV3BLWmgtSnBsWGpIY3ZHUGUwY2h6cGpuZlVxLUxJZWFwYmgyc3JwWG83VHp1WV9pMGlEeU9xeUY0OWlBc1hWQUdtY21UWXl5VXNLaTg3V0ZYTG5sUXd5X2EzY0Q3cm5WSGI5bWFBbTNJUlE?oc=5",
+          "published": "Fri, 18 Dec 2026 09:28:57 GMT",
+          "source": "Innovation News Network"
+        },
+        {
+          "topic": "Critical infrastructure",
+          "title": "Europe’s critical infrastructure under climate stress — lessons from 2026 - European Environment Agency (EEA)",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejl5UDlScmt4MG9zNkJ5aWh3ZjR6YXBmcGVzdzJNOFlSMjMxS1liSXZHUG9yYmdQRUlHWGZnX0RKSVZxOE9CV21YQjhkQ196bXBYS1NVSHJQUGtDaU5fMHB1ZmJpRHFoSU5MUVB1WS1NR3hLT2U3VEVxOGc2TFpJOXFnc2VHWHJkLXFnemlybV9vRTZDRmtBNm8yeFFBYXVheloxVGV2aW1BVG5OaF9kT3FpWVJQRzBKMmxxazV3?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "source": "European Environment Agency (EEA)"
+        },
+        {
+          "topic": "Critical infrastructure",
+          "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
+          "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+          "source": "Network Rail media centre"
+        },
+        {
+          "topic": "Critical infrastructure",
+          "title": "Total National Resilience: The Often-Neglected Dimension - King's College London",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSldlY19OZHJDeVpXdTExcGRVTVVHcWxOLWQ2VzdlZ01feTE3MGs3aVVoM1V0M18weEEtWGV0LWpHSlJ4RmR2X21oWmRjOGg2Tk0wMnZ6eG5GSGFqcUlUbWVfLXdyZFFqMTRheUlwQzFxWGJ6VVUxaGRPSnNWd2JvVXlERQ?oc=5",
+          "published": "Tue, 24 Nov 2026 14:19:28 GMT",
+          "source": "King's College London"
+        },
+        {
+          "topic": "Critical infrastructure",
+          "title": "Are We Unprepared For Major Cyber Disruption? - DIGIT.FYI",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT3g2SkxVVktLM1BwRl9HRkhwTjE0QThOVVI3bXZZNUV3NDhsYWdQVFR2VDZvUTlRczJlYWt2b2ZFMEtvcFJfcFBsclVwSDdtV01YaGR1QQ?oc=5",
+          "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+          "source": "DIGIT.FYI"
+        }
+      ]
+    },
+    {
+      "label": "Official travel and safety advisories",
+      "headline": "6 recent public reports found",
+      "articles": [
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Thailand travel advice - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKTUZFYVFJUnlNeTF3NnlJc25LRlMzd1pBVkJpSU9yUmRMdmRJd21Ta2tQeTA2Y0t0WWhzekp6RjFVZVR0cVF5YkpWUmNnRTRvb0JKYm9leW8zZnFMdkE?oc=5",
+          "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+          "source": "GOV.UK"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Saudi Arabia travel advice - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LWHRJT2pZYkZoZlBXZnhOM3V0RG1lUVUtcGo1NDlKb1E2WUl4ZEo2R3N5SU56dHRFVUtaT1JtYXNNanJfZG9PdldyWjlwQjZyb09fMWczZlZWQVdSZlZPQ1hBMA?oc=5",
+          "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "source": "GOV.UK"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Yemen travel advice - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WXFNbVFBcU1XQk5qZ3o1S0kzdU5BVTA2OW1Xdkk2Wl9rU0VyaHBqM0NrNXFSMGJodE5KRFBGOHAySE52eDNBUjZYeThSUFBaXzZ1TkdwUThmZw?oc=5",
+          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "source": "GOV.UK"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Is it safe to travel to Saudi Arabia? The latest advice as the kingdom intercepts Houthi fire - Condé Nast Traveller Middle East",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEczOVpCcGV2aXNpWGhuUjA0MHZ2M2RFZFRfU2k3SUo3WVN4eDl1YTNRdDJqSUY5SFFNZGFfODIwVkEwc3I5U1ZBZmxfaDVqNnd0WHRsOFFTUG5hQlN3ZVBaUmhMRnJvVlBZbFNoYjVPdXBJamNFVWxGbkstcXFmdEdWVmRUVVd5VlFOZ1ZBUklfZlk0ampfbmNobndwNzR1MmpkVHdKYmpPVXoyeGQ4X1hNeTg2RVJfVmZ6RkxRYVdBN0ZDUVlV?oc=5",
+          "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "source": "Condé Nast Traveller Middle East"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Is it safe to travel to Turkey? Foreign Office updates advice for tourists - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source": "The Independent"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Is it safe to travel to Dubai right now? Latest advice - The Times",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXzhYTlJhbGRuRnRhaGNRNk1qcDN3bWMtalg5bUVreEZsM3FSSXE3SjB4a05oN0hFX1Y4aUZPb1lGdnRuUjhLd0xqQlFva21Ia3lxMFp3V2dsSUR2WFc0ZVhVNC1zbGh0djNlVmxKNm0tUE9MOUNWYUt3cUVFa3dUUk0wVTM0QQ?oc=5",
+          "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "source": "The Times"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "topic": "Emergency announcements",
+      "title": "UK steps up support for global efforts to prepare for El Niño following devastating extreme weather - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMi1IdDBaUHlXZlZlLTg0Zmp4Q2pMNFhhVVdBZmU0ekN0LWVwTEdXRDFIT3JqSVBGejQtX2E3X2VRTG5BSVhPTi10QndsQTRBT3JhZkh0d1VYZFlIMk5VYzI1ZUJ1RTNRYXV1OEc3aDYwaWNlY3VUUVBNX29OTHlJdnRKNkRVMnI4YWdCQlJ1ZXBhd1NNN3A3YXRQczNXaUFoX1NCNWVHQnhGckdYMTAzbVBBSnAyYk1MZlpKM1FQUGhjd2pfelBSVzNnbTdhSXM?oc=5",
+      "published": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "source": "GOV.UK"
+    },
+    {
+      "topic": "Emergency announcements",
+      "title": "Prepare for supply chain disruption from cyber or climate emergencies, Streeting warns - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14cERCNmZUcnBWbGcwSUozRlpTc0VGazlHV2ZHMm4wMFYzTGYxZHVOTk1yUHZWM2NCZElsZHU1T1AxUDhuMWNHbE5pdWg3RVZmQmc3LXIyM0o1WHhIU1E?oc=5",
+      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "source": "BBC"
+    },
+    {
+      "topic": "Emergency announcements",
+      "title": "How to prepare for an emergency: What households in different countries stock up on - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hd21uT0FBT0ZZMzhZaDhkR1BZa1kzZVh5WWc0QUF6bEpUTVBtbi1HaWo2OHpfUVIySWJIQnhDbG5LNU9iRUl5aUdrRlozdFpqcEFkT0p1SURFUm8?oc=5",
+      "published": "Sat, 31 Oct 2026 07:00:00 GMT",
+      "source": "BBC"
+    },
+    {
+      "topic": "Emergency announcements",
+      "title": "UK tells public to keep three days' emergency supplies at home - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVmRBVlhXaFdmTFBac29hb2o0NWNXRlJsYWRNYUJKeWtPLWN1c3FqcVh6RWhsemJPeFFzZThhM0dUWnNRTVFoWlNxemgtcGVfTnNBYy1vNlF1aEc0QU44Zy1KdVhiNGstRFFOU0JqVk1XMzFrQ1RTcUJvNmcwYVo5RUI1bkZBTFFDUERMYlRLdXh0VFU1Z0p0UlRySjk2QkxhX2Mya3NPaEw5TFR2b0o0T0VpWlRJRjJZTUE?oc=5",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "source": "Reuters"
+    },
+    {
+      "topic": "Emergency announcements",
+      "title": "You can go your own way: US diverges from world on emergency preparedness - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzdzcXR0SkxnNkpMQ1hZcHJNY2FSakZ2cjNTZUN5Uzk2N1lLNW1aSWJxemJwMURiaG9XYU8tZjFlZEM1UXE3Q1JibjlxQVdSVWpPbUx3cFB5Q2hvRk9SNm4zWmlxU3FZMm92YXBCOFRPY2JnVGZSUW0zVEJWdTRLaC01R19QZFo2Q1E?oc=5",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "topic": "Emergency announcements",
+      "title": "UK households urged to prepare for emergencies and ‘attacks’. Here’s what to buy - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTEzbk1jQWp3Ymh5dUJyZU9qN1VlZUdKY0pXM29qS0Y1TmN5Z1pKT1VqUGMtWnhQdmtzLU9qclFtNURwU0Qyc0lIbXdzRUFEZlltUU16OXFSbWtvT2ItRElqUW5oQ2YwbXczc3B5ei1ib3d3NGhfbklpQTM3MXhjdHdaTU5Na290ampONlVVNVlwaWRCOV9WUmpfYWh6VVBySnJVcXBMUDI3QjRFTklGY09rbw?oc=5",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "source": "The Independent"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "source": "European Civil Protection and Humanitarian Aid Operations"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "source": "European Civil Protection and Humanitarian Aid Operations"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
+      "published": "Fri, 30 Oct 2026 15:55:49 GMT",
+      "source": "EU Perspectives"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "source": "DIPR Nagaland"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "𝗙𝗶𝗿𝗲 𝗦𝘁𝗮𝗿𝘁𝘀 𝗪𝗵𝗲𝗻 𝗔𝘁𝘁𝗲𝗻𝘁𝗶𝗼𝗻 𝗦𝘁𝗼𝗽𝘀 | 𝗕𝗲𝘄𝗮𝗿𝗲 𝗼𝗳 𝗨𝗻𝗮𝘁𝘁𝗲𝗻𝗱𝗲𝗱 𝗖𝗼𝗼𝗸𝗶𝗻𝗴 \n\nMeet the Flamions! These mischievous flame-like characters are here to show how a little distraction in the kitchen can lead to a fire. \n\nUnattended cooking is one of the top three causes of residential fires in Singapore. Stay fire-safe by observing the fire safety tips in the video. \n\nThis video is also available in other languages:\nChinese: https://youtu.be/dNXIaqzdsoA\nMalay: https://youtu.be/gzotMybQbek\nTamil: https://youtu.be/atce5DR0BY8\nHokkien: https://youtu.be/2Fjwqt-csBs\nCantonese: https://youtu.be/ySKT1ClnFC4\n\nRemember, fire safety is our collective responsibility. Let’s keep our homes and loved ones safe. - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "source": "Facebook"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "Several exercises on Gotland - Krisinformation.se",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWk5vdUQ5eHdlZERnSjlSOE5UUjczV2lmZTJNTG1RYnVfM1NlQXA1MVVkR2gtUTcwa2J1ZVF3RGV6VmhDMkJjSzRkMnhrYlRDc1lrTU1UaXduSExzbVJJNmFFam5yalNUTjlFNjJVVlJZSlAtSkFYOXJCNkV2eGdMZQ?oc=5",
+      "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "source": "Krisinformation.se"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
+      "title": "SpaceX Starship Launches: Major Airspace Disruption – International Ops 2026 - OpsGroup",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVZlRLWUpzNFFXNmpIX2Y4ci1sZENCck5EVm9DM0ZLNl9ydGw4Ym1MRWFrTU9CSGlVb0c1VS1yNE85dVRHMmpJZ2xlZ3JHUXAwVTI0YzBWVGxvU0pBZndKUDN5OW1hZlZIMF9CWi1hQzdfUGZGUHFBRjZiY2J0em8?oc=5",
+      "published": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "source": "OpsGroup"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
+      "title": "UPDATED: Middle East airspace closures ground major airlines and disrupt flights worldwide - Airline Ratings",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYU95dGh3VHV6UDh3TFg1bjJ3UnlNMlYtSkNSbk9QZHMwckVnMWxGcXpVNHR6QXlSR1FYanZpZy0xNWRZOWszWlZ4ZkxkU3hHd0RtN2VPTEk4eHcycTROem1DSmJTVl84X0t2Y3o5bkRtdndyLVlIYm56TGNsVlhlcmlGRkNTT3FXbEdHZy1YUDF6R2RCdjhDQVdYLUl4U0tLWVk5ZTdsb1QtUXVHQ3IwNmtuUEpnTW50TDBVU09ZNld6cHBUaldTMDlUaERwNF9jOUVjbQ?oc=5",
+      "published": "Mon, 02 Mar 2026 08:00:00 GMT",
+      "source": "Airline Ratings"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
+      "title": "Riyadh airport closure extended as airlines suspend flights - ITIJ",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTDF4Vm5xbVpVVldLbTdjLTVKUGs2NHpBTDFncG8wS2VOWlJ4ckZHdjg2Y0VVVndaUG9xSTFyb25FT1JxZzU2bThObDNGTV81UU1pVDU0Z2F6NXBoZVdzbm1tMUIxSXBrSmRJSU1vUnAzT0NfVmdNUmh1M3BQZHN5cGVUYXpEYUUxV0o4ZlJCdlg0OVE?oc=5",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "source": "ITIJ"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
+      "title": "Airport in Texas closed after Mexican drone breaches US airspace - Sky News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVpjaF9ZWFU1ZE4ta3BUa1BZTlowWUZva3FpUUk1YVFHN0p0U1YtY3VTQWlYaW5XUWVROVlLVjVxY3kyaEVzY0xMdVBSZXFzV3RlOWY5bDZhUVNIS1oyVTMyN2JqQklXc2NwMVFDTWFFS3ExUnlVbnMyNGh5M1RoV2REYktwTUdzWE15UUE5WG03RGs?oc=5",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "source": "Sky News"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
+      "title": "Riyadh airport to remain closed until October 17 as airlines cancel hundreds of flights - Air Data News",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2hTeExsLURxNkNHdjFkTmg1TG13bzVqeTFxeHFKcGpGVGlodmE3OWpkNUp6VXYzaVFrMU14TWd2cXFqbEJvdzZwdGVKVG9JVHhJeE5lN2hBRmxJaVFaTGhXSU1VUjl0V25xZGZQU1lZXy1PR1VpZDZRMUhUTWN4MEc1NlREV3JJV2NMY1pQUFNacC1VNU1mRnAzZ0lXZ1lWTG9OZDJJUWJBNkVBeEVlQ1lSMjR5OUU?oc=5",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "source": "Air Data News"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
+      "title": "Iran impact: These airlines have cut or adjusted Middle East flights - Aerospace Global News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm5BZi13aFFkUURfNDBacVpyX0RaUlR4MFRsV3pzbFV3WnFDV0ViLUVYYVlacE1YWUJZR0FCTjhtY3RqdE1seXlpa09DeFZoYUFMLTR5UGE3NGtsRkQ3UF93LU5VYUxnX243Y3pPMy1SQ2Nra3pIc3dmSE13S0l2RFVnTUl1MDJfOWc?oc=5",
+      "published": "Fri, 27 Feb 2026 08:00:00 GMT",
+      "source": "Aerospace Global News"
+    },
+    {
+      "topic": "Critical infrastructure",
+      "title": "Energy Resilience Strategy - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGJsNmhLWWlZSlJVVi1KZmxaUVY5Sk1UX3hpcE14X1dYcnZVaXpVcjNSMEx1QkVsZGUyT1NxRy1WUVVyZTlZTWQ1cFhFcVlTUzduYlFsZU1SSzN5UldkcWJ0YU5rTGY0YndzSDZxNllmUG03M2tZWHRGam5DT1hTSElHZERyOXhYYUlWelc4WnVNMER0UFZZYjdMNHE?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "GOV.UK"
+    },
+    {
+      "topic": "Critical infrastructure",
+      "title": "How the EU is transforming disaster management and emergency response - Innovation News Network",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXlnZmxoZl9PQVBVVjF1TTBWZ19IRDB4WklYMmU4SGxSZ2pvV3BLWmgtSnBsWGpIY3ZHUGUwY2h6cGpuZlVxLUxJZWFwYmgyc3JwWG83VHp1WV9pMGlEeU9xeUY0OWlBc1hWQUdtY21UWXl5VXNLaTg3V0ZYTG5sUXd5X2EzY0Q3cm5WSGI5bWFBbTNJUlE?oc=5",
+      "published": "Fri, 18 Dec 2026 09:28:57 GMT",
+      "source": "Innovation News Network"
+    },
+    {
+      "topic": "Critical infrastructure",
+      "title": "Europe’s critical infrastructure under climate stress — lessons from 2026 - European Environment Agency (EEA)",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejl5UDlScmt4MG9zNkJ5aWh3ZjR6YXBmcGVzdzJNOFlSMjMxS1liSXZHUG9yYmdQRUlHWGZnX0RKSVZxOE9CV21YQjhkQ196bXBYS1NVSHJQUGtDaU5fMHB1ZmJpRHFoSU5MUVB1WS1NR3hLT2U3VEVxOGc2TFpJOXFnc2VHWHJkLXFnemlybV9vRTZDRmtBNm8yeFFBYXVheloxVGV2aW1BVG5OaF9kT3FpWVJQRzBKMmxxazV3?oc=5",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "source": "European Environment Agency (EEA)"
+    },
+    {
+      "topic": "Critical infrastructure",
+      "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
+      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "source": "Network Rail media centre"
+    },
+    {
+      "topic": "Critical infrastructure",
+      "title": "Total National Resilience: The Often-Neglected Dimension - King's College London",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSldlY19OZHJDeVpXdTExcGRVTVVHcWxOLWQ2VzdlZ01feTE3MGs3aVVoM1V0M18weEEtWGV0LWpHSlJ4RmR2X21oWmRjOGg2Tk0wMnZ6eG5GSGFqcUlUbWVfLXdyZFFqMTRheUlwQzFxWGJ6VVUxaGRPSnNWd2JvVXlERQ?oc=5",
+      "published": "Tue, 24 Nov 2026 14:19:28 GMT",
+      "source": "King's College London"
+    },
+    {
+      "topic": "Critical infrastructure",
+      "title": "Are We Unprepared For Major Cyber Disruption? - DIGIT.FYI",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT3g2SkxVVktLM1BwRl9HRkhwTjE0QThOVVI3bXZZNUV3NDhsYWdQVFR2VDZvUTlRczJlYWt2b2ZFMEtvcFJfcFBsclVwSDdtV01YaGR1QQ?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "DIGIT.FYI"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Thailand travel advice - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKTUZFYVFJUnlNeTF3NnlJc25LRlMzd1pBVkJpSU9yUmRMdmRJd21Ta2tQeTA2Y0t0WWhzekp6RjFVZVR0cVF5YkpWUmNnRTRvb0JKYm9leW8zZnFMdkE?oc=5",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "source": "GOV.UK"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Saudi Arabia travel advice - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LWHRJT2pZYkZoZlBXZnhOM3V0RG1lUVUtcGo1NDlKb1E2WUl4ZEo2R3N5SU56dHRFVUtaT1JtYXNNanJfZG9PdldyWjlwQjZyb09fMWczZlZWQVdSZlZPQ1hBMA?oc=5",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "source": "GOV.UK"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Yemen travel advice - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WXFNbVFBcU1XQk5qZ3o1S0kzdU5BVTA2OW1Xdkk2Wl9rU0VyaHBqM0NrNXFSMGJodE5KRFBGOHAySE52eDNBUjZYeThSUFBaXzZ1TkdwUThmZw?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "GOV.UK"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Is it safe to travel to Saudi Arabia? The latest advice as the kingdom intercepts Houthi fire - Condé Nast Traveller Middle East",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEczOVpCcGV2aXNpWGhuUjA0MHZ2M2RFZFRfU2k3SUo3WVN4eDl1YTNRdDJqSUY5SFFNZGFfODIwVkEwc3I5U1ZBZmxfaDVqNnd0WHRsOFFTUG5hQlN3ZVBaUmhMRnJvVlBZbFNoYjVPdXBJamNFVWxGbkstcXFmdEdWVmRUVVd5VlFOZ1ZBUklfZlk0ampfbmNobndwNzR1MmpkVHdKYmpPVXoyeGQ4X1hNeTg2RVJfVmZ6RkxRYVdBN0ZDUVlV?oc=5",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "source": "Condé Nast Traveller Middle East"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Is it safe to travel to Turkey? Foreign Office updates advice for tourists - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "The Independent"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Is it safe to travel to Dubai right now? Latest advice - The Times",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXzhYTlJhbGRuRnRhaGNRNk1qcDN3bWMtalg5bUVreEZsM3FSSXE3SjB4a05oN0hFX1Y4aUZPb1lGdnRuUjhLd0xqQlFva21Ia3lxMFp3V2dsSUR2WFc0ZVhVNC1zbGh0djNlVmxKNm0tUE9MOUNWYUt3cUVFa3dUUk0wVTM0QQ?oc=5",
+      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "source": "The Times"
+    }
+  ]
+}
