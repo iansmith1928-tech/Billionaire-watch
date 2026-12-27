@@ -1,4 +1,4 @@
-const CACHE_NAME = "bw-v7";
+const CACHE_NAME = "bw-v8";
 const APP_FILES = ["./", "./index.html", "./styles.css", "./app.js", "./aircraft.json", "./manifest.webmanifest"];
 
 self.addEventListener("install", event => {
