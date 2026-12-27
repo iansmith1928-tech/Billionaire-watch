@@ -9,3 +9,5 @@
 
 html{scroll-behavior:smooth;scroll-padding-top:18px}
 .picture-card{touch-action:manipulation}
+
+.back-to-top{text-align:right;margin:18px 0 28px;font-size:13px}.back-to-top a{display:inline-block;padding:8px 12px;border:1px solid #40536c;border-radius:20px;text-decoration:none;color:#bdc9d7}.back-to-top a:hover,.back-to-top a:focus-visible{border-color:#d9ad63;color:#f1c77e;outline:2px solid #d9ad63;outline-offset:2px}
