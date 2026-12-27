@@ -1,4 +1,6 @@
 const reports = document.getElementById("reports");
+const timeline = document.getElementById("event-timeline");
+const correctionsList = document.getElementById("corrections-list");
 const jetReports = document.getElementById("jet-reports");
 const jetTag = document.getElementById("jet-tag");
 const jetStatus = document.getElementById("jet-status");
@@ -32,9 +34,35 @@ function feedFreshness(value, isReference = false) {
   return { label: "Older feed · " + ageLabel, state: "stale", detail: formatDate(value) };
 }
 
+function publisherName(article) {
+  if (article.source) return article.source.trim();
+  const parts = (article.title || "").split(" - ");
+  return parts.length > 1 ? parts[parts.length - 1].trim() : "Publisher not supplied";
+}
+function sourceAssessment(article) {
+  const publisher = publisherName(article).toLowerCase();
+  if (/gov|government|europa|united nations|who|nato|civil aviation authority|faa|easa/.test(publisher)) return "Official publisher";
+  if (/reuters|associated press|ap news|bbc|financial times|the guardian|bloomberg|the times|sky news|al jazeera|forbes|wall street journal|cnn|cnbc|the economist/.test(publisher)) return "Established news outlet";
+  return "Other / unassessed publisher";
+}
+function headlineWords(value) {
+  return (value || "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(word => word.length > 3 && !["billionaire","latest","update","report","reports"].includes(word));
+}
+function relatedPublisherCount(article) {
+  const words = new Set(headlineWords(article.title));
+  const publishers = new Set([publisherName(article).toLowerCase()]);
+  articles.forEach(other => {
+    if (other === article) return;
+    const otherWords = new Set(headlineWords(other.title));
+    const overlap = [...words].filter(word => otherWords.has(word)).length;
+    if (overlap / Math.max(1, Math.min(words.size, otherWords.size)) >= 0.65) publishers.add(publisherName(other).toLowerCase());
+  });
+  return publishers.size;
+}
 function render() {
   const selected = filter.value;
   reports.replaceChildren();
+  if (timeline) timeline.replaceChildren();
   const visible = articles.filter(article => selected === "all" || article.category === selected);
 
   if (!visible.length) {
@@ -56,8 +84,12 @@ function render() {
     title.textContent = article.title || "Untitled report";
     const meta = document.createElement("div");
     meta.className = "meta";
-    meta.textContent = article.dateLabel || (formatDate(article.published) + (article.source ? " · " + article.source : ""));
-    card.append(kind, title, meta);
+    meta.textContent = article.dateLabel || (formatDate(article.published) + " · " + publisherName(article));
+    const evidence = document.createElement("p");
+    evidence.className = "evidence-label";
+    evidence.textContent = sourceAssessment(article) + " · similar coverage from " + relatedPublisherCount(article) + " publisher(s)";
+    evidence.title = "Publisher classification is a guide, not verification. Similar headlines do not prove independent confirmation.";
+    card.append(kind, title, meta, evidence);
     if (article.link) {
       const link = document.createElement("a");
       link.href = article.link;
@@ -67,6 +99,26 @@ function render() {
       card.appendChild(link);
     }
     reports.appendChild(card);
+    if (timeline && article.published) {
+      const event = document.createElement("article");
+      event.className = "timeline-entry";
+      const when = document.createElement("time");
+      when.textContent = formatDate(article.published);
+      const eventTitle = document.createElement("strong");
+      eventTitle.textContent = article.title || "Untitled public report";
+      const eventMeta = document.createElement("p");
+      eventMeta.textContent = (article.sourceLabel || "Public report") + " · " + publisherName(article);
+      event.append(when, eventTitle, eventMeta);
+      if (article.link) {
+        const sourceLink = document.createElement("a");
+        sourceLink.href = article.link;
+        sourceLink.target = "_blank";
+        sourceLink.rel = "noopener noreferrer";
+        sourceLink.textContent = "Open source";
+        event.appendChild(sourceLink);
+      }
+      timeline.appendChild(event);
+    }
   });
 }
 
@@ -125,7 +177,7 @@ async function loadBiggerPicture() {
   pictureTag.textContent = available + " OF " + feeds.length + " FEEDS";
   const scheduled = results.filter(item => item.ok && item.file !== "aircraft.json");
   const freshCount = scheduled.filter(item => item.updated && (Date.now() - new Date(item.updated).getTime()) <= 8 * 3600000).length;
-  pictureStatus.textContent = total + " entries across " + available + " available feeds. " + freshCount + " of 4 scheduled feeds updated within 8 hours. Counts show feed contents, not importance, risk or connections.";
+  pictureStatus.textContent = "Feed health: " + available + " of " + feeds.length + " feeds responding; " + freshCount + " of 4 scheduled feeds updated within 8 hours. " + total + " entries available. Counts are not importance, risk or connections.";
 }
 
 async function loadSystemUpdateStatus() {
@@ -209,7 +261,44 @@ async function loadHeadlines() {
   render();
   const available = results.filter(result => result.ok).length;
   feedTag.textContent = "ALL-FEED REPORTS";
-  feedStatus.textContent = combined.length + " entries across " + available + " of 4 report feeds, plus aircraft register references where available. Sorted by publication date; register references are undated.";
+  feedStatus.textContent = combined.length + " entries across " + available + " of 4 report feeds, plus aircraft register references where available. Headlines are leads, not verified findings.";
+  loadCorrections();
+}
+async function loadCorrections() {
+  if (!correctionsList) return;
+  try {
+    const response = await fetch("./corrections.json?updated=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) throw new Error("Correction register unavailable");
+    const data = await response.json();
+    const entries = Array.isArray(data.corrections) ? data.corrections : [];
+    correctionsList.replaceChildren();
+    if (!entries.length) {
+      correctionsList.textContent = "No corrections or withdrawals have been recorded. This does not mean every headline has been independently checked.";
+      return;
+    }
+    entries.forEach(item => {
+      const card = document.createElement("article");
+      card.className = "report";
+      const heading = document.createElement("strong");
+      heading.textContent = item.status || "Correction notice";
+      const detail = document.createElement("p");
+      detail.textContent = item.title || "Report record";
+      const note = document.createElement("p");
+      note.textContent = [item.date, item.note].filter(Boolean).join(" · ");
+      card.append(heading, detail, note);
+      if (item.link) {
+        const link = document.createElement("a");
+        link.href = item.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "View source or correction";
+        card.appendChild(link);
+      }
+      correctionsList.appendChild(card);
+    });
+  } catch {
+    correctionsList.textContent = "Correction register is not available yet.";
+  }
 }
 
 async function loadJetReports() {
