@@ -128,6 +128,23 @@ async function loadBiggerPicture() {
   pictureStatus.textContent = total + " entries across " + available + " available feeds. " + freshCount + " of 4 scheduled feeds updated within 8 hours. Counts show feed contents, not importance, risk or connections.";
 }
 
+async function loadSystemUpdateStatus() {
+  const status = document.getElementById("system-update-status");
+  if (!status) return;
+  try {
+    const response = await fetch("./system-status.json?status=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) throw new Error("Status file unavailable");
+    const data = await response.json();
+    status.textContent = data.last_successful_feed_build
+      ? "Last successful feed build: " + formatDate(data.last_successful_feed_build) + " · Times shown in your device's local time."
+      : "Last successful feed build time is not available.";
+    status.classList.toggle("system-update-warning", !data.last_successful_feed_build);
+  } catch {
+    status.textContent = "Last successful feed build: waiting for the next completed monitor run.";
+    status.classList.add("system-update-warning");
+  }
+}
+
 async function loadHeadlines() {
   const feeds = [
     { file: "news.json", label: "News", field: "articles" },
@@ -366,6 +383,7 @@ async function loadAircraftRegister() {
 
 filter.addEventListener("change", render);
 loadBiggerPicture();
+loadSystemUpdateStatus();
 loadHeadlines();
 loadJetReports();
 loadPropertyReports();
