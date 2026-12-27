@@ -192,10 +192,54 @@ loadHeadlines();
 loadJetReports();
 loadPropertyReports();
 loadAircraftRegister();
+checkAviationAlerts(false);
+window.setInterval(() => checkAviationAlerts(true), 15 * 60 * 1000);
 
 const enable = document.getElementById("enable");
 const test = document.getElementById("test");
 const permission = document.getElementById("permission");
+let aviationAlertBaselineReady = false;
+const aviationSeenKey = "bw-aviation-seen-links";
+
+function getSeenAviationLinks() {
+  try { return new Set(JSON.parse(localStorage.getItem(aviationSeenKey) || "[]")); }
+  catch { return new Set(); }
+}
+
+function saveSeenAviationLinks(links) {
+  try { localStorage.setItem(aviationSeenKey, JSON.stringify([...links].slice(-300))); }
+  catch (error) { console.warn("Could not save aviation alert history", error); }
+}
+
+async function checkAviationAlerts(isBackgroundCheck = false) {
+  try {
+    const response = await fetch("./jets.json?alertcheck=" + Date.now(), { cache: "no-store" });
+    if (!response.ok) return;
+    const data = await response.json();
+    const items = Array.isArray(data.articles) ? data.articles : [];
+    const seen = getSeenAviationLinks();
+    const currentLinks = items.map(item => item.link).filter(Boolean);
+    if (!aviationAlertBaselineReady) {
+      currentLinks.forEach(link => seen.add(link));
+      saveSeenAviationLinks(seen);
+      aviationAlertBaselineReady = true;
+      return;
+    }
+    const fresh = items.filter(item => item.link && !seen.has(item.link));
+    currentLinks.forEach(link => seen.add(link));
+    saveSeenAviationLinks(seen);
+    if (!isBackgroundCheck || !fresh.length || !("Notification" in window) || Notification.permission !== "granted") return;
+    const registration = await navigator.serviceWorker.ready;
+    await registration.showNotification("Billionaire Watch — Aviation update", {
+      body: fresh.length === 1 ? (fresh[0].title || "A new public aviation report is available.") : fresh.length + " new public aviation reports are available.",
+      tag: "bw-aviation-news",
+      data: { url: "./" }
+    });
+    permission.textContent = fresh.length + " new public aviation report(s) found. Alert sent.";
+  } catch (error) {
+    console.warn("Aviation alert check failed", error);
+  }
+}
 
 function updatePermission() {
   if (!("Notification" in window)) {
@@ -215,7 +259,7 @@ enable.addEventListener("click", async () => {
   try {
     const result = await Notification.requestPermission();
     updatePermission();
-    if (result === "granted") permission.textContent = "Notifications enabled. You can now send a test alert.";
+    if (result === "granted") permission.textContent = "Notifications enabled. New public aviation reports can alert you while this app is open. Background alerts while the app is closed are not enabled.";
   } catch (error) {
     permission.textContent = "Could not request permission: " + (error.message || error.name);
   }
