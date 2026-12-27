@@ -129,11 +129,11 @@ const pictureStatus = document.getElementById("picture-status");
 
 async function loadBiggerPicture() {
   const feeds = [
-    { file: "news.json", label: "Latest public news", field: "articles" },
-    { file: "jets.json", label: "Public aviation reports", field: "articles" },
-    { file: "property.json", label: "Property & aviation disclosures", field: "articles" },
-    { file: "global-watch.json", label: "Global public signals", field: "articles" },
-    { file: "aircraft.json", label: "Aircraft register references", field: "aircraft" }
+    { file: "news.json", label: "Latest public news", field: "articles", target: "reports-section" },
+    { file: "jets.json", label: "Public aviation reports", field: "articles", target: "jet-watch" },
+    { file: "property.json", label: "Property & aviation disclosures", field: "articles", target: "property-aviation" },
+    { file: "global-watch.json", label: "Global public signals", field: "articles", target: "global-monitor" },
+    { file: "aircraft.json", label: "Aircraft register references", field: "aircraft", target: "aircraft-register" }
   ];
   pictureSummary.replaceChildren();
   const results = await Promise.all(feeds.map(async feed => {
@@ -148,8 +148,11 @@ async function loadBiggerPicture() {
     }
   }));
   results.forEach(result => {
-    const card = document.createElement("article");
+    const card = document.createElement("a");
     card.className = "picture-card";
+    card.href = "#" + result.target;
+    card.setAttribute("aria-label", "Jump to " + result.label);
+    card.title = "Jump to " + result.label;
     const heading = document.createElement("h3");
     heading.textContent = result.label;
     const count = document.createElement("strong");
