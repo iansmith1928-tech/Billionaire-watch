@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-27",
+  "aircraft": [
+    {
+      "person": "Jeff Bezos",
+      "aircraft": "Gulfstream G650ER (two reported) and Pilatus PC-24",
+      "relationship": "Aircraft reported as owned through companies / trustee structures",
+      "evidence": "Reported ownership — company registrations",
+      "note": "Business Insider reported three aircraft and described the company and trustee registrations. This is not a claim about current flight activity.",
+      "source": "https://www.businessinsider.com/jeff-bezos-private-jet-collection-two-gulfstream-g650ers-seattle-hangar-2024-5"
+    },
+    {
+      "person": "Roman Abramovich",
+      "aircraft": "Boeing 787-8 and Gulfstream (aircraft named in US government filing)",
+      "relationship": "US government filing identified him as ultimate economic beneficiary / person exercising control through entities",
+      "evidence": "Documented historical company / control link",
+      "note": "The US Bureau of Industry and Security charging document describes the ownership structure and control at the time of its filing. It does not establish present-day ownership.",
+      "source": "https://www.bis.gov/media/documents/2022.06.06-charging-letter-roman-abramovich-aircraft-violations-1.pdf"
+    },
+    {
+      "person": "Elon Musk",
+      "aircraft": "Gulfstream G650ER, registration N628TS",
+      "relationship": "Public reporting links aircraft to Falcon Landing LLC and identifies Musk in company filings",
+      "evidence": "Reported company link",
+      "note": "Personal ownership is not established by the source summary; aircraft associations and registrations can change.",
+      "source": "https://www.superyachtfan.com/private-jet/owner/elon-musk/"
+    },
+    {
+      "person": "Bill Gates",
+      "aircraft": "Gulfstream G650ER aircraft, including reported registrations N887WM and N194WM",
+      "relationship": "Public aviation reporting associates aircraft with Gates and related entities / trustees",
+      "evidence": "Reported association",
+      "note": "Secondary reporting; verify current registration and beneficial ownership independently before treating as confirmed.",
+      "source": "https://www.slashgear.com/1996032/gulfstream-g650er-private-jet-celebrities-who-own/"
+    },
+    {
+      "person": "Mark Zuckerberg",
+      "aircraft": "Gulfstream G650ER and reported G700 association",
+      "relationship": "Public aviation reporting associates aircraft with Zuckerberg or related entities",
+      "evidence": "Reported association",
+      "note": "Secondary reporting; direct personal ownership and current fleet status are not confirmed here.",
+      "source": "https://www.slashgear.com/1996032/gulfstream-g650er-private-jet-celebrities-who-own/"
+    }
+  ]
+}
