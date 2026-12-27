@@ -153,11 +153,6 @@ async function loadBiggerPicture() {
     card.href = "#" + result.target;
     card.setAttribute("aria-label", "Jump to " + result.label);
     card.title = "Jump to " + result.label;
-    card.addEventListener("click", event => {
-      event.preventDefault();
-      const destination = document.getElementById(result.target);
-      if (destination) destination.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
     const heading = document.createElement("h3");
     heading.textContent = result.label;
     const count = document.createElement("strong");
