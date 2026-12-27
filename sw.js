@@ -1,5 +1,5 @@
-const CACHE_NAME = "bw-v11";
-const APP_FILES = ["./", "./index.html", "./styles.css?v=20261227-2", "./app.js?v=20261227-9", "./global-watch.json", "./aircraft.json", "./manifest.webmanifest"];
+const CACHE_NAME = "bw-v12";
+const APP_FILES = ["./", "./index.html", "./styles.css?v=20261227-3", "./app.js?v=20261227-9", "./global-watch.json", "./aircraft.json", "./manifest.webmanifest"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
