@@ -23,7 +23,7 @@ function render() {
 
   if (!visible.length) {
     const message = document.createElement("p");
-    message.textContent = articles.length ? "No headlines in this topic yet." : "No headlines are available yet. The next scheduled check runs automatically.";
+    message.textContent = articles.length ? "No reports in this topic yet." : "No public reports are available yet. The next scheduled check runs automatically.";
     reports.appendChild(message);
     return;
   }
@@ -33,18 +33,23 @@ function render() {
     card.className = "report";
     const kind = document.createElement("span");
     kind.className = "kind";
-    kind.textContent = article.topic || "Public news";
+    kind.textContent = article.sourceLabel
+      ? (article.sourceLabel + " · " + (article.topic || "Public report"))
+      : (article.topic || "Public news");
     const title = document.createElement("h3");
     title.textContent = article.title || "Untitled report";
     const meta = document.createElement("div");
     meta.className = "meta";
-    meta.textContent = formatDate(article.published);
-    const link = document.createElement("a");
-    link.href = article.link;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = "Read original article";
-    card.append(kind, title, meta, link);
+    meta.textContent = article.dateLabel || (formatDate(article.published) + (article.source ? " · " + article.source : ""));
+    card.append(kind, title, meta);
+    if (article.link) {
+      const link = document.createElement("a");
+      link.href = article.link;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "Read original source";
+      card.appendChild(link);
+    }
     reports.appendChild(card);
   });
 }
@@ -96,20 +101,70 @@ async function loadBiggerPicture() {
 }
 
 async function loadHeadlines() {
+  const feeds = [
+    { file: "news.json", label: "News", field: "articles" },
+    { file: "jets.json", label: "Aviation", field: "articles" },
+    { file: "property.json", label: "Property", field: "articles" },
+    { file: "global-watch.json", label: "Global Watch", field: "articles" }
+  ];
+  const results = await Promise.all(feeds.map(async feed => {
+    try {
+      const response = await fetch("./" + feed.file + "?latest=" + Date.now(), { cache: "no-store" });
+      if (!response.ok) throw new Error("Feed unavailable");
+      const data = await response.json();
+      const items = Array.isArray(data[feed.field]) ? data[feed.field] : [];
+      return { feed, data, items, ok: true };
+    } catch {
+      return { feed, data: null, items: [], ok: false };
+    }
+  }));
+
+  const combined = [];
+  results.forEach(result => {
+    result.items.forEach(item => {
+      combined.push({
+        ...item,
+        category: item.category || "general",
+        sourceLabel: result.feed.label,
+        dateLabel: formatDate(item.published) + (item.source ? " · " + item.source : "")
+      });
+    });
+  });
+
   try {
-    const response = await fetch("./news.json?updated=" + Date.now(), { cache: "no-store" });
-    if (!response.ok) throw new Error("News feed not published yet");
-    const data = await response.json();
-    articles = Array.isArray(data.articles) ? data.articles : [];
-    render();
-    feedTag.textContent = "PUBLIC HEADLINES";
-    feedStatus.textContent = data.updated ? "Feed updated " + formatDate(data.updated) : "Feed connected";
-  } catch (error) {
-    articles = [];
-    render();
-    feedTag.textContent = "FEED PENDING";
-    feedStatus.textContent = "Waiting for the first published headline file";
+    const response = await fetch("./aircraft.json?latest=" + Date.now(), { cache: "no-store" });
+    if (response.ok) {
+      const data = await response.json();
+      const references = Array.isArray(data.aircraft) ? data.aircraft : [];
+      references.forEach(item => {
+        combined.push({
+          category: "general",
+          topic: item.evidence || "Aircraft register reference",
+          title: [item.person, item.aircraft].filter(Boolean).join(" — ") || "Aircraft reference",
+          link: item.source || "",
+          sourceLabel: "Aircraft register",
+          dateLabel: "Reference entry · register updated " + formatDate(data.updated)
+        });
+      });
+    }
+  } catch {
+    // The four news feeds remain usable if the reference register is unavailable.
   }
+
+  combined.sort((a, b) => {
+    const aTime = a.published ? Date.parse(a.published) : NaN;
+    const bTime = b.published ? Date.parse(b.published) : NaN;
+    if (Number.isNaN(aTime) && Number.isNaN(bTime)) return 0;
+    if (Number.isNaN(aTime)) return 1;
+    if (Number.isNaN(bTime)) return -1;
+    return bTime - aTime;
+  });
+
+  articles = combined;
+  render();
+  const available = results.filter(result => result.ok).length;
+  feedTag.textContent = "ALL-FEED REPORTS";
+  feedStatus.textContent = combined.length + " entries across " + available + " of 4 report feeds, plus aircraft register references where available. Sorted by publication date; register references are undated.";
 }
 
 async function loadJetReports() {
