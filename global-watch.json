@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:33:15.983889+00:00",
+  "updated": "2026-12-28T00:47:28.747799+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -56,9 +56,9 @@
       "articles": [
         {
           "topic": "Evacuation and civil defence",
-          "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
-          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
+          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
           "source": "European Civil Protection and Humanitarian Aid Operations"
         },
         {
@@ -70,17 +70,10 @@
         },
         {
           "topic": "Evacuation and civil defence",
-          "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
-          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
           "source": "European Civil Protection and Humanitarian Aid Operations"
-        },
-        {
-          "topic": "Evacuation and civil defence",
-          "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
-          "published": "Fri, 30 Oct 2026 15:55:49 GMT",
-          "source": "EU Perspectives"
         },
         {
           "topic": "Evacuation and civil defence",
@@ -88,6 +81,13 @@
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
           "published": "Mon, 21 Dec 2026 08:00:00 GMT",
           "source": "DIPR Nagaland"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
+          "published": "Fri, 30 Oct 2026 15:55:49 GMT",
+          "source": "EU Perspectives"
         },
         {
           "topic": "Evacuation and civil defence",
@@ -111,20 +111,6 @@
         },
         {
           "topic": "Airspace and aviation disruption",
-          "title": "Riyadh airport to remain closed until October 17 as airlines cancel hundreds of flights - Air Data News",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2hTeExsLURxNkNHdjFkTmg1TG13bzVqeTFxeHFKcGpGVGlodmE3OWpkNUp6VXYzaVFrMU14TWd2cXFqbEJvdzZwdGVKVG9JVHhJeE5lN2hBRmxJaVFaTGhXSU1VUjl0V25xZGZQU1lZXy1PR1VpZDZRMUhUTWN4MEc1NlREV3JJV2NMY1pQUFNacC1VNU1mRnAzZ0lXZ1lWTG9OZDJJUWJBNkVBeEVlQ1lSMjR5OUU?oc=5",
-          "published": "Mon, 12 Oct 2026 07:00:00 GMT",
-          "source": "Air Data News"
-        },
-        {
-          "topic": "Airspace and aviation disruption",
-          "title": "WHEN AMERICA'S SKY STOPPED: FAA's Nationwide Grounding Exposes Vulnerabilities in US Air Traffic Control - FL360aero",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd2lhZDFoUU1lQlBIdnU0OFRSWWJCVDdEZ3NOMXNUazVSQkRnaXltcnhlbFQ1dVJHejctRlFIWUtwUWJVdVJ1RmdMTS1fa3NGRHp2UGluNmxySjNJSm1fSW96UW41emdoQllvVGl0QUNFbTlnSFJBUmdpNmZEeWxIa1c4QjVmYzdaeGQ2UUROeXpEOGc0TmUxSXd2bFNqbWpqMmdXa21KbFktVUwtd0hhdUtZTWliZzV2dTdGdjQ3aUVmcEZ3UnpnUm1mRk1oaU9tdTJV?oc=5",
-          "published": "Sat, 14 Nov 2026 08:00:00 GMT",
-          "source": "FL360aero"
-        },
-        {
-          "topic": "Airspace and aviation disruption",
           "title": "UPDATED: Middle East airspace closures ground major airlines and disrupt flights worldwide - Airline Ratings",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYU95dGh3VHV6UDh3TFg1bjJ3UnlNMlYtSkNSbk9QZHMwckVnMWxGcXpVNHR6QXlSR1FYanZpZy0xNWRZOWszWlZ4ZkxkU3hHd0RtN2VPTEk4eHcycTROem1DSmJTVl84X0t2Y3o5bkRtdndyLVlIYm56TGNsVlhlcmlGRkNTT3FXbEdHZy1YUDF6R2RCdjhDQVdYLUl4U0tLWVk5ZTdsb1QtUXVHQ3IwNmtuUEpnTW50TDBVU09ZNld6cHBUaldTMDlUaERwNF9jOUVjbQ?oc=5",
           "published": "Mon, 02 Mar 2026 08:00:00 GMT",
@@ -139,10 +125,24 @@
         },
         {
           "topic": "Airspace and aviation disruption",
+          "title": "Riyadh airport to remain closed until October 17 as airlines cancel hundreds of flights - Air Data News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2hTeExsLURxNkNHdjFkTmg1TG13bzVqeTFxeHFKcGpGVGlodmE3OWpkNUp6VXYzaVFrMU14TWd2cXFqbEJvdzZwdGVKVG9JVHhJeE5lN2hBRmxJaVFaTGhXSU1VUjl0V25xZGZQU1lZXy1PR1VpZDZRMUhUTWN4MEc1NlREV3JJV2NMY1pQUFNacC1VNU1mRnAzZ0lXZ1lWTG9OZDJJUWJBNkVBeEVlQ1lSMjR5OUU?oc=5",
+          "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+          "source": "Air Data News"
+        },
+        {
+          "topic": "Airspace and aviation disruption",
           "title": "Iran impact: These airlines have cut or adjusted Middle East flights - Aerospace Global News",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm5BZi13aFFkUURfNDBacVpyX0RaUlR4MFRsV3pzbFV3WnFDV0ViLUVYYVlacE1YWUJZR0FCTjhtY3RqdE1seXlpa09DeFZoYUFMLTR5UGE3NGtsRkQ3UF93LU5VYUxnX243Y3pPMy1SQ2Nra3pIc3dmSE13S0l2RFVnTUl1MDJfOWc?oc=5",
           "published": "Fri, 27 Feb 2026 08:00:00 GMT",
           "source": "Aerospace Global News"
+        },
+        {
+          "topic": "Airspace and aviation disruption",
+          "title": "'Pakistan's airspace remains fully open', PAA denies partial closure reports - Geo News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlUwcDRDSHlNQU1rTVNSVVBCaTVjeVBLSE5VQTNkLVVEZVg4bWNqdG5nY09HRzlWWGdPTzQ0SnhJeFFXN1IwWS1xMG5uamF4SG5PU1ZPaEMxczhGcEN5TkI0NjJVNkVUeEtxeUdfU0ozbFVrc05MLWZ1S3o5b0VYTHdlV3MxUThDMGxRNE8ydHZ2bnpLM3VnT0FkVTM5VEp3azBMVmpzNEo?oc=5",
+          "published": "Tue, 03 Mar 2026 08:00:00 GMT",
+          "source": "Geo News"
         }
       ]
     },
@@ -221,13 +221,6 @@
         },
         {
           "topic": "Official travel and safety advisories",
-          "title": "Is it safe to travel to the Middle East right now? Latest advice - The Times",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGtMcFNtcGZfU2RmNFhNMzVkVU1jNW14c1N2REo5dl9RcUtCaUdTeGxlMElwdlFmY2JKb2pSNGdEZ25PTjdHd2lkbGJNLUZfUGFUNFcyR3lWRGRmNFBaWEgzRnlFZ0RkLTdDMXZhQzg2eHpMWmlKanM1LUhZOVVZSG1OeGY2ZVNUbGwzbEpiV3l4ZVdoaUVKUVdubU1hRFZ2c3I0YQ?oc=5",
-          "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-          "source": "The Times"
-        },
-        {
-          "topic": "Official travel and safety advisories",
           "title": "Is it safe to travel to Saudi Arabia? The latest advice as the kingdom intercepts Houthi fire - Condé Nast Traveller Middle East",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEczOVpCcGV2aXNpWGhuUjA0MHZ2M2RFZFRfU2k3SUo3WVN4eDl1YTNRdDJqSUY5SFFNZGFfODIwVkEwc3I5U1ZBZmxfaDVqNnd0WHRsOFFTUG5hQlN3ZVBaUmhMRnJvVlBZbFNoYjVPdXBJamNFVWxGbkstcXFmdEdWVmRUVVd5VlFOZ1ZBUklfZlk0ampfbmNobndwNzR1MmpkVHdKYmpPVXoyeGQ4X1hNeTg2RVJfVmZ6RkxRYVdBN0ZDUVlV?oc=5",
           "published": "Fri, 18 Dec 2026 08:00:00 GMT",
@@ -239,6 +232,13 @@
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
           "published": "Thu, 19 Nov 2026 08:00:00 GMT",
           "source": "The Independent"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Is it safe to travel to Dubai right now? Latest advice - The Times",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXzhYTlJhbGRuRnRhaGNRNk1qcDN3bWMtalg5bUVreEZsM3FSSXE3SjB4a05oN0hFX1Y4aUZPb1lGdnRuUjhLd0xqQlFva21Ia3lxMFp3V2dsSUR2WFc0ZVhVNC1zbGh0djNlVmxKNm0tUE9MOUNWYUt3cUVFa3dUUk0wVTM0QQ?oc=5",
+          "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "source": "The Times"
         }
       ]
     }
@@ -288,9 +288,9 @@
     },
     {
       "topic": "Evacuation and civil defence",
-      "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "source": "European Civil Protection and Humanitarian Aid Operations"
     },
     {
@@ -302,17 +302,10 @@
     },
     {
       "topic": "Evacuation and civil defence",
-      "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
       "source": "European Civil Protection and Humanitarian Aid Operations"
-    },
-    {
-      "topic": "Evacuation and civil defence",
-      "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
-      "published": "Fri, 30 Oct 2026 15:55:49 GMT",
-      "source": "EU Perspectives"
     },
     {
       "topic": "Evacuation and civil defence",
@@ -320,6 +313,13 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
       "published": "Mon, 21 Dec 2026 08:00:00 GMT",
       "source": "DIPR Nagaland"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
+      "published": "Fri, 30 Oct 2026 15:55:49 GMT",
+      "source": "EU Perspectives"
     },
     {
       "topic": "Evacuation and civil defence",
@@ -337,20 +337,6 @@
     },
     {
       "topic": "Airspace and aviation disruption",
-      "title": "Riyadh airport to remain closed until October 17 as airlines cancel hundreds of flights - Air Data News",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2hTeExsLURxNkNHdjFkTmg1TG13bzVqeTFxeHFKcGpGVGlodmE3OWpkNUp6VXYzaVFrMU14TWd2cXFqbEJvdzZwdGVKVG9JVHhJeE5lN2hBRmxJaVFaTGhXSU1VUjl0V25xZGZQU1lZXy1PR1VpZDZRMUhUTWN4MEc1NlREV3JJV2NMY1pQUFNacC1VNU1mRnAzZ0lXZ1lWTG9OZDJJUWJBNkVBeEVlQ1lSMjR5OUU?oc=5",
-      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "source": "Air Data News"
-    },
-    {
-      "topic": "Airspace and aviation disruption",
-      "title": "WHEN AMERICA'S SKY STOPPED: FAA's Nationwide Grounding Exposes Vulnerabilities in US Air Traffic Control - FL360aero",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd2lhZDFoUU1lQlBIdnU0OFRSWWJCVDdEZ3NOMXNUazVSQkRnaXltcnhlbFQ1dVJHejctRlFIWUtwUWJVdVJ1RmdMTS1fa3NGRHp2UGluNmxySjNJSm1fSW96UW41emdoQllvVGl0QUNFbTlnSFJBUmdpNmZEeWxIa1c4QjVmYzdaeGQ2UUROeXpEOGc0TmUxSXd2bFNqbWpqMmdXa21KbFktVUwtd0hhdUtZTWliZzV2dTdGdjQ3aUVmcEZ3UnpnUm1mRk1oaU9tdTJV?oc=5",
-      "published": "Sat, 14 Nov 2026 08:00:00 GMT",
-      "source": "FL360aero"
-    },
-    {
-      "topic": "Airspace and aviation disruption",
       "title": "UPDATED: Middle East airspace closures ground major airlines and disrupt flights worldwide - Airline Ratings",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYU95dGh3VHV6UDh3TFg1bjJ3UnlNMlYtSkNSbk9QZHMwckVnMWxGcXpVNHR6QXlSR1FYanZpZy0xNWRZOWszWlZ4ZkxkU3hHd0RtN2VPTEk4eHcycTROem1DSmJTVl84X0t2Y3o5bkRtdndyLVlIYm56TGNsVlhlcmlGRkNTT3FXbEdHZy1YUDF6R2RCdjhDQVdYLUl4U0tLWVk5ZTdsb1QtUXVHQ3IwNmtuUEpnTW50TDBVU09ZNld6cHBUaldTMDlUaERwNF9jOUVjbQ?oc=5",
       "published": "Mon, 02 Mar 2026 08:00:00 GMT",
@@ -365,10 +351,24 @@
     },
     {
       "topic": "Airspace and aviation disruption",
+      "title": "Riyadh airport to remain closed until October 17 as airlines cancel hundreds of flights - Air Data News",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2hTeExsLURxNkNHdjFkTmg1TG13bzVqeTFxeHFKcGpGVGlodmE3OWpkNUp6VXYzaVFrMU14TWd2cXFqbEJvdzZwdGVKVG9JVHhJeE5lN2hBRmxJaVFaTGhXSU1VUjl0V25xZGZQU1lZXy1PR1VpZDZRMUhUTWN4MEc1NlREV3JJV2NMY1pQUFNacC1VNU1mRnAzZ0lXZ1lWTG9OZDJJUWJBNkVBeEVlQ1lSMjR5OUU?oc=5",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "source": "Air Data News"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
       "title": "Iran impact: These airlines have cut or adjusted Middle East flights - Aerospace Global News",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm5BZi13aFFkUURfNDBacVpyX0RaUlR4MFRsV3pzbFV3WnFDV0ViLUVYYVlacE1YWUJZR0FCTjhtY3RqdE1seXlpa09DeFZoYUFMLTR5UGE3NGtsRkQ3UF93LU5VYUxnX243Y3pPMy1SQ2Nra3pIc3dmSE13S0l2RFVnTUl1MDJfOWc?oc=5",
       "published": "Fri, 27 Feb 2026 08:00:00 GMT",
       "source": "Aerospace Global News"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
+      "title": "'Pakistan's airspace remains fully open', PAA denies partial closure reports - Geo News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlUwcDRDSHlNQU1rTVNSVVBCaTVjeVBLSE5VQTNkLVVEZVg4bWNqdG5nY09HRzlWWGdPTzQ0SnhJeFFXN1IwWS1xMG5uamF4SG5PU1ZPaEMxczhGcEN5TkI0NjJVNkVUeEtxeUdfU0ozbFVrc05MLWZ1S3o5b0VYTHdlV3MxUThDMGxRNE8ydHZ2bnpLM3VnT0FkVTM5VEp3azBMVmpzNEo?oc=5",
+      "published": "Tue, 03 Mar 2026 08:00:00 GMT",
+      "source": "Geo News"
     },
     {
       "topic": "Critical infrastructure",
@@ -435,13 +435,6 @@
     },
     {
       "topic": "Official travel and safety advisories",
-      "title": "Is it safe to travel to the Middle East right now? Latest advice - The Times",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGtMcFNtcGZfU2RmNFhNMzVkVU1jNW14c1N2REo5dl9RcUtCaUdTeGxlMElwdlFmY2JKb2pSNGdEZ25PTjdHd2lkbGJNLUZfUGFUNFcyR3lWRGRmNFBaWEgzRnlFZ0RkLTdDMXZhQzg2eHpMWmlKanM1LUhZOVVZSG1OeGY2ZVNUbGwzbEpiV3l4ZVdoaUVKUVdubU1hRFZ2c3I0YQ?oc=5",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "source": "The Times"
-    },
-    {
-      "topic": "Official travel and safety advisories",
       "title": "Is it safe to travel to Saudi Arabia? The latest advice as the kingdom intercepts Houthi fire - Condé Nast Traveller Middle East",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEczOVpCcGV2aXNpWGhuUjA0MHZ2M2RFZFRfU2k3SUo3WVN4eDl1YTNRdDJqSUY5SFFNZGFfODIwVkEwc3I5U1ZBZmxfaDVqNnd0WHRsOFFTUG5hQlN3ZVBaUmhMRnJvVlBZbFNoYjVPdXBJamNFVWxGbkstcXFmdEdWVmRUVVd5VlFOZ1ZBUklfZlk0ampfbmNobndwNzR1MmpkVHdKYmpPVXoyeGQ4X1hNeTg2RVJfVmZ6RkxRYVdBN0ZDUVlV?oc=5",
       "published": "Fri, 18 Dec 2026 08:00:00 GMT",
@@ -453,6 +446,13 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
       "published": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "The Independent"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Is it safe to travel to Dubai right now? Latest advice - The Times",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXzhYTlJhbGRuRnRhaGNRNk1qcDN3bWMtalg5bUVreEZsM3FSSXE3SjB4a05oN0hFX1Y4aUZPb1lGdnRuUjhLd0xqQlFva21Ia3lxMFp3V2dsSUR2WFc0ZVhVNC1zbGh0djNlVmxKNm0tUE9MOUNWYUt3cUVFa3dUUk0wVTM0QQ?oc=5",
+      "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "source": "The Times"
     }
   ]
 }
