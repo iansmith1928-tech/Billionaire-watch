@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:50:23.398345+00:00",
+  "updated": "2026-12-28T18:41:41.105901+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -111,6 +111,13 @@
         },
         {
           "topic": "Airspace and aviation disruption",
+          "title": "Riyadh airport closure extended as airlines suspend flights - ITIJ",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTDF4Vm5xbVpVVldLbTdjLTVKUGs2NHpBTDFncG8wS2VOWlJ4ckZHdjg2Y0VVVndaUG9xSTFyb25FT1JxZzU2bThObDNGTV81UU1pVDU0Z2F6NXBoZVdzbm1tMUIxSXBrSmRJSU1vUnAzT0NfVmdNUmh1M3BQZHN5cGVUYXpEYUUxV0o4ZlJCdlg0OVE?oc=5",
+          "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+          "source": "ITIJ"
+        },
+        {
+          "topic": "Airspace and aviation disruption",
           "title": "Riyadh airport to remain closed until October 17 as airlines cancel hundreds of flights - Air Data News",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2hTeExsLURxNkNHdjFkTmg1TG13bzVqeTFxeHFKcGpGVGlodmE3OWpkNUp6VXYzaVFrMU14TWd2cXFqbEJvdzZwdGVKVG9JVHhJeE5lN2hBRmxJaVFaTGhXSU1VUjl0V25xZGZQU1lZXy1PR1VpZDZRMUhUTWN4MEc1NlREV3JJV2NMY1pQUFNacC1VNU1mRnAzZ0lXZ1lWTG9OZDJJUWJBNkVBeEVlQ1lSMjR5OUU?oc=5",
           "published": "Mon, 12 Oct 2026 07:00:00 GMT",
@@ -136,13 +143,6 @@
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYU95dGh3VHV6UDh3TFg1bjJ3UnlNMlYtSkNSbk9QZHMwckVnMWxGcXpVNHR6QXlSR1FYanZpZy0xNWRZOWszWlZ4ZkxkU3hHd0RtN2VPTEk4eHcycTROem1DSmJTVl84X0t2Y3o5bkRtdndyLVlIYm56TGNsVlhlcmlGRkNTT3FXbEdHZy1YUDF6R2RCdjhDQVdYLUl4U0tLWVk5ZTdsb1QtUXVHQ3IwNmtuUEpnTW50TDBVU09ZNld6cHBUaldTMDlUaERwNF9jOUVjbQ?oc=5",
           "published": "Mon, 02 Mar 2026 08:00:00 GMT",
           "source": "Airline Ratings"
-        },
-        {
-          "topic": "Airspace and aviation disruption",
-          "title": "Airport in Texas closed after Mexican drone breaches US airspace - Sky News",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVpjaF9ZWFU1ZE4ta3BUa1BZTlowWUZva3FpUUk1YVFHN0p0U1YtY3VTQWlYaW5XUWVROVlLVjVxY3kyaEVzY0xMdVBSZXFzV3RlOWY5bDZhUVNIS1oyVTMyN2JqQklXc2NwMVFDTWFFS3ExUnlVbnMyNGh5M1RoV2REYktwTUdzWE15UUE5WG03RGs?oc=5",
-          "published": "Wed, 11 Feb 2026 08:00:00 GMT",
-          "source": "Sky News"
         }
       ]
     },
@@ -337,6 +337,13 @@
     },
     {
       "topic": "Airspace and aviation disruption",
+      "title": "Riyadh airport closure extended as airlines suspend flights - ITIJ",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTDF4Vm5xbVpVVldLbTdjLTVKUGs2NHpBTDFncG8wS2VOWlJ4ckZHdjg2Y0VVVndaUG9xSTFyb25FT1JxZzU2bThObDNGTV81UU1pVDU0Z2F6NXBoZVdzbm1tMUIxSXBrSmRJSU1vUnAzT0NfVmdNUmh1M3BQZHN5cGVUYXpEYUUxV0o4ZlJCdlg0OVE?oc=5",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "source": "ITIJ"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
       "title": "Riyadh airport to remain closed until October 17 as airlines cancel hundreds of flights - Air Data News",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2hTeExsLURxNkNHdjFkTmg1TG13bzVqeTFxeHFKcGpGVGlodmE3OWpkNUp6VXYzaVFrMU14TWd2cXFqbEJvdzZwdGVKVG9JVHhJeE5lN2hBRmxJaVFaTGhXSU1VUjl0V25xZGZQU1lZXy1PR1VpZDZRMUhUTWN4MEc1NlREV3JJV2NMY1pQUFNacC1VNU1mRnAzZ0lXZ1lWTG9OZDJJUWJBNkVBeEVlQ1lSMjR5OUU?oc=5",
       "published": "Mon, 12 Oct 2026 07:00:00 GMT",
@@ -362,13 +369,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYU95dGh3VHV6UDh3TFg1bjJ3UnlNMlYtSkNSbk9QZHMwckVnMWxGcXpVNHR6QXlSR1FYanZpZy0xNWRZOWszWlZ4ZkxkU3hHd0RtN2VPTEk4eHcycTROem1DSmJTVl84X0t2Y3o5bkRtdndyLVlIYm56TGNsVlhlcmlGRkNTT3FXbEdHZy1YUDF6R2RCdjhDQVdYLUl4U0tLWVk5ZTdsb1QtUXVHQ3IwNmtuUEpnTW50TDBVU09ZNld6cHBUaldTMDlUaERwNF9jOUVjbQ?oc=5",
       "published": "Mon, 02 Mar 2026 08:00:00 GMT",
       "source": "Airline Ratings"
-    },
-    {
-      "topic": "Airspace and aviation disruption",
-      "title": "Airport in Texas closed after Mexican drone breaches US airspace - Sky News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVpjaF9ZWFU1ZE4ta3BUa1BZTlowWUZva3FpUUk1YVFHN0p0U1YtY3VTQWlYaW5XUWVROVlLVjVxY3kyaEVzY0xMdVBSZXFzV3RlOWY5bDZhUVNIS1oyVTMyN2JqQklXc2NwMVFDTWFFS3ExUnlVbnMyNGh5M1RoV2REYktwTUdzWE15UUE5WG03RGs?oc=5",
-      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
-      "source": "Sky News"
     },
     {
       "topic": "Critical infrastructure",
