@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:12:01.937653+00:00",
+  "updated": "2026-12-28T12:50:16.427564+00:00",
   "notice": "Headlines are collected from Google News RSS. They are not independently verified.",
   "articles": [
     {
@@ -26,6 +26,20 @@
     {
       "category": "general",
       "topic": "billionaire news",
+      "title": "How Fortnite Billionaire Tim Sweeney Turned Epic Games Into A Powerhouse—And Is Now Going ‘All In’ On AI - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTmJSODNaMERBM3NFbWFEaENrdzVQd0RrbVVMalljTGtnQWUtcFhLY1p6YkxzSU1fNXA1cEhWOV9mVzVmOFhNenlTVVp2Z0NEMWxDVXdCQzJMZ1B4b090R3NDWHc4bDY3ZFZ1YXZjMHVHOUROTDZrRk9ISFd4VTBRbnVyMWRSYUkyeTIxNEZUQkdxMnkzXy0tNU5FTmNyZw?oc=5",
+      "published": "Mon, 28 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "category": "general",
+      "topic": "billionaire news",
+      "title": "Britain's most expensive renovation project is pictured - Daily Mail",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmZ1OER4VnhRRUNTbWszUXQ2X1JGcm8ybWJlNmUyUEVyV2pjamFlOVFUQ0xFdzBQdlM1aWZ1YWxtbW02dk5HaWlDNnlkQnhZWGlqcklMWllTc2JRVFRkcl9UNTZLaUVQTFVJU3NwMVZIN2V5TWJaMjJpTWdBdnd1N2VuQmp5R2Q5b0NDRUJwZkNGaHJkUk5Xb0xaNy12Y0d1LTFxUTN5Q0VlaFlJN2cteHo3aTBNbEFZbU5HSzY4Y2R4Zw?oc=5",
+      "published": "Mon, 28 Dec 2026 10:47:58 GMT"
+    },
+    {
+      "category": "general",
+      "topic": "billionaire news",
       "title": "The $320,000 job that’s safe from AI: cooking for its billionaires - The Times",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTNRbXZKU0FYc25rLXAxQUlFeFdkclQ2cmF5YjBYSWtiUG5YaGpfUV9fZjF6SU5MeGRYamRuVEJyVXlfZHd0X0oxY2pJTlkta3p5M0t4SnVOck11aTc2V3h3U1N3WThmeVBXSzNGdklOY3hWSWxGM2czZWZ6anVvTjNPQV93eDRCRDdlTEltcDZ6U0I4WFh4RmpJNTRkWkljRXZvTlFVci0wZmZzSW01Z3BjNFN4aXd0ajI4?oc=5",
       "published": "Fri, 25 Dec 2026 16:36:19 GMT"
@@ -33,9 +47,9 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "What Bill Gates, Elon Musk And Other Billionaires Say About AI’s Risks - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObExnSlBYSHRqMGJhaU5VUzNMLUJEaF9rMHVHLTNzeFFCc3BjanpoQXNqNHRxcEYzclNXUUlMLUcyMmtONk5pcktmMks0a0JBTUxwaEpNaThsNE90c3ZtVERndEM4dFM3VzRnN3lZWDZJYzBXV0ZscHB1djJOVmk3UmZIRFpKbmVyemdtVHQwXzBVdTNRTl9SZDJtbGQtYkltVjh5YktMNVFHWHhYT1BVRjllZkFSMzVqX01mN29SLVIxdkwtNWFN?oc=5",
-      "published": "Fri, 25 Dec 2026 11:30:00 GMT"
+      "title": "He Used to Play in the Premier League - Now He’s Engaged to a Billionaire Heiress - GiveMeSport",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVJITEZoRktTWHU1clpVcXBZaHFrTGJxUUFZZXQycGdHQUtZMGVfNjRIa2MtUENJOTVKV0xoTlFYX2RnaUl4Z3ktczJ6YURXcmthLWMtSHhVRnR2LU9PcGJ6QVNsYVVnSGJ1Y3BPMUZXa09wV0FOMThxMXV3ZmF5aloxYnZjTWkxU3c0WVJoZlhuMTZOaDlKalpheUJOdXFE?oc=5",
+      "published": "Sat, 26 Dec 2026 16:06:41 GMT"
     },
     {
       "category": "general",
@@ -45,18 +59,60 @@
       "published": "Fri, 25 Dec 2026 19:13:00 GMT"
     },
     {
-      "category": "general",
-      "topic": "billionaire news",
-      "title": "Rat war in ritzy Chicago enclave as billionaires blamed for invasion - Daily Mail",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWNuY1RWc2hFejh3SmFkMnBCdnIxdF9SMEZkd2VYX2pvUDd0UDZ1dGs2VVJlQmc4b2IwM0ZqZEFudDRoOVZzaXQzVUtOR0FiYUVwdWVjRFBrYTNaY0h3OHItNmhqRzFOTW45WFVkMC1fT3I4NDNrbkVXM1pNRHJZUkpQWG1UemhSNDdwV0ZUYw?oc=5",
-      "published": "Sun, 27 Dec 2026 17:29:39 GMT"
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "California billionaire tax defeated as oligarchs secure constitutional ban on future wealth taxes - World Socialist Web Site",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWnpqSFNGWF9xLWJzTm9iUjJxeWV6N0p2UWNPNU96Wm9RU296ZnNBOFE3dWZsdlBINXItUzJDZ1F1YjFsYWtrX2xRelg0VXJIbFU0bTVNUUZBbHZ2bS1YOGE0MV9TYWly?oc=5",
+      "published": "Mon, 28 Dec 2026 04:49:55 GMT"
     },
     {
-      "category": "general",
-      "topic": "billionaire news",
-      "title": "He Used to Play in the Premier League - Now He’s Engaged to a Billionaire Heiress - GiveMeSport",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVJITEZoRktTWHU1clpVcXBZaHFrTGJxUUFZZXQycGdHQUtZMGVfNjRIa2MtUENJOTVKV0xoTlFYX2RnaUl4Z3ktczJ6YURXcmthLWMtSHhVRnR2LU9PcGJ6QVNsYVVnSGJ1Y3BPMUZXa09wV0FOMThxMXV3ZmF5aloxYnZjTWkxU3c0WVJoZlhuMTZOaDlKalpheUJOdXFE?oc=5",
-      "published": "Sat, 26 Dec 2026 16:06:41 GMT"
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "China leads net gains as global billionaire count hits 3,302 - Nation Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNmxIR3VEWTZxOUdxRlJ5ZlVaZlhoSkZMNng5NUdiQUlGX2pYT3NBMy1KcDBaZGFJOVZGNjdGY0otNmRMcHZ0Wnp2dHVIUTdObnlnWndONTRFWG9xUEhuV3NR?oc=5",
+      "published": "Mon, 28 Dec 2026 07:01:00 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "Billionaire Wealth Above $50 Billion Nearly Quadrupled Its Share - CEOWORLD magazine",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN3ktSHI5WUxJR3pQSmxVZmhUOW1VOUk0WVRWdUplRndteG55RW1TaUpzM1l5em82WE01T3dYUUdZOGVaV2l0LUdRbGczaUdxVnZPUGVRYm5wQmhGQzdaS3JSUUs3TnZMTER6M3JPTWlBQ1I4TDBOblZ1TkZjdG4wVC0zeFVjclpkZUgxc0dFVUUwVkdEcjQ5M1FGYlE?oc=5",
+      "published": "Sun, 27 Dec 2026 04:14:03 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VRjh0UnA3Q3BQdjc5c05zUlhHLXAzdlc5cWJzTDdtNTZnMFRheXpqN1VJMG44dnh6OFlGLXRMYndTc0t1aEh6X2wtcDc2d25nODk4OHV5NU9TdzZvWVpCcDNVaU8xX3BJbUo3UG1JNEk?oc=5",
+      "published": "Mon, 28 Dec 2026 06:00:01 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "Billionaire wealth hit a record $19.7 trillion this year. Elon Musk, Jeff Bezos, and Michael Dell gained the most - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU09oeFNYdjV1OVdlSlBOMWdMVll3YlpPQTlxUG1meVgzWjQzSGtGblY2WEF3R19yOTFSSFMtSXlKODZnb2ZoYTZXdHhKVklzZG9CNTZvdGtvSDMxTXBSOUY3a3d5THduNkRTa3h1UWZKVUg1QWNWSkVoV3VwTDlMZHlDb1V4SkZkb2ZKTEZqMnI?oc=5",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "Britain slides down billionaire wealth rankings after Labour tax raids - The Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFVHRDBVZnptNGlqV2RGeDZaY3ByMWFvQTBZWUx6czB1el83YURPTnVfbnVCQ3ZoSEsyMXphdGdxTEdDRDhTNVh4VGhhNzZBcmIzY2paa1gwdEdyd20xRnh4VGRlTXBDdjhqNUFROG9yNWZNV3ZXcURtZFlSOVpPZnp2WEZSX1hHd3R3a24taUN1MTc5WXZSaUNoUUJkZFpzVU9ON0FYQXlUalU4?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026 - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHVUc21TQ1d4OGk4RDdWNE8wMWFON0tCeFI4cE4zSG5EUHNBNjVxZ09qRjVqVml1LW13Qkt3UFJUWExDaFY1U2UtZHNGNnBmWWxlMHJ6X0hOY000VjJRYUEtVmlOTWtNTVNKNnUxU3V0R1ZRRWV6QVJDZHRrSFdSNVVJUExhMTR3MVI4SnNtNUVCMTcyMHVFR1R2dDVkVWVhTjVRaURtbEJ5NUpt0gGyAUFVX3lxTE5ObnZmSFE3RHEzNmd5XzRNaE9tT3lscVFRNkk1YXJQbTlwT3M5azFteVBRQzF1dVQwMHY3Rl9tZEFxS1o0a3VfMDZlTGFKZlRWTk9WeDVRakNSTTRSek9xeDI3NUk0R29YaGZSTVZ0Q21ZQ3lIVGNySklvZ0l0UXFENGZzN1dRc1lndUZ4cHhPS2pORVA3VG1rMW5xYkMwTnZ1TzdfeHI5LVotSnNocFNfa2c?oc=5",
+      "published": "Wed, 23 Dec 2026 19:01:57 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "Global billionaire wealth swells to $20 trillion, UBS finds - Spear's Magazine",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN1JJLU5rOS16NmhZa1J2N2VvNENKN2F0bVJlOWs2RV9HQ3ZZVE5FNk5FbGtDdVhxWXFpX25wUHk1dTlCNHFEQkxzclk4YVVTRHFQdy1heUI0dlNkQ3l3RklOQXhVX19yM0hmMWY0YTl6cWVfWG5Ga1c1dHMxUUtGR0VjWEZUVTl1VVRSYkY5dm0?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "influence",
@@ -117,6 +173,13 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
+      "title": "Who Is the college dropout turned tech billionaire named The Economist’s best CEO of 2026? - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFZRd0tIU0dzcnFwRlVZbE5jVjJ6bmc3X2h1a2Z1OFFtcmJxcFozdHZfbUEzWjdPUzlZOGNsMkdzc19uQlBTbUVaZ1ZtekVJeFd3UTc1Rko2UlVfeWFIUlpnaXMxN1pOQ1lQN0YtR3hBcEpSaXVYYjVrb1A5YS1lNkxiSElWTTBicUxZbGlSdkxCX1JfWXlOeTY3SHVaOUNpLXlacVJ6SlFBUUNNSE1MSjEzekhtZU11N0s2SnVzMEFibVnSAcgBQVVfeXFMTjdMOF8yM1VWa1h5TnZWc1FQUTRhd1lFVHkzWl9zdlNaYWd2c3hDRkk5T2NMc1BFMWduLVhKUk5rMHJuZUFRd2FPN05BUUxSeGFRTi03X3NObG9IV2FWam1hRmYzZVlJdnJXQXkzd2lFai1CZ2puamZWMXNSamFqeUxUaHV5blNkUWxNaWNCWXp6MXJmVE13THhGbmZlMHFsV18zc0RsVUFBajQ4Z1ZvUW5FelpkUUxnTTFOQlc4aVdCYS1HRG9kbGQ?oc=5",
+      "published": "Mon, 28 Dec 2026 11:52:00 GMT"
+    },
+    {
+      "category": "technology",
+      "topic": "billionaire technology companies",
       "title": "South African billionaire sells $156 million in tech shares to expand luxury hotels across Britain, Italy and Africa - Business Insider Africa",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYUV0SU5xeTFhd1VwRkIzMWszb01IUVZGVDc1eFFMWFRERlNvOXNKaV9RbnYyMEZNeG1zbTRXb3JsUUlTWXg1SU9pWGRsMzBJRGhPWTdCdEVxMGpDV1BNZm5ubUx5TXpIODdCUlVZZm5qcHBpc05Sc1g3LTgxVkRUV0xFWGdhYzhrNWJpd0poNk1wOFNqMHZIZU1obVhSSEFiUnlleGc3cURjRTJ3M2NwYnBMdTZvbnBfd3JhTUM2M0oxdFQya2V1MXB3ZWlaaVQ5N0E3MA?oc=5",
       "published": "Fri, 25 Dec 2026 11:04:46 GMT"
@@ -159,16 +222,9 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "Why Africa is yet to have its own tech billionaire class - Businessfront",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JVk9iaE5sWWhXbjBsTER4LV9pRmkwOXk5RjM5TDkyU3lWTVk1M2hBUFhiQWUySXVJRkxRVDExSGVYWlVzWE1GYy1WNTcxVVZ4QXVockpyMHE5VzE3U1ZHc3pHbG5SMnZQcHNfUjJmYWxPcVZuOHl6MGM0eE1tQQ?oc=5",
-      "published": "Fri, 04 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "category": "technology",
-      "topic": "billionaire technology companies",
-      "title": "From Cargill to Google: Companies That Created Most Billionaires - Sada Elbalad English",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2hyR3ZXWEtKaElaZF9tYjFmQ2xTaloweXlURElGNDRkaFUySWxHV000SDBNckpSSmwwVTJiZkp6bGUtNHB6WVo4bERBSGdsVVhNcmhzdmZXZTVWVU5uT1V6ZXJ1cUpCM0Z4UlZxZm9QX1dKdWJNaW5KbU43OEh2MEIyY1JJcHM?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+      "title": "Tech Holds $103.8 Billion of Self-Made Women Billionaires’ Wealth - CEOWORLD magazine",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGlGcGMzc3JraGNNOENvZjNmQVVad0F1Q1dGRjJ6NExHd2ZrMDhtTFlzX3pjVGFSb2hRTmVGY0hlTVBFY2thVUxzMnp1Ry0wZWVhM1hQWGJYUy1rVXBrYVQ1LWt1Z3FBdzFsSVZHNWJ3MzJHbzlaVWJrQWZNR3ZoWTRmSU5hSmI5MC1DZkRtX1NSVy1yc2VuMmhSQ1k?oc=5",
+      "published": "Wed, 16 Dec 2026 06:22:18 GMT"
     }
   ]
 }
