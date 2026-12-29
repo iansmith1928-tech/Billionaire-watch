@@ -1,14 +1,7 @@
 {
-  "updated": "2026-12-28T18:41:33.601133+00:00",
+  "updated": "2026-12-29T01:13:35.214512+00:00",
   "notice": "Headlines are collected from Google News RSS. They are not independently verified.",
   "articles": [
-    {
-      "category": "general",
-      "topic": "billionaire news",
-      "title": "Global billionaire count tops 3,000 for the first time. Here's the country that had the most - Gulf Coast News and Weather",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQUZBSjB2bWp3SDVqaFlWT25MN1UyWEthU0h1NEo4czJrWVFJWHVIVzFmZXp5aS0zUGEwMlhTa3JZZkZRN0RrNWlWeDR1UzlrdzQxelN4bTRPMWtERGtkRlFLaEpZVUk3dU93VDVpVU1NSGdibzFzcDlPcFBpOXR5a0diUjdtSkllWkswc1NwYzBLSUJOd2c?oc=5",
-      "published": "Sun, 27 Dec 2026 11:00:00 GMT"
-    },
     {
       "category": "general",
       "topic": "billionaire news",
@@ -19,23 +12,23 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Uproar over billionaire’s ‘feudal’ plan for staff homes on estate - The Times",
+      "title": "Row over billionaire’s ‘feudal’ plan for workers’ cottages - The Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNG91YzRveVlyOHprMWJRQWZDZDAwcFFjS1JuaXAwWkxpVnRfRWh0N1dKVG85QUtOUGoxeHpDZ3c0aW5wYlh3Sm0teno0YnJjODJGeW1GaWRUUGFxUXpPMkVUQ2t0MnpkZm9rWDZSRmh0Ym9NQlBueldjS2ZmY1FkVkg1Tjh6bDBVS3hKc1V2alV2NEtiemFYX0FfUjVIUmJt?oc=5",
+      "published": "Mon, 28 Dec 2026 21:33:00 GMT"
+    },
+    {
+      "category": "general",
+      "topic": "billionaire news",
+      "title": "Billionaire accused of ‘feudal’ plan for staff homes on estate - The Times",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXB3UlR4NXdNUGVHZ1gydnA0MEtlZlF5TmViZk8tcUlKLTZQbWR6Qk5NNXAtN1RBYnZwVFBES1ZEQmFERjBtSUdPWjBsUkt6UW9ieWFOUDFDTHRHeThxc1NkNnlNYUdNZm5hNXFXRkhYSXRIeXI5Qk5EazBaXzdvLVVZampsOTRVdVpOaXdCS1dpUzJKMVpHZENwUDJCSHZiM3phd250cmp3N0d1aVZjUg?oc=5",
       "published": "Mon, 28 Dec 2026 17:32:39 GMT"
     },
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "AI start-ups face collapse in funding crunch, British billionaire warns - The Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLS1kaV91Mkw3WWJtR3ZPbk9rdmNqTUZmU0FoWUZJMlBfWmo0QlhiMVdGREZFOEw3NmR5TVR2QmZnQm1DcjVPWmJpdGpGYl9HVnVuU2RiRzR5eFhVSlBENzdIT28tYTY3aXdVVzVoN1E5dEF2ZVdkUGFDZnJxU0FsYTYyUGhia1RyZkxwdWhoTGlETlBrX1hmZlZqUERXbU5GNEUtbVA2Yw?oc=5",
-      "published": "Sun, 27 Dec 2026 17:32:00 GMT"
-    },
-    {
-      "category": "general",
-      "topic": "billionaire news",
-      "title": "We live next to UK’s biggest home renovation… £175m plans will ruin village - The Sun",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqYllZQmxmVGhwa2Z4c3haQ0RZMHJjUWI3SDg4YjJaZ0J3S05Yd3lCdE5LVTRpcGtJWUJ0WHBwZWo4UzZTSllKZ1U2b2EwdFpmWjBXUnFMMm9qU29Dd0lEN2RhUUNBQ2NkNFAwSVhtTktFSDNTSFNTaUtqY3J4cmc?oc=5",
-      "published": "Mon, 28 Dec 2026 14:45:00 GMT"
+      "title": "Billionaire branded ‘feudal’ in row over plans for staff homes on country estate - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVFRRVlHeEZoUEVyTWU5cFZlZU5iVzdWNWpwREJnUldkYVFzbkU0azZ6Y3Fxdld5a3JnQlh1amh4VW5obDc0WmtpUkE5dDFnbmY3cW5qVEd0UFY5blpHd3BMQkJpV1lTZFJLcUdudUF4amhyZVYwdmJZdzhyc015c20tVjZNbmllZ0VmX19DS2hvNjZJYlp4cDVuVDlsejIxT1ZB?oc=5",
+      "published": "Mon, 28 Dec 2026 22:49:00 GMT"
     },
     {
       "category": "general",
@@ -47,16 +40,23 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Nigerian billionaire Adebayo Ogunlesi is still searching for the Harvard employee who accepted his late a - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQOWZBTko5bE84V3pXbjk3bUZaUDVab3VFVXBzMlVVdHRPVDNTdVh6NkVJWVNFYnIyRFFBbDBOakRzbktDUU9SVXhZd2o0cnRLczR4R2hKYk5famlKdzVzLUQ0Ul9vUm5LcDlpZC1Eem5uVUJqdjhBblFzOVZqdHhJazRweWNBaFBvWVRidjBtMmNlUnB2elpkLU4zQWl0b0lNWE42STBnVGpVQzNwWmM4UGNuQnVjbThpTjhMN19YdXFiZGJ3OHZNa3FGcHJ3bGVrSFE3NFY0dTRqb1JOSk9ld2M3TzJUSEtIWG9Ncm5uY1JmVmhfVnJMYkFObmtnekFzM2NBY0tMcmpsU2IxUHVnV0pudEFpdlVESEpPdjZvU0hBZ2x2eEtnNHYyRl84RDZDQXZ3R09JQ0N0RVEwOHlLT0p5SVE0cEpnZmNtS3M5Uk9STHNwYlktMXRhX19GY2hndFVUTFRybjFEQm5feDgxNEdUbnNuQWE5cmQtSFdBa2lja3gzZHhJODJoM1dzNXFNYUxseXVLUTJPUWt5LVNNeXY1UnFtYjJ4bVHSAa8DQVVfeXFMTW1EbjVqV2ZGbWt1VzkzeWhwQ2JNR0xyUlZNdWo4RlpwQ0pWalZOa2pjX0Vkdk56ZFNPb3NkNF9KYVFCQS1NY2NsM21aaWRiaXdEcVNmWUZuRlYtbFNIU0pLemRlSWhZVHZ2MWM0c19vNDBpc1kzeVYtU2FEblVyd2xVeXpvSEphdmNIbW11NWJ0LXM0X1JzaWUzN3dCRThObThWdzE5cnUtT2NadlhLbGlBQUdocTRHNXNtVTJqRldOcTJ5c1ktZURHZG9VSFFvTHp4MlhBUjR2WTJvWE05UHFNa2QzZG9JUDRDREZrM2t2ejA0YUVIMndjVUxpNFkyeEZnZURObjJRa2d4M1N4Yl9EbFlaUHF5dEc4MUxsRzdqdjl1Vk1zNW93TWlfVU8walZEV0lxVVNzTkQtMUFaTkFWOFpBRWNVMUxMSkFGN3RVdVRUNkludjZ3RFlQOG9leExvQVNTTkhGenN1eDF1RWtKc3hRMm9pTF9oc1MzbDlKck1jWVpkSFI5YlZGMXA0Nno1NWh6cFFXRUdIVU42ZWVmREtlRnhtMVZUdHMtX28?oc=5",
-      "published": "Sat, 26 Dec 2026 07:39:00 GMT"
+      "title": "Elon Musk tipped to invest in Man Utd amid trend and after billionaire's admission - The Mirror",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUUZCUm84ZFVMdkF1YnotUkJuTHI4ZEozWmhLU2tsSm5DYVRPeFpNb1VWMFh5YnNTdWNrMjVBS1d1LWZseEM1WVRzbVlaTkVYU0xMT01Gb0JEbnpRc0dRMGloX182ZnU3QkVwNDA4Tzhvc3NCNW02NGRoWlJRbHpObnktdlF5emJoalHSAY8BQVVfeXFMTTZFZEJwcXBHXzgweFJaOV9oZWxfbFpiYUVDMFFkLU40RDF1ci1acUtNUVU1dEQ0eHhJMWkxeUVrWnUyUHhlbHlRLTcwSWI3X3gxUk9WeC16VnNwNEhsVnZUTUJhMzIzWXllOWJySlh4NXl2WGxVbi1XZVh3cC1PeVJ2T3AxejMzWFpqa3dneE0?oc=5",
+      "published": "Mon, 28 Dec 2026 20:15:00 GMT"
     },
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Rat war in ritzy Chicago enclave as billionaires blamed for invasion - Daily Mail",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWNuY1RWc2hFejh3SmFkMnBCdnIxdF9SMEZkd2VYX2pvUDd0UDZ1dGs2VVJlQmc4b2IwM0ZqZEFudDRoOVZzaXQzVUtOR0FiYUVwdWVjRFBrYTNaY0h3OHItNmhqRzFOTW45WFVkMC1fT3I4NDNrbkVXM1pNRHJZUkpQWG1UemhSNDdwV0ZUYw?oc=5",
-      "published": "Sun, 27 Dec 2026 17:29:39 GMT"
+      "title": "Global billionaire count tops 3,000 for the first time. Here's the country that had the most - Gulf Coast News and Weather",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQUZBSjB2bWp3SDVqaFlWT25MN1UyWEthU0h1NEo4czJrWVFJWHVIVzFmZXp5aS0zUGEwMlhTa3JZZkZRN0RrNWlWeDR1UzlrdzQxelN4bTRPMWtERGtkRlFLaEpZVUk3dU93VDVpVU1NSGdibzFzcDlPcFBpOXR5a0diUjdtSkllWkswc1NwYzBLSUJOd2c?oc=5",
+      "published": "Sun, 27 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "category": "general",
+      "topic": "billionaire news",
+      "title": "Nigerian billionaire Adebayo Ogunlesi is still searching for the Harvard employee who accepted his late a - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQOWZBTko5bE84V3pXbjk3bUZaUDVab3VFVXBzMlVVdHRPVDNTdVh6NkVJWVNFYnIyRFFBbDBOakRzbktDUU9SVXhZd2o0cnRLczR4R2hKYk5famlKdzVzLUQ0Ul9vUm5LcDlpZC1Eem5uVUJqdjhBblFzOVZqdHhJazRweWNBaFBvWVRidjBtMmNlUnB2elpkLU4zQWl0b0lNWE42STBnVGpVQzNwWmM4UGNuQnVjbThpTjhMN19YdXFiZGJ3OHZNa3FGcHJ3bGVrSFE3NFY0dTRqb1JOSk9ld2M3TzJUSEtIWG9Ncm5uY1JmVmhfVnJMYkFObmtnekFzM2NBY0tMcmpsU2IxUHVnV0pudEFpdlVESEpPdjZvU0hBZ2x2eEtnNHYyRl84RDZDQXZ3R09JQ0N0RVEwOHlLT0p5SVE0cEpnZmNtS3M5Uk9STHNwYlktMXRhX19GY2hndFVUTFRybjFEQm5feDgxNEdUbnNuQWE5cmQtSFdBa2lja3gzZHhJODJoM1dzNXFNYUxseXVLUTJPUWt5LVNNeXY1UnFtYjJ4bVHSAa8DQVVfeXFMTW1EbjVqV2ZGbWt1VzkzeWhwQ2JNR0xyUlZNdWo4RlpwQ0pWalZOa2pjX0Vkdk56ZFNPb3NkNF9KYVFCQS1NY2NsM21aaWRiaXdEcVNmWUZuRlYtbFNIU0pLemRlSWhZVHZ2MWM0c19vNDBpc1kzeVYtU2FEblVyd2xVeXpvSEphdmNIbW11NWJ0LXM0X1JzaWUzN3dCRThObThWdzE5cnUtT2NadlhLbGlBQUdocTRHNXNtVTJqRldOcTJ5c1ktZURHZG9VSFFvTHp4MlhBUjR2WTJvWE05UHFNa2QzZG9JUDRDREZrM2t2ejA0YUVIMndjVUxpNFkyeEZnZURObjJRa2d4M1N4Yl9EbFlaUHF5dEc4MUxsRzdqdjl1Vk1zNW93TWlfVU8walZEV0lxVVNzTkQtMUFaTkFWOFpBRWNVMUxMSkFGN3RVdVRUNkludjZ3RFlQOG9leExvQVNTTkhGenN1eDF1RWtKc3hRMm9pTF9oc1MzbDlKck1jWVpkSFI5YlZGMXA0Nno1NWh6cFFXRUdIVU42ZWVmREtlRnhtMVZUdHMtX28?oc=5",
+      "published": "Sat, 26 Dec 2026 07:39:00 GMT"
     },
     {
       "category": "wealth",
@@ -82,16 +82,16 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VRjh0UnA3Q3BQdjc5c05zUlhHLXAzdlc5cWJzTDdtNTZnMFRheXpqN1VJMG44dnh6OFlGLXRMYndTc0t1aEh6X2wtcDc2d25nODk4OHV5NU9TdzZvWVpCcDNVaU8xX3BJbUo3UG1JNEk?oc=5",
-      "published": "Mon, 28 Dec 2026 06:00:01 GMT"
+      "title": "Global Billionaires Shift 2027 Asset Allocation: Adding Developed-Market Stocks, Reducing Private Credit Holdings - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FX3JHNTlqVGZmaDVjZGV3OFJGWC1UMnlmQWNVZU9Dcldtdk5SQmwxeHNucG1nandBYXprZHE2YXBPZ1lZSWVLc3BaVHdDdlcyaGtMM09kVGtZMWc0X0ZvMy1HM2hEQU02VGJya2JtUWM4bFVGT2c?oc=5",
+      "published": "Mon, 28 Dec 2026 13:35:00 GMT"
     },
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "Why can’t the super-rich pay their fair share? - News Decoder",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1cElkOUlTRGhHX0ZabE1ENmh3ejlHaC13ZFAtNFFtMjJQZzUzUkZyWm5YU2wyNkkwZjB1RWdnQWV1UVFKS3pkQ01QSUVKcndhSTdlVXotak5uSjZBSjJnRjVOUVdjbkdXaFhjdldqMllxeUVSLVNrNjR3?oc=5",
-      "published": "Mon, 28 Dec 2026 13:21:38 GMT"
+      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VRjh0UnA3Q3BQdjc5c05zUlhHLXAzdlc5cWJzTDdtNTZnMFRheXpqN1VJMG44dnh6OFlGLXRMYndTc0t1aEh6X2wtcDc2d25nODk4OHV5NU9TdzZvWVpCcDNVaU8xX3BJbUo3UG1JNEk?oc=5",
+      "published": "Mon, 28 Dec 2026 06:00:01 GMT"
     },
     {
       "category": "wealth",
@@ -110,16 +110,16 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "'This wealth concentration is sacrilegious': Ex-NITI Aayog VC calls for redistribution as billionaire wealth hits $19.7 tn - Business Today",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRlhVSng2cDRVclVkUmRVRGloV25LZU9lVWVQdVZIVkxGcy0wVERzQjNkV3FxYk9HM3RHbzdEREFxajRkdGt5QUhxRWx3YnZnSXFKeUtyOGNaX1FweG53QnFGMXUwLTZFMVF2a20ta1o4SFNQZmh3RmxDMjRreFdNX0w0U0RDUTduS0s4WW4tQTZ1ZVZ2RlMzaVdPcG1GaDk1bE56d0szakZfSEduUjk3bFIxcWZUUVhMV09kQklxMUQ5VUl3LVdKM2htYTJ5MlFYT1RfM01aejdhcmE3TkRzYmFFYVlnOXdTZzdIaUZaX2FFRE12Y3RUSzJJVi1hM0xycEp1dWJGcljSAY4CQVVfeXFMT1NVYWFWeW9Dc00yTFo5MUx0TkpzdUNfZFlOdUFraEJfTTZHdDhsb2lGN2ZHQTZma19ab1pOOERUa0pyeFRzek5aeEN5ZldkY09EMlIza214c2hSRFVFMF9SRW9QSHVkNlVqZ1hBTDJ4bnA5SVgza1NLNXNwVTROUXV1VlhoYzZMQmtFSEltNzRzYThxUFVDUWsxS0w2eGNJV2pubFhvYWNUMHV3VGZ4VnhyaVZCMEhyLUFpOGZmNW1rNXR0TngtSC1FZlYwcjBHd0RnbWR1MjFZRmExUEw5VGtwNkxGV3VLcnpJcktJR1VNQ2R0dHJYZ0U5ckFmZlZ0blN0UnM1Vi1MQkt3MlVR?oc=5",
-      "published": "Mon, 28 Dec 2026 17:10:42 GMT"
+      "title": "Why can’t the super-rich pay their fair share? - News Decoder",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1cElkOUlTRGhHX0ZabE1ENmh3ejlHaC13ZFAtNFFtMjJQZzUzUkZyWm5YU2wyNkkwZjB1RWdnQWV1UVFKS3pkQ01QSUVKcndhSTdlVXotak5uSjZBSjJnRjVOUVdjbkdXaFhjdldqMllxeUVSLVNrNjR3?oc=5",
+      "published": "Mon, 28 Dec 2026 13:21:38 GMT"
     },
     {
       "category": "influence",
       "topic": "billionaires political influence",
-      "title": "The sinister influence of crypto billionaires on our politics | Letters - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVVd5aGR1b2YweEFTZFdDeUNjdVNfck5Da0xQRXc1Q1hoY2hrWG45V3JKdlRZSFY4bWdNRV9iS1FoNWVYa1lnOFB4ZTJlbWpHejVjUnhvYk0xSVVDOTZNcTN4LWx1d2VKZTJ4dG13bHEwR21SV1lZckhRV21DbnhwSW5mM19rbmx6a0l4VjNwbWRoTzBWSnk5VEdjMnR5LTByVndJb29jOWotWFU4SlVCNVZR?oc=5",
-      "published": "Tue, 15 Sep 2026 07:00:00 GMT"
+      "title": "Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2xCbEp1S05BMUVRZWlhNmotTGRMYXFFMENCNlJBblZyRjMyazgzT196V0pEYVdLc2VyaEQzMDV5U3doZDEyeG1uZ1JWcTN5d2pqbmg3bEZ2U3JBdThUUkJPbnAyRlBsdC1mM1BXLW1FaXJLS3ZXbE1nc1A4LVlOUXdZWE53Q3Y0MXhaWG43bHp4NXpYZEJBNG15WGZaU3R1Umt4RVpaT0NVdUp2OVFJeEZYNXRZejdZNnhDRjlleHhjOXM?oc=5",
+      "published": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "influence",
@@ -201,13 +201,6 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "South African billionaire shifts $156m from tech stocks to luxury hotels - African Insider",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeTBkZU13aWROYUg3Vm4tSHpLQ25MRmlINm9LZ081by1VMGNLTlNWeWVzYldlRlBMdEc4d1F3X2lfdUlhdTVzUnpOZkFVZjlVMlBmM2VFbmNGTC1WckpHbUlKd0thM01laGNhYjZXTHNubGRmM0h1X09PRHllV0FEOFRhclJxU1U3VV80QXJnc09fel9SLVZsM2JhQUFZbWY5UURWa291OGZwWFBKa3k1VE9R?oc=5",
-      "published": "Sat, 26 Dec 2026 19:56:24 GMT"
-    },
-    {
-      "category": "technology",
-      "topic": "billionaire technology companies",
       "title": "AI is Too Important to Leave to Billionaires - Tribunemag.co.uk",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa29JeW9OR3YxOTh3LURJNzNfamo1QkdXQU92Zm5zUUs5MzRZVUNQbDVNa0ktMUxLOVNoaHVUZ2FuSUNTZklJZXJydUFoVGloNUtsSUd5ZjZzLTJfWHZ2WnByZWpIR2hsNGhrOWFIaF9UdXN0NXAzc0RYeUVIajVLeDdtZw?oc=5",
       "published": "Tue, 13 Oct 2026 07:00:00 GMT"
@@ -218,6 +211,13 @@
       "title": "Defense Tech’s Newest Billionaire Is A Little-Known Founder From Portugal - Forbes",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUXRFdlZOaUtHbGszdjFiRWlsemdsYk5SMmpnRFg4RjlpUUFuN25Oc0YxZ3dVRWljSHlZMjVRQjVBUVhCcThTSWx0V1hqNzF2eXVpZHJ2X1k0NlZ5WkxpUURKdXR5RDRsMjFTbXYwUG9xZGZIcm9LTzFvM0VEYlYtajhHTDBkSjF1alVzOGNtNGh4djlIT1E1RHpseFJucFh2RDVhaHRQZlJtMTR3ZUxhNlhJaUpvdTZEMEVHMHRYbTZrZ2JQanNHcmxlSQ?oc=5",
       "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "category": "technology",
+      "topic": "billionaire technology companies",
+      "title": "Why Africa is yet to have its own tech billionaire class - Businessfront",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JVk9iaE5sWWhXbjBsTER4LV9pRmkwOXk5RjM5TDkyU3lWTVk1M2hBUFhiQWUySXVJRkxRVDExSGVYWlVzWE1GYy1WNTcxVVZ4QXVockpyMHE5VzE3U1ZHc3pHbG5SMnZQcHNfUjJmYWxPcVZuOHl6MGM0eE1tQQ?oc=5",
+      "published": "Fri, 04 Sep 2026 07:00:00 GMT"
     },
     {
       "category": "technology",
