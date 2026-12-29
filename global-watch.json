@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:13:42.483759+00:00",
+  "updated": "2026-12-29T07:09:34.458750+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -166,6 +166,13 @@
         },
         {
           "topic": "Critical infrastructure",
+          "title": "Europe’s critical infrastructure under climate stress — lessons from 2026 - European Environment Agency (EEA)",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejl5UDlScmt4MG9zNkJ5aWh3ZjR6YXBmcGVzdzJNOFlSMjMxS1liSXZHUG9yYmdQRUlHWGZnX0RKSVZxOE9CV21YQjhkQ196bXBYS1NVSHJQUGtDaU5fMHB1ZmJpRHFoSU5MUVB1WS1NR3hLT2U3VEVxOGc2TFpJOXFnc2VHWHJkLXFnemlybV9vRTZDRmtBNm8yeFFBYXVheloxVGV2aW1BVG5OaF9kT3FpWVJQRzBKMmxxazV3?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "source": "European Environment Agency (EEA)"
+        },
+        {
+          "topic": "Critical infrastructure",
           "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
           "published": "Tue, 20 Oct 2026 07:00:00 GMT",
@@ -184,13 +191,6 @@
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT3g2SkxVVktLM1BwRl9HRkhwTjE0QThOVVI3bXZZNUV3NDhsYWdQVFR2VDZvUTlRczJlYWt2b2ZFMEtvcFJfcFBsclVwSDdtV01YaGR1QQ?oc=5",
           "published": "Mon, 16 Nov 2026 08:00:00 GMT",
           "source": "DIGIT.FYI"
-        },
-        {
-          "topic": "Critical infrastructure",
-          "title": "Resilience, civil preparedness and Article 3 - North Atlantic Treaty Organization | NATO",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUE3TDRKYm9ndE1KTnNkN2ZCZ3l4XzA2MGJueWhka3I2N2JVNGlJV3VjSDRZRmhPeWVjdGlCbVBfQUE1U3NkcFZSSjlveExWVDQyRUZBUHlPaFROMnlkZ3ptU05UVWxEX2hVckpJYzlRUVJBZ2ZBSFd1STdTUk85YmZkTFFyOUs1U0JUTzgtcUdNQmZCbktXRkJ3TXlHbnEwQU5V?oc=5",
-          "published": "Fri, 18 Sep 2026 07:00:00 GMT",
-          "source": "North Atlantic Treaty Organization | NATO"
         }
       ]
     },
@@ -386,6 +386,13 @@
     },
     {
       "topic": "Critical infrastructure",
+      "title": "Europe’s critical infrastructure under climate stress — lessons from 2026 - European Environment Agency (EEA)",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejl5UDlScmt4MG9zNkJ5aWh3ZjR6YXBmcGVzdzJNOFlSMjMxS1liSXZHUG9yYmdQRUlHWGZnX0RKSVZxOE9CV21YQjhkQ196bXBYS1NVSHJQUGtDaU5fMHB1ZmJpRHFoSU5MUVB1WS1NR3hLT2U3VEVxOGc2TFpJOXFnc2VHWHJkLXFnemlybV9vRTZDRmtBNm8yeFFBYXVheloxVGV2aW1BVG5OaF9kT3FpWVJQRzBKMmxxazV3?oc=5",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "source": "European Environment Agency (EEA)"
+    },
+    {
+      "topic": "Critical infrastructure",
       "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
       "published": "Tue, 20 Oct 2026 07:00:00 GMT",
@@ -404,13 +411,6 @@
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT3g2SkxVVktLM1BwRl9HRkhwTjE0QThOVVI3bXZZNUV3NDhsYWdQVFR2VDZvUTlRczJlYWt2b2ZFMEtvcFJfcFBsclVwSDdtV01YaGR1QQ?oc=5",
       "published": "Mon, 16 Nov 2026 08:00:00 GMT",
       "source": "DIGIT.FYI"
-    },
-    {
-      "topic": "Critical infrastructure",
-      "title": "Resilience, civil preparedness and Article 3 - North Atlantic Treaty Organization | NATO",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUE3TDRKYm9ndE1KTnNkN2ZCZ3l4XzA2MGJueWhka3I2N2JVNGlJV3VjSDRZRmhPeWVjdGlCbVBfQUE1U3NkcFZSSjlveExWVDQyRUZBUHlPaFROMnlkZ3ptU05UVWxEX2hVckpJYzlRUVJBZ2ZBSFd1STdTUk85YmZkTFFyOUs1U0JUTzgtcUdNQmZCbktXRkJ3TXlHbnEwQU5V?oc=5",
-      "published": "Fri, 18 Sep 2026 07:00:00 GMT",
-      "source": "North Atlantic Treaty Organization | NATO"
     },
     {
       "topic": "Official travel and safety advisories",
