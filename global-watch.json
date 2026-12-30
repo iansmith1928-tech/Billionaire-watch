@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:55:32.994312+00:00",
+  "updated": "2026-12-30T12:46:03.949997+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -152,6 +152,13 @@
       "articles": [
         {
           "topic": "Critical infrastructure",
+          "title": "Europe under digital pressure: How cyberattacks are threatening critical infrastructure - Latest news from Azerbaijan",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzliRk9LQ0M2VVFmVkNYNUU1UXZQb1c0Yk4zbjFaZzhPWjl1dVVhYlUxSmZ1RlJCck44VF8wUmcyMWhLekQwOUVYWFplMU9NWjNYVXNzSTlWbHJwNmFySmFIWjZqbWFJcEtiY1pmLTlyMlZzUE5OdWwzRk9MdWlxV2thZmhnY0hGQUZIV3h0U1NwQ25XM1EwMFE3RkMydDV5QW9wRWJReEpsbVk?oc=5",
+          "published": "Wed, 30 Dec 2026 11:36:49 GMT",
+          "source": "Latest news from Azerbaijan"
+        },
+        {
+          "topic": "Critical infrastructure",
           "title": "Energy Resilience Strategy - GOV.UK",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGJsNmhLWWlZSlJVVi1KZmxaUVY5Sk1UX3hpcE14X1dYcnZVaXpVcjNSMEx1QkVsZGUyT1NxRy1WUVVyZTlZTWQ1cFhFcVlTUzduYlFsZU1SSzN5UldkcWJ0YU5rTGY0YndzSDZxNllmUG03M2tZWHRGam5DT1hTSElHZERyOXhYYUlWelc4WnVNMER0UFZZYjdMNHE?oc=5",
           "published": "Thu, 10 Dec 2026 08:00:00 GMT",
@@ -184,61 +191,6 @@
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSldlY19OZHJDeVpXdTExcGRVTVVHcWxOLWQ2VzdlZ01feTE3MGs3aVVoM1V0M18weEEtWGV0LWpHSlJ4RmR2X21oWmRjOGg2Tk0wMnZ6eG5GSGFqcUlUbWVfLXdyZFFqMTRheUlwQzFxWGJ6VVUxaGRPSnNWd2JvVXlERQ?oc=5",
           "published": "Tue, 24 Nov 2026 14:19:28 GMT",
           "source": "King's College London"
-        },
-        {
-          "topic": "Critical infrastructure",
-          "title": "Are We Unprepared For Major Cyber Disruption? - DIGIT.FYI",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT3g2SkxVVktLM1BwRl9HRkhwTjE0QThOVVI3bXZZNUV3NDhsYWdQVFR2VDZvUTlRczJlYWt2b2ZFMEtvcFJfcFBsclVwSDdtV01YaGR1QQ?oc=5",
-          "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-          "source": "DIGIT.FYI"
-        }
-      ]
-    },
-    {
-      "label": "Official travel and safety advisories",
-      "headline": "6 recent public reports found",
-      "articles": [
-        {
-          "topic": "Official travel and safety advisories",
-          "title": "Thailand travel advice - GOV.UK",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKTUZFYVFJUnlNeTF3NnlJc25LRlMzd1pBVkJpSU9yUmRMdmRJd21Ta2tQeTA2Y0t0WWhzekp6RjFVZVR0cVF5YkpWUmNnRTRvb0JKYm9leW8zZnFMdkE?oc=5",
-          "published": "Tue, 22 Dec 2026 08:00:00 GMT",
-          "source": "GOV.UK"
-        },
-        {
-          "topic": "Official travel and safety advisories",
-          "title": "Saudi Arabia travel advice - GOV.UK",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LWHRJT2pZYkZoZlBXZnhOM3V0RG1lUVUtcGo1NDlKb1E2WUl4ZEo2R3N5SU56dHRFVUtaT1JtYXNNanJfZG9PdldyWjlwQjZyb09fMWczZlZWQVdSZlZPQ1hBMA?oc=5",
-          "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-          "source": "GOV.UK"
-        },
-        {
-          "topic": "Official travel and safety advisories",
-          "title": "Is it safe to travel to Saudi Arabia? The latest advice amid ongoing Houthi attacks - Condé Nast Traveller Middle East",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa24zNmtSUkpmekhjOWEzNVFSQzNLdVFJeGlDZzJsWGdsNnU2RDVFQ2o4NGZMQnM0NXhnTERhQWpHVzZPakEzVFhQdW5VZ0Y2SThEUzE1YmJFRmxxMW9SZHM2WGlTbjlMNUtZLUk4ZURTNkxNVjFYM0ZPX0FUYXo2OUJnQnMzeXNISDloSFFSajltek9WVmlMQUwyS1hzS083c0c5YUstYVU4VmdpSWRPWGRqTWVzNjBrOHc?oc=5",
-          "published": "Mon, 28 Dec 2026 10:11:45 GMT",
-          "source": "Condé Nast Traveller Middle East"
-        },
-        {
-          "topic": "Official travel and safety advisories",
-          "title": "Yemen travel advice - GOV.UK",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WXFNbVFBcU1XQk5qZ3o1S0kzdU5BVTA2OW1Xdkk2Wl9rU0VyaHBqM0NrNXFSMGJodE5KRFBGOHAySE52eDNBUjZYeThSUFBaXzZ1TkdwUThmZw?oc=5",
-          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-          "source": "GOV.UK"
-        },
-        {
-          "topic": "Official travel and safety advisories",
-          "title": "Is it safe to travel to the Middle East right now? Latest advice - The Times",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGtMcFNtcGZfU2RmNFhNMzVkVU1jNW14c1N2REo5dl9RcUtCaUdTeGxlMElwdlFmY2JKb2pSNGdEZ25PTjdHd2lkbGJNLUZfUGFUNFcyR3lWRGRmNFBaWEgzRnlFZ0RkLTdDMXZhQzg2eHpMWmlKanM1LUhZOVVZSG1OeGY2ZVNUbGwzbEpiV3l4ZVdoaUVKUVdubU1hRFZ2c3I0YQ?oc=5",
-          "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-          "source": "The Times"
-        },
-        {
-          "topic": "Official travel and safety advisories",
-          "title": "Is it safe to travel to Turkey? Foreign Office updates advice for tourists - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "source": "The Independent"
         }
       ]
     }
@@ -372,6 +324,13 @@
     },
     {
       "topic": "Critical infrastructure",
+      "title": "Europe under digital pressure: How cyberattacks are threatening critical infrastructure - Latest news from Azerbaijan",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzliRk9LQ0M2VVFmVkNYNUU1UXZQb1c0Yk4zbjFaZzhPWjl1dVVhYlUxSmZ1RlJCck44VF8wUmcyMWhLekQwOUVYWFplMU9NWjNYVXNzSTlWbHJwNmFySmFIWjZqbWFJcEtiY1pmLTlyMlZzUE5OdWwzRk9MdWlxV2thZmhnY0hGQUZIV3h0U1NwQ25XM1EwMFE3RkMydDV5QW9wRWJReEpsbVk?oc=5",
+      "published": "Wed, 30 Dec 2026 11:36:49 GMT",
+      "source": "Latest news from Azerbaijan"
+    },
+    {
+      "topic": "Critical infrastructure",
       "title": "Energy Resilience Strategy - GOV.UK",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGJsNmhLWWlZSlJVVi1KZmxaUVY5Sk1UX3hpcE14X1dYcnZVaXpVcjNSMEx1QkVsZGUyT1NxRy1WUVVyZTlZTWQ1cFhFcVlTUzduYlFsZU1SSzN5UldkcWJ0YU5rTGY0YndzSDZxNllmUG03M2tZWHRGam5DT1hTSElHZERyOXhYYUlWelc4WnVNMER0UFZZYjdMNHE?oc=5",
       "published": "Thu, 10 Dec 2026 08:00:00 GMT",
@@ -404,55 +363,6 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSldlY19OZHJDeVpXdTExcGRVTVVHcWxOLWQ2VzdlZ01feTE3MGs3aVVoM1V0M18weEEtWGV0LWpHSlJ4RmR2X21oWmRjOGg2Tk0wMnZ6eG5GSGFqcUlUbWVfLXdyZFFqMTRheUlwQzFxWGJ6VVUxaGRPSnNWd2JvVXlERQ?oc=5",
       "published": "Tue, 24 Nov 2026 14:19:28 GMT",
       "source": "King's College London"
-    },
-    {
-      "topic": "Critical infrastructure",
-      "title": "Are We Unprepared For Major Cyber Disruption? - DIGIT.FYI",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT3g2SkxVVktLM1BwRl9HRkhwTjE0QThOVVI3bXZZNUV3NDhsYWdQVFR2VDZvUTlRczJlYWt2b2ZFMEtvcFJfcFBsclVwSDdtV01YaGR1QQ?oc=5",
-      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "DIGIT.FYI"
-    },
-    {
-      "topic": "Official travel and safety advisories",
-      "title": "Thailand travel advice - GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKTUZFYVFJUnlNeTF3NnlJc25LRlMzd1pBVkJpSU9yUmRMdmRJd21Ta2tQeTA2Y0t0WWhzekp6RjFVZVR0cVF5YkpWUmNnRTRvb0JKYm9leW8zZnFMdkE?oc=5",
-      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "source": "GOV.UK"
-    },
-    {
-      "topic": "Official travel and safety advisories",
-      "title": "Saudi Arabia travel advice - GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LWHRJT2pZYkZoZlBXZnhOM3V0RG1lUVUtcGo1NDlKb1E2WUl4ZEo2R3N5SU56dHRFVUtaT1JtYXNNanJfZG9PdldyWjlwQjZyb09fMWczZlZWQVdSZlZPQ1hBMA?oc=5",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "source": "GOV.UK"
-    },
-    {
-      "topic": "Official travel and safety advisories",
-      "title": "Is it safe to travel to Saudi Arabia? The latest advice amid ongoing Houthi attacks - Condé Nast Traveller Middle East",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa24zNmtSUkpmekhjOWEzNVFSQzNLdVFJeGlDZzJsWGdsNnU2RDVFQ2o4NGZMQnM0NXhnTERhQWpHVzZPakEzVFhQdW5VZ0Y2SThEUzE1YmJFRmxxMW9SZHM2WGlTbjlMNUtZLUk4ZURTNkxNVjFYM0ZPX0FUYXo2OUJnQnMzeXNISDloSFFSajltek9WVmlMQUwyS1hzS083c0c5YUstYVU4VmdpSWRPWGRqTWVzNjBrOHc?oc=5",
-      "published": "Mon, 28 Dec 2026 10:11:45 GMT",
-      "source": "Condé Nast Traveller Middle East"
-    },
-    {
-      "topic": "Official travel and safety advisories",
-      "title": "Yemen travel advice - GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WXFNbVFBcU1XQk5qZ3o1S0kzdU5BVTA2OW1Xdkk2Wl9rU0VyaHBqM0NrNXFSMGJodE5KRFBGOHAySE52eDNBUjZYeThSUFBaXzZ1TkdwUThmZw?oc=5",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "source": "GOV.UK"
-    },
-    {
-      "topic": "Official travel and safety advisories",
-      "title": "Is it safe to travel to the Middle East right now? Latest advice - The Times",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGtMcFNtcGZfU2RmNFhNMzVkVU1jNW14c1N2REo5dl9RcUtCaUdTeGxlMElwdlFmY2JKb2pSNGdEZ25PTjdHd2lkbGJNLUZfUGFUNFcyR3lWRGRmNFBaWEgzRnlFZ0RkLTdDMXZhQzg2eHpMWmlKanM1LUhZOVVZSG1OeGY2ZVNUbGwzbEpiV3l4ZVdoaUVKUVdubU1hRFZ2c3I0YQ?oc=5",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "source": "The Times"
-    },
-    {
-      "topic": "Official travel and safety advisories",
-      "title": "Is it safe to travel to Turkey? Foreign Office updates advice for tourists - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "source": "The Independent"
     }
   ]
 }
