@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:43:39.302938+00:00",
+  "updated": "2026-12-30T00:45:09.860885+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -56,13 +56,6 @@
       "articles": [
         {
           "topic": "Evacuation and civil defence",
-          "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
-          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "source": "European Civil Protection and Humanitarian Aid Operations"
-        },
-        {
-          "topic": "Evacuation and civil defence",
           "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
           "published": "Tue, 03 Nov 2026 08:00:00 GMT",
@@ -70,10 +63,10 @@
         },
         {
           "topic": "Evacuation and civil defence",
-          "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
-          "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-          "source": "DIPR Nagaland"
+          "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
+          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "source": "European Civil Protection and Humanitarian Aid Operations"
         },
         {
           "topic": "Evacuation and civil defence",
@@ -88,6 +81,13 @@
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
           "published": "Mon, 12 Oct 2026 07:00:00 GMT",
           "source": "Facebook"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
+          "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+          "source": "DIPR Nagaland"
         },
         {
           "topic": "Evacuation and civil defence",
@@ -166,6 +166,13 @@
         },
         {
           "topic": "Critical infrastructure",
+          "title": "Europe’s critical infrastructure under climate stress — lessons from 2026 - European Environment Agency (EEA)",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejl5UDlScmt4MG9zNkJ5aWh3ZjR6YXBmcGVzdzJNOFlSMjMxS1liSXZHUG9yYmdQRUlHWGZnX0RKSVZxOE9CV21YQjhkQ196bXBYS1NVSHJQUGtDaU5fMHB1ZmJpRHFoSU5MUVB1WS1NR3hLT2U3VEVxOGc2TFpJOXFnc2VHWHJkLXFnemlybV9vRTZDRmtBNm8yeFFBYXVheloxVGV2aW1BVG5OaF9kT3FpWVJQRzBKMmxxazV3?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "source": "European Environment Agency (EEA)"
+        },
+        {
+          "topic": "Critical infrastructure",
           "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
           "published": "Tue, 20 Oct 2026 07:00:00 GMT",
@@ -184,13 +191,6 @@
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT3g2SkxVVktLM1BwRl9HRkhwTjE0QThOVVI3bXZZNUV3NDhsYWdQVFR2VDZvUTlRczJlYWt2b2ZFMEtvcFJfcFBsclVwSDdtV01YaGR1QQ?oc=5",
           "published": "Mon, 16 Nov 2026 08:00:00 GMT",
           "source": "DIGIT.FYI"
-        },
-        {
-          "topic": "Critical infrastructure",
-          "title": "Resilience, civil preparedness and Article 3 - North Atlantic Treaty Organization | NATO",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUE3TDRKYm9ndE1KTnNkN2ZCZ3l4XzA2MGJueWhka3I2N2JVNGlJV3VjSDRZRmhPeWVjdGlCbVBfQUE1U3NkcFZSSjlveExWVDQyRUZBUHlPaFROMnlkZ3ptU05UVWxEX2hVckpJYzlRUVJBZ2ZBSFd1STdTUk85YmZkTFFyOUs1U0JUTzgtcUdNQmZCbktXRkJ3TXlHbnEwQU5V?oc=5",
-          "published": "Fri, 18 Sep 2026 07:00:00 GMT",
-          "source": "North Atlantic Treaty Organization | NATO"
         }
       ]
     },
@@ -200,45 +200,45 @@
       "articles": [
         {
           "topic": "Official travel and safety advisories",
-          "title": "What Trump’s attack on Cuba means for your Caribbean holiday - The Telegraph",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTl5SVBjanp3bXRCeG9URy1PS2pqZU8yOVBHQkk0c2sya2NaUWdfRGp3WDZlTlBINHNlSUk4SVkxenhVMTdRR3loeUhzX2xfSktyWFpxdXQ1YUhFdlMtYXBrUkZ6VzRUQ245UDJBVjJKUW04VjEzclpUdy1RXzVfRw?oc=5",
-          "published": "Tue, 29 Dec 2026 11:39:00 GMT",
-          "source": "The Telegraph"
+          "title": "Thailand travel advice - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKTUZFYVFJUnlNeTF3NnlJc25LRlMzd1pBVkJpSU9yUmRMdmRJd21Ta2tQeTA2Y0t0WWhzekp6RjFVZVR0cVF5YkpWUmNnRTRvb0JKYm9leW8zZnFMdkE?oc=5",
+          "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+          "source": "GOV.UK"
         },
         {
           "topic": "Official travel and safety advisories",
-          "title": "Is it safe to travel to Cuba and the Caribbean right now? - The Times",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0dKSTF0ZGUwV0FyS3F4RHZaVnhhNmtUT0tHd3p6SlUtR2hieFdQRTJCNmtUa0c4aVRrQmNBX19kaERadDR2SG1EUW1WRXJMX2F4Rm9CU2x6WlNZcWFjTVNzUjU0VzhVNTl0YUFMbHFHaHpCNDBRT0NiQ3E1RzJRaklvb1NENV9jcjNoOWZUMWVrTWNiQzRvMFBuSm13cHJoSWdVT3RTZw?oc=5",
-          "published": "Mon, 28 Dec 2026 16:11:00 GMT",
+          "title": "Saudi Arabia travel advice - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LWHRJT2pZYkZoZlBXZnhOM3V0RG1lUVUtcGo1NDlKb1E2WUl4ZEo2R3N5SU56dHRFVUtaT1JtYXNNanJfZG9PdldyWjlwQjZyb09fMWczZlZWQVdSZlZPQ1hBMA?oc=5",
+          "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "source": "GOV.UK"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Is it safe to travel to Saudi Arabia? The latest advice amid ongoing Houthi attacks - Condé Nast Traveller Middle East",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa24zNmtSUkpmekhjOWEzNVFSQzNLdVFJeGlDZzJsWGdsNnU2RDVFQ2o4NGZMQnM0NXhnTERhQWpHVzZPakEzVFhQdW5VZ0Y2SThEUzE1YmJFRmxxMW9SZHM2WGlTbjlMNUtZLUk4ZURTNkxNVjFYM0ZPX0FUYXo2OUJnQnMzeXNISDloSFFSajltek9WVmlMQUwyS1hzS083c0c5YUstYVU4VmdpSWRPWGRqTWVzNjBrOHc?oc=5",
+          "published": "Mon, 28 Dec 2026 10:11:45 GMT",
+          "source": "Condé Nast Traveller Middle East"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Yemen travel advice - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WXFNbVFBcU1XQk5qZ3o1S0kzdU5BVTA2OW1Xdkk2Wl9rU0VyaHBqM0NrNXFSMGJodE5KRFBGOHAySE52eDNBUjZYeThSUFBaXzZ1TkdwUThmZw?oc=5",
+          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "source": "GOV.UK"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Is it safe to travel to the Middle East right now? Latest advice - The Times",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGtMcFNtcGZfU2RmNFhNMzVkVU1jNW14c1N2REo5dl9RcUtCaUdTeGxlMElwdlFmY2JKb2pSNGdEZ25PTjdHd2lkbGJNLUZfUGFUNFcyR3lWRGRmNFBaWEgzRnlFZ0RkLTdDMXZhQzg2eHpMWmlKanM1LUhZOVVZSG1OeGY2ZVNUbGwzbEpiV3l4ZVdoaUVKUVdubU1hRFZ2c3I0YQ?oc=5",
+          "published": "Fri, 20 Nov 2026 08:00:00 GMT",
           "source": "The Times"
         },
         {
           "topic": "Official travel and safety advisories",
-          "title": "Is it safe to travel to Cuba? Latest advice as UK and US raise level of warnings - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXVXZGQyaUFzM0NXZTFvT2VueXRHMDBJcVJPTG1jV2hxMzQ4VEtaTHA1Qk5ucEZrMlE2dkM2RlNRdXcyNndJcFBYeVE0TU1Dd0hkZ05jSWlJeXlNaWloUlpmRmpidDhrbFdMNVpxOWhqaTlYNnJYdDhmWGNVajhMODIxYlZ3Q2FJMV9Hck42MHEyODRlLVF0Zll6cnFWMzlPWnRBaUpvNDJ2czdi?oc=5",
-          "published": "Tue, 29 Dec 2026 11:20:00 GMT",
+          "title": "Is it safe to travel to Turkey? Foreign Office updates advice for tourists - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
           "source": "The Independent"
-        },
-        {
-          "topic": "Official travel and safety advisories",
-          "title": "UK Foreign Office updates Cuba travel advice following US military strikes on Havana - Manchester Evening News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcW5wU05xbC1BVE5iQ0ZSSUZONVZxX1J5Q2kzWnNpdTMxdTRZZlBPZTJiLXJIRVlmLWc3WDNya2RWM1lXcFJ6ZmRsYW11SW9sbzBrRUQ5ZkRtUGppVHVlbXBCRTdpQk9LYVZsMG5DdDZhc3ZkN0F5OGMzNHl3OE1vcFFrdnp4eWdDQ3NhTmE2WDBlX1gySFYxRkV1Z9IBoAFBVV95cUxQSHFKVHdtaHpzeHdHbktWMlpreHNnY2JmWF9rTGd5NlFYRUhRN25jcDNtTHBQRXdQMmtrZHhCX1hjVEp3aEhIY28yNTVPTjNCVWg5M3YxeURhUWxXMVFOQUVDSnRtVm93NTFNSHVCRXVOOTZmMGJyUDF1dG1NVEFNQ3dBallDQkE5V3RwazZ1YnBmQ2pmZG5pdWI4NWRMWEVJ?oc=5",
-          "published": "Tue, 29 Dec 2026 09:05:00 GMT",
-          "source": "Manchester Evening News"
-        },
-        {
-          "topic": "Official travel and safety advisories",
-          "title": "Poland voices concern and allies urge caution after US strike on Cuba - TVP World",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUVZpcXRSTUM2SGVOOG50Tzc0MU1OMTU5aGZVdHJ0dkJ1NFB3SUxfMGxSUFBEMnZpSEttTlhudlhHeXl3SnBRdmczQ2hLVDR1S2ZSLWthbWI5Z2x0bjNyc1VpZmpqZVU1Z0R3NnVlaHlkOW9TcFppMU9QZWNaWFNjS2VCVndpZ2VxOUE2S3NWSXRCVUVCMTR4dUQ4ckNha214Y3BjbzBRT1N3SEhmNXpzSWFYbG54VElhdExfelFIT2NWek9HeGhVYVFhbFUyZ0lTVE5JRmVMLWlPWjV0MXZvQ1hiTXFJdw?oc=5",
-          "published": "Mon, 28 Dec 2026 10:45:00 GMT",
-          "source": "TVP World"
-        },
-        {
-          "topic": "Official travel and safety advisories",
-          "title": "Foreign Office updates Cuba travel advice after US strikes on Havana - Travel Weekly - Home",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMG0wazJBNGl4ZGo0YWxSYmppVWZzZzEyeHNQYzc4RzR3RnNTQkNBRnR2QUxoMmpnb3VPUTFyUEVWTWhGa0x0TTR4RG92NE4taVc4TFhtUTJHWXRPN3BtU3pYRk9sd1kxQVVSMzJ5NjdJZGduRjZWUm8zT3p1WGoyX0hhVTNHVmg1T2V3NEFXbFVwVnNDS0FudjQ1N1BNb2tFb2tV?oc=5",
-          "published": "Mon, 28 Dec 2026 12:44:00 GMT",
-          "source": "Travel Weekly - Home"
         }
       ]
     }
@@ -288,13 +288,6 @@
     },
     {
       "topic": "Evacuation and civil defence",
-      "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "European Civil Protection and Humanitarian Aid Operations"
-    },
-    {
-      "topic": "Evacuation and civil defence",
       "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
       "published": "Tue, 03 Nov 2026 08:00:00 GMT",
@@ -302,10 +295,10 @@
     },
     {
       "topic": "Evacuation and civil defence",
-      "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
-      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "source": "DIPR Nagaland"
+      "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "source": "European Civil Protection and Humanitarian Aid Operations"
     },
     {
       "topic": "Evacuation and civil defence",
@@ -320,6 +313,13 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
       "published": "Mon, 12 Oct 2026 07:00:00 GMT",
       "source": "Facebook"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "source": "DIPR Nagaland"
     },
     {
       "topic": "Evacuation and civil defence",
@@ -386,6 +386,13 @@
     },
     {
       "topic": "Critical infrastructure",
+      "title": "Europe’s critical infrastructure under climate stress — lessons from 2026 - European Environment Agency (EEA)",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejl5UDlScmt4MG9zNkJ5aWh3ZjR6YXBmcGVzdzJNOFlSMjMxS1liSXZHUG9yYmdQRUlHWGZnX0RKSVZxOE9CV21YQjhkQ196bXBYS1NVSHJQUGtDaU5fMHB1ZmJpRHFoSU5MUVB1WS1NR3hLT2U3VEVxOGc2TFpJOXFnc2VHWHJkLXFnemlybV9vRTZDRmtBNm8yeFFBYXVheloxVGV2aW1BVG5OaF9kT3FpWVJQRzBKMmxxazV3?oc=5",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "source": "European Environment Agency (EEA)"
+    },
+    {
+      "topic": "Critical infrastructure",
       "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
       "published": "Tue, 20 Oct 2026 07:00:00 GMT",
@@ -406,53 +413,46 @@
       "source": "DIGIT.FYI"
     },
     {
-      "topic": "Critical infrastructure",
-      "title": "Resilience, civil preparedness and Article 3 - North Atlantic Treaty Organization | NATO",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUE3TDRKYm9ndE1KTnNkN2ZCZ3l4XzA2MGJueWhka3I2N2JVNGlJV3VjSDRZRmhPeWVjdGlCbVBfQUE1U3NkcFZSSjlveExWVDQyRUZBUHlPaFROMnlkZ3ptU05UVWxEX2hVckpJYzlRUVJBZ2ZBSFd1STdTUk85YmZkTFFyOUs1U0JUTzgtcUdNQmZCbktXRkJ3TXlHbnEwQU5V?oc=5",
-      "published": "Fri, 18 Sep 2026 07:00:00 GMT",
-      "source": "North Atlantic Treaty Organization | NATO"
+      "topic": "Official travel and safety advisories",
+      "title": "Thailand travel advice - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKTUZFYVFJUnlNeTF3NnlJc25LRlMzd1pBVkJpSU9yUmRMdmRJd21Ta2tQeTA2Y0t0WWhzekp6RjFVZVR0cVF5YkpWUmNnRTRvb0JKYm9leW8zZnFMdkE?oc=5",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "source": "GOV.UK"
     },
     {
       "topic": "Official travel and safety advisories",
-      "title": "What Trump’s attack on Cuba means for your Caribbean holiday - The Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTl5SVBjanp3bXRCeG9URy1PS2pqZU8yOVBHQkk0c2sya2NaUWdfRGp3WDZlTlBINHNlSUk4SVkxenhVMTdRR3loeUhzX2xfSktyWFpxdXQ1YUhFdlMtYXBrUkZ6VzRUQ245UDJBVjJKUW04VjEzclpUdy1RXzVfRw?oc=5",
-      "published": "Tue, 29 Dec 2026 11:39:00 GMT",
-      "source": "The Telegraph"
+      "title": "Saudi Arabia travel advice - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LWHRJT2pZYkZoZlBXZnhOM3V0RG1lUVUtcGo1NDlKb1E2WUl4ZEo2R3N5SU56dHRFVUtaT1JtYXNNanJfZG9PdldyWjlwQjZyb09fMWczZlZWQVdSZlZPQ1hBMA?oc=5",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "source": "GOV.UK"
     },
     {
       "topic": "Official travel and safety advisories",
-      "title": "Is it safe to travel to Cuba and the Caribbean right now? - The Times",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0dKSTF0ZGUwV0FyS3F4RHZaVnhhNmtUT0tHd3p6SlUtR2hieFdQRTJCNmtUa0c4aVRrQmNBX19kaERadDR2SG1EUW1WRXJMX2F4Rm9CU2x6WlNZcWFjTVNzUjU0VzhVNTl0YUFMbHFHaHpCNDBRT0NiQ3E1RzJRaklvb1NENV9jcjNoOWZUMWVrTWNiQzRvMFBuSm13cHJoSWdVT3RTZw?oc=5",
-      "published": "Mon, 28 Dec 2026 16:11:00 GMT",
+      "title": "Is it safe to travel to Saudi Arabia? The latest advice amid ongoing Houthi attacks - Condé Nast Traveller Middle East",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa24zNmtSUkpmekhjOWEzNVFSQzNLdVFJeGlDZzJsWGdsNnU2RDVFQ2o4NGZMQnM0NXhnTERhQWpHVzZPakEzVFhQdW5VZ0Y2SThEUzE1YmJFRmxxMW9SZHM2WGlTbjlMNUtZLUk4ZURTNkxNVjFYM0ZPX0FUYXo2OUJnQnMzeXNISDloSFFSajltek9WVmlMQUwyS1hzS083c0c5YUstYVU4VmdpSWRPWGRqTWVzNjBrOHc?oc=5",
+      "published": "Mon, 28 Dec 2026 10:11:45 GMT",
+      "source": "Condé Nast Traveller Middle East"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Yemen travel advice - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WXFNbVFBcU1XQk5qZ3o1S0kzdU5BVTA2OW1Xdkk2Wl9rU0VyaHBqM0NrNXFSMGJodE5KRFBGOHAySE52eDNBUjZYeThSUFBaXzZ1TkdwUThmZw?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "GOV.UK"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Is it safe to travel to the Middle East right now? Latest advice - The Times",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGtMcFNtcGZfU2RmNFhNMzVkVU1jNW14c1N2REo5dl9RcUtCaUdTeGxlMElwdlFmY2JKb2pSNGdEZ25PTjdHd2lkbGJNLUZfUGFUNFcyR3lWRGRmNFBaWEgzRnlFZ0RkLTdDMXZhQzg2eHpMWmlKanM1LUhZOVVZSG1OeGY2ZVNUbGwzbEpiV3l4ZVdoaUVKUVdubU1hRFZ2c3I0YQ?oc=5",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
       "source": "The Times"
     },
     {
       "topic": "Official travel and safety advisories",
-      "title": "Is it safe to travel to Cuba? Latest advice as UK and US raise level of warnings - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXVXZGQyaUFzM0NXZTFvT2VueXRHMDBJcVJPTG1jV2hxMzQ4VEtaTHA1Qk5ucEZrMlE2dkM2RlNRdXcyNndJcFBYeVE0TU1Dd0hkZ05jSWlJeXlNaWloUlpmRmpidDhrbFdMNVpxOWhqaTlYNnJYdDhmWGNVajhMODIxYlZ3Q2FJMV9Hck42MHEyODRlLVF0Zll6cnFWMzlPWnRBaUpvNDJ2czdi?oc=5",
-      "published": "Tue, 29 Dec 2026 11:20:00 GMT",
+      "title": "Is it safe to travel to Turkey? Foreign Office updates advice for tourists - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "The Independent"
-    },
-    {
-      "topic": "Official travel and safety advisories",
-      "title": "UK Foreign Office updates Cuba travel advice following US military strikes on Havana - Manchester Evening News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcW5wU05xbC1BVE5iQ0ZSSUZONVZxX1J5Q2kzWnNpdTMxdTRZZlBPZTJiLXJIRVlmLWc3WDNya2RWM1lXcFJ6ZmRsYW11SW9sbzBrRUQ5ZkRtUGppVHVlbXBCRTdpQk9LYVZsMG5DdDZhc3ZkN0F5OGMzNHl3OE1vcFFrdnp4eWdDQ3NhTmE2WDBlX1gySFYxRkV1Z9IBoAFBVV95cUxQSHFKVHdtaHpzeHdHbktWMlpreHNnY2JmWF9rTGd5NlFYRUhRN25jcDNtTHBQRXdQMmtrZHhCX1hjVEp3aEhIY28yNTVPTjNCVWg5M3YxeURhUWxXMVFOQUVDSnRtVm93NTFNSHVCRXVOOTZmMGJyUDF1dG1NVEFNQ3dBallDQkE5V3RwazZ1YnBmQ2pmZG5pdWI4NWRMWEVJ?oc=5",
-      "published": "Tue, 29 Dec 2026 09:05:00 GMT",
-      "source": "Manchester Evening News"
-    },
-    {
-      "topic": "Official travel and safety advisories",
-      "title": "Poland voices concern and allies urge caution after US strike on Cuba - TVP World",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUVZpcXRSTUM2SGVOOG50Tzc0MU1OMTU5aGZVdHJ0dkJ1NFB3SUxfMGxSUFBEMnZpSEttTlhudlhHeXl3SnBRdmczQ2hLVDR1S2ZSLWthbWI5Z2x0bjNyc1VpZmpqZVU1Z0R3NnVlaHlkOW9TcFppMU9QZWNaWFNjS2VCVndpZ2VxOUE2S3NWSXRCVUVCMTR4dUQ4ckNha214Y3BjbzBRT1N3SEhmNXpzSWFYbG54VElhdExfelFIT2NWek9HeGhVYVFhbFUyZ0lTVE5JRmVMLWlPWjV0MXZvQ1hiTXFJdw?oc=5",
-      "published": "Mon, 28 Dec 2026 10:45:00 GMT",
-      "source": "TVP World"
-    },
-    {
-      "topic": "Official travel and safety advisories",
-      "title": "Foreign Office updates Cuba travel advice after US strikes on Havana - Travel Weekly - Home",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMG0wazJBNGl4ZGo0YWxSYmppVWZzZzEyeHNQYzc4RzR3RnNTQkNBRnR2QUxoMmpnb3VPUTFyUEVWTWhGa0x0TTR4RG92NE4taVc4TFhtUTJHWXRPN3BtU3pYRk9sd1kxQVVSMzJ5NjdJZGduRjZWUm8zT3p1WGoyX0hhVTNHVmg1T2V3NEFXbFVwVnNDS0FudjQ1N1BNb2tFb2tV?oc=5",
-      "published": "Mon, 28 Dec 2026 12:44:00 GMT",
-      "source": "Travel Weekly - Home"
     }
   ]
 }
