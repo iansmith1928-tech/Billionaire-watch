@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:45:01.372039+00:00",
+  "updated": "2026-12-30T06:55:26.012965+00:00",
   "notice": "Headlines are collected from Google News RSS. They are not independently verified.",
   "articles": [
     {
@@ -19,13 +19,6 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Row over billionaire’s ‘feudal’ plan for workers’ cottages - The Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNG91YzRveVlyOHprMWJRQWZDZDAwcFFjS1JuaXAwWkxpVnRfRWh0N1dKVG85QUtOUGoxeHpDZ3c0aW5wYlh3Sm0teno0YnJjODJGeW1GaWRUUGFxUXpPMkVUQ2t0MnpkZm9rWDZSRmh0Ym9NQlBueldjS2ZmY1FkVkg1Tjh6bDBVS3hKc1V2alV2NEtiemFYX0FfUjVIUmJt?oc=5",
-      "published": "Mon, 28 Dec 2026 21:33:00 GMT"
-    },
-    {
-      "category": "general",
-      "topic": "billionaire news",
       "title": "Billionaire branded ‘feudal’ in row over plans for staff homes on country estate - The Independent",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVFRRVlHeEZoUEVyTWU5cFZlZU5iVzdWNWpwREJnUldkYVFzbkU0azZ6Y3Fxdld5a3JnQlh1amh4VW5obDc0WmtpUkE5dDFnbmY3cW5qVEd0UFY5blpHd3BMQkJpV1lTZFJLcUdudUF4amhyZVYwdmJZdzhyc015c20tVjZNbmllZ0VmX19DS2hvNjZJYlp4cDVuVDlsejIxT1ZB?oc=5",
       "published": "Tue, 29 Dec 2026 06:33:00 GMT"
@@ -33,16 +26,16 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "We live next to UK’s biggest home renovation… £175m plans will ruin village - The Sun",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqYllZQmxmVGhwa2Z4c3haQ0RZMHJjUWI3SDg4YjJaZ0J3S05Yd3lCdE5LVTRpcGtJWUJ0WHBwZWo4UzZTSllKZ1U2b2EwdFpmWjBXUnFMMm9qU29Dd0lEN2RhUUNBQ2NkNFAwSVhtTktFSDNTSFNTaUtqY3J4cmc?oc=5",
-      "published": "Mon, 28 Dec 2026 14:45:00 GMT"
+      "title": "Row over billionaire’s ‘feudal’ plan for workers’ cottages - The Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNG91YzRveVlyOHprMWJRQWZDZDAwcFFjS1JuaXAwWkxpVnRfRWh0N1dKVG85QUtOUGoxeHpDZ3c0aW5wYlh3Sm0teno0YnJjODJGeW1GaWRUUGFxUXpPMkVUQ2t0MnpkZm9rWDZSRmh0Ym9NQlBueldjS2ZmY1FkVkg1Tjh6bDBVS3hKc1V2alV2NEtiemFYX0FfUjVIUmJt?oc=5",
+      "published": "Mon, 28 Dec 2026 21:33:00 GMT"
     },
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Britain's most expensive renovation project is pictured - Daily Mail",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmZ1OER4VnhRRUNTbWszUXQ2X1JGcm8ybWJlNmUyUEVyV2pjamFlOVFUQ0xFdzBQdlM1aWZ1YWxtbW02dk5HaWlDNnlkQnhZWGlqcklMWllTc2JRVFRkcl9UNTZLaUVQTFVJU3NwMVZIN2V5TWJaMjJpTWdBdnd1N2VuQmp5R2Q5b0NDRUJwZkNGaHJkUk5Xb0xaNy12Y0d1LTFxUTN5Q0VlaFlJN2cteHo3aTBNbEFZbU5HSzY4Y2R4Zw?oc=5",
-      "published": "Mon, 28 Dec 2026 10:47:58 GMT"
+      "title": "We live next to UK’s biggest home renovation… £175m plans will ruin village - The Sun",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqYllZQmxmVGhwa2Z4c3haQ0RZMHJjUWI3SDg4YjJaZ0J3S05Yd3lCdE5LVTRpcGtJWUJ0WHBwZWo4UzZTSllKZ1U2b2EwdFpmWjBXUnFMMm9qU29Dd0lEN2RhUUNBQ2NkNFAwSVhtTktFSDNTSFNTaUtqY3J4cmc?oc=5",
+      "published": "Mon, 28 Dec 2026 14:45:00 GMT"
     },
     {
       "category": "general",
@@ -57,6 +50,13 @@
       "title": "Billionaire ‘feels like an idiot’ after losing £350m in alleged bank fraud - The Telegraph",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2dvU2RWVUs3eG4taDdSaUpMNWpWS3ZkYzZrdFN0elAyQ1BvcHZQRTJrQUp1LWsyc2FkUXJnaUJJXzE2S3hLQXd4OURxalJWbVo3ZndMRTJOMHBhVTMtYWxqcDRrOWRTcHpiM2tka01qT0VHY1pva18wb2lyazlqS2xzLUdSZ0tXc0lhc3pVekQxdjZtMkVWcWxDMm9MZ0VXN0hTaWgwMmw?oc=5",
       "published": "Tue, 29 Dec 2026 10:57:00 GMT"
+    },
+    {
+      "category": "general",
+      "topic": "billionaire news",
+      "title": "Saudi billionaire sells stakes in US, Chinese companies as he pivots to Saudi economy - Middle East Eye",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3NCckNaSmg4Zm1jUUZqRHlPZGE3alJhQWFCaHFlNmhSQ3Z3bHpEU2ROSzdRYmJFcUd1aUp3bTdiYjJhZHlSNlFUSmdIM0N4ci1wYllSaEo0VFA2bTB0R252MHl4VFZRejF3WU1RZXN3TTFMVWdBZWdqLTZvcHhNcG13YjljSjR3ZVVpYi1tem9IQ2w3OXNhekExc1BaQXo2MHJPWWhIcklRWDNjLXpVbQ?oc=5",
+      "published": "Tue, 29 Dec 2026 18:56:00 GMT"
     },
     {
       "category": "wealth",
@@ -96,6 +96,13 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
+      "title": "China leads net gains as global billionaire count hits 3,302 - Nation Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNmxIR3VEWTZxOUdxRlJ5ZlVaZlhoSkZMNng5NUdiQUlGX2pYT3NBMy1KcDBaZGFJOVZGNjdGY0otNmRMcHZ0Wnp2dHVIUTdObnlnWndONTRFWG9xUEhuV3NR?oc=5",
+      "published": "Mon, 28 Dec 2026 07:01:00 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
       "title": "Global Billionaire Population Surpasses 3,000 for the First Time - GreekReporter.com",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmoybHpYbHk4b3gtUllzVnVydkFhNDA0UjBtWTB6eDR2WERzdkVxeXhuNldmRV82bTlZdktfdzlEcHc1eTRvNE9NVDFDUWlyQVN2WkJVckUwYUJmUWs5Q2JyQXB0dHZha3lsWEhUSDU4REVpeHFjY3ZramtfYjdFd2FOdktCMVc5eGNzM09hRnN0SmVKZU9GdU5nbTFCQl9HalpJSUlB?oc=5",
       "published": "Tue, 29 Dec 2026 20:35:37 GMT"
@@ -106,13 +113,6 @@
       "title": "Billionaires tell UBS where their money is going in 2027 - TheStreet",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYk5TdlpDTEREQmVRYnY2WDBVcVVfWEJuU2tHSzlsMWlGbkRPcWhEQTVDUmNFZElrQ3llOVpncVc5bHFhMW11T0dBRTROWVVQU00tcXN5MHppNWowa2VwSFFDc0dXQWpDZXcyZUFSY0hTajZ0VFdfWTVBMGxrYk1UTmdzbVhqNWp4RnBJMml2bldzcFFTQ2c?oc=5",
       "published": "Tue, 29 Dec 2026 14:33:00 GMT"
-    },
-    {
-      "category": "wealth",
-      "topic": "billionaire wealth",
-      "title": "China leads net gains as global billionaire count hits 3,302 - Nation Thailand",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjNmxIR3VEWTZxOUdxRlJ5ZlVaZlhoSkZMNng5NUdiQUlGX2pYT3NBMy1KcDBaZGFJOVZGNjdGY0otNmRMcHZ0Wnp2dHVIUTdObnlnWndONTRFWG9xUEhuV3NR?oc=5",
-      "published": "Mon, 28 Dec 2026 07:01:00 GMT"
     },
     {
       "category": "influence",
