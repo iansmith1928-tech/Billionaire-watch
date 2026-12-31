@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:42:52.990255+00:00",
+  "updated": "2026-12-31T06:57:33.893880+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -29,6 +29,13 @@
         },
         {
           "topic": "Emergency announcements",
+          "title": "Critical security issue affecting PHP - National Cyber Security Centre",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wdm9SdW95Tm5BYjN5d0Qwa0h3a0E5T2hOT2ZoNHFleTdxcHg0WnhjdWlrdHc3bnlpOHRtUGR2bjEzcTFlOVdxOVBGNWJKUGV1Rjhsa2VnTUxPNFNKWG94eVNLanFpaUdXNDBRTmo0WFo2Q0Zx?oc=5",
+          "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+          "source": "National Cyber Security Centre"
+        },
+        {
+          "topic": "Emergency announcements",
           "title": "UK tells public to keep three days' emergency supplies at home - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVmRBVlhXaFdmTFBac29hb2o0NWNXRlJsYWRNYUJKeWtPLWN1c3FqcVh6RWhsemJPeFFzZThhM0dUWnNRTVFoWlNxemgtcGVfTnNBYy1vNlF1aEc0QU44Zy1KdVhiNGstRFFOU0JqVk1XMzFrQ1RTcUJvNmcwYVo5RUI1bkZBTFFDUERMYlRLdXh0VFU1Z0p0UlRySjk2QkxhX2Mya3NPaEw5TFR2b0o0T0VpWlRJRjJZTUE?oc=5",
           "published": "Fri, 23 Oct 2026 07:00:00 GMT",
@@ -40,13 +47,6 @@
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzdzcXR0SkxnNkpMQ1hZcHJNY2FSakZ2cjNTZUN5Uzk2N1lLNW1aSWJxemJwMURiaG9XYU8tZjFlZEM1UXE3Q1JibjlxQVdSVWpPbUx3cFB5Q2hvRk9SNm4zWmlxU3FZMm92YXBCOFRPY2JnVGZSUW0zVEJWdTRLaC01R19QZFo2Q1E?oc=5",
           "published": "Mon, 02 Nov 2026 08:00:00 GMT",
           "source": "The Guardian"
-        },
-        {
-          "topic": "Emergency announcements",
-          "title": "UK households urged to prepare for emergencies and ‘attacks’. Here’s what to buy - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTEzbk1jQWp3Ymh5dUJyZU9qN1VlZUdKY0pXM29qS0Y1TmN5Z1pKT1VqUGMtWnhQdmtzLU9qclFtNURwU0Qyc0lIbXdzRUFEZlltUU16OXFSbWtvT2ItRElqUW5oQ2YwbXczc3B5ei1ib3d3NGhfbklpQTM3MXhjdHdaTU5Na290ampONlVVNVlwaWRCOV9WUmpfYWh6VVBySnJVcXBMUDI3QjRFTklGY09rbw?oc=5",
-          "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "source": "The Independent"
         }
       ]
     },
@@ -267,6 +267,13 @@
     },
     {
       "topic": "Emergency announcements",
+      "title": "Critical security issue affecting PHP - National Cyber Security Centre",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wdm9SdW95Tm5BYjN5d0Qwa0h3a0E5T2hOT2ZoNHFleTdxcHg0WnhjdWlrdHc3bnlpOHRtUGR2bjEzcTFlOVdxOVBGNWJKUGV1Rjhsa2VnTUxPNFNKWG94eVNLanFpaUdXNDBRTmo0WFo2Q0Zx?oc=5",
+      "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "source": "National Cyber Security Centre"
+    },
+    {
+      "topic": "Emergency announcements",
       "title": "UK tells public to keep three days' emergency supplies at home - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVmRBVlhXaFdmTFBac29hb2o0NWNXRlJsYWRNYUJKeWtPLWN1c3FqcVh6RWhsemJPeFFzZThhM0dUWnNRTVFoWlNxemgtcGVfTnNBYy1vNlF1aEc0QU44Zy1KdVhiNGstRFFOU0JqVk1XMzFrQ1RTcUJvNmcwYVo5RUI1bkZBTFFDUERMYlRLdXh0VFU1Z0p0UlRySjk2QkxhX2Mya3NPaEw5TFR2b0o0T0VpWlRJRjJZTUE?oc=5",
       "published": "Fri, 23 Oct 2026 07:00:00 GMT",
@@ -278,13 +285,6 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzdzcXR0SkxnNkpMQ1hZcHJNY2FSakZ2cjNTZUN5Uzk2N1lLNW1aSWJxemJwMURiaG9XYU8tZjFlZEM1UXE3Q1JibjlxQVdSVWpPbUx3cFB5Q2hvRk9SNm4zWmlxU3FZMm92YXBCOFRPY2JnVGZSUW0zVEJWdTRLaC01R19QZFo2Q1E?oc=5",
       "published": "Mon, 02 Nov 2026 08:00:00 GMT",
       "source": "The Guardian"
-    },
-    {
-      "topic": "Emergency announcements",
-      "title": "UK households urged to prepare for emergencies and ‘attacks’. Here’s what to buy - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTEzbk1jQWp3Ymh5dUJyZU9qN1VlZUdKY0pXM29qS0Y1TmN5Z1pKT1VqUGMtWnhQdmtzLU9qclFtNURwU0Qyc0lIbXdzRUFEZlltUU16OXFSbWtvT2ItRElqUW5oQ2YwbXczc3B5ei1ib3d3NGhfbklpQTM3MXhjdHdaTU5Na290ampONlVVNVlwaWRCOV9WUmpfYWh6VVBySnJVcXBMUDI3QjRFTklGY09rbw?oc=5",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "source": "The Independent"
     },
     {
       "topic": "Evacuation and civil defence",
