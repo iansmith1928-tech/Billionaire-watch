@@ -1,18 +1,11 @@
 {
-  "updated": "2026-12-30T18:42:25.753900+00:00",
+  "updated": "2026-12-31T00:42:45.479785+00:00",
   "notice": "Headlines are collected from Google News RSS. They are not independently verified.",
   "articles": [
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Meta AI Chief Alexandr Wang Reportedly Called Humans ‘Retards’—Said AI Will Replace Us - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWJ1eXByOGx0UXkzMFl0WG9ISmpyc3pIQWJvaWliVWpmMF9fNWRHcmhpWVpLT1Z4WDIzU212am13RU8xdXZ1ekprRXVlWTdvSVVaX0J3ckdGeDJoZkQtRzZBZkhuMEJxUlFtRUdvQmRwZmdleFpqSXFoOG9KY0pOM1dWT1FrZG1zTDRWNFcwZXVOUmlLdW5aLW9FRGZDLW9leU5ETWtoTHgzb0lpY3psQTV5NHpZT1pfYzdnTkJxYWVWSk1kWXVjYlM2V2ZHZ2o3QWc?oc=5",
-      "published": "Wed, 30 Dec 2026 16:04:00 GMT"
-    },
-    {
-      "category": "general",
-      "topic": "billionaire news",
-      "title": "Billionaire's staff cottages plans for hamlet branded 'feudal' - BBC",
+      "title": "Billionaire's staff cottages plans branded 'feudal' - BBC",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpUTY1V05VaF8yZm9ET2RKMzVwTW5US0d3QUNQQ240Q1ZlWk5FM0xQTWREbXJhQTd5YnQ5dldiLXZMVjJ2ZDZrbjNKZmV3Vk9FS0JkT2JQWm5Ob3djVUE?oc=5",
       "published": "Tue, 29 Dec 2026 17:03:23 GMT"
     },
@@ -33,9 +26,23 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Billionaire trader Chris Rokos paid himself £132mn this year - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ3BCenZYMUNLbmRZRmtHMkc5elNBTkU1NjZuTEpuT1ltVmRwNUVkQmZmeHRTMzVJU1l5ckVzYmduMHBpMVdKZ3N2X3JwZ0NFdVhIN2N1XzJCQjVYbVRUNGZ5VzJEMzd0UFBPbDhGYlcwX3BVS3NmQmRRc2VmYlktTkdYeFE?oc=5",
-      "published": "Tue, 29 Dec 2026 13:19:09 GMT"
+      "title": "Billionaire branded ‘feudal’ in row over plans for staff homes on country estate - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVFRRVlHeEZoUEVyTWU5cFZlZU5iVzdWNWpwREJnUldkYVFzbkU0azZ6Y3Fxdld5a3JnQlh1amh4VW5obDc0WmtpUkE5dDFnbmY3cW5qVEd0UFY5blpHd3BMQkJpV1lTZFJLcUdudUF4amhyZVYwdmJZdzhyc015c20tVjZNbmllZ0VmX19DS2hvNjZJYlp4cDVuVDlsejIxT1ZB?oc=5",
+      "published": "Tue, 29 Dec 2026 06:33:00 GMT"
+    },
+    {
+      "category": "general",
+      "topic": "billionaire news",
+      "title": "We live next to UK’s biggest home renovation… £175m plans will ruin village - The Sun",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqYllZQmxmVGhwa2Z4c3haQ0RZMHJjUWI3SDg4YjJaZ0J3S05Yd3lCdE5LVTRpcGtJWUJ0WHBwZWo4UzZTSllKZ1U2b2EwdFpmWjBXUnFMMm9qU29Dd0lEN2RhUUNBQ2NkNFAwSVhtTktFSDNTSFNTaUtqY3J4cmc?oc=5",
+      "published": "Mon, 28 Dec 2026 14:45:00 GMT"
+    },
+    {
+      "category": "general",
+      "topic": "billionaire news",
+      "title": "Billionaire’s £175m Wiltshire estate project revealed in new photos - The Wiltshire Gazette and Herald",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWpTZ09vU1g0WmJIbFcyZGhURzBGSktnSXhidk8wS0UtUTl1d2g4dERmQ21UdXQ5WWRpMnRtZGx1d3BDY0s5c3BZOVhzN1I2MHBUZmhMNElsOG8zNXhGYUpOSll2NVI4TmI3bkdiUmI4SGdDai1Ra3pHRmJqNjFGemw3VG1LN2Vsckg3NjNKMkMyVThGa1BRSEw5dzZDSEdYQVhEbk1KTm8?oc=5",
+      "published": "Wed, 30 Dec 2026 05:00:00 GMT"
     },
     {
       "category": "general",
@@ -43,13 +50,6 @@
       "title": "Billionaire ‘feels like an idiot’ after losing £350m in alleged bank fraud - The Telegraph",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2dvU2RWVUs3eG4taDdSaUpMNWpWS3ZkYzZrdFN0elAyQ1BvcHZQRTJrQUp1LWsyc2FkUXJnaUJJXzE2S3hLQXd4OURxalJWbVo3ZndMRTJOMHBhVTMtYWxqcDRrOWRTcHpiM2tka01qT0VHY1pva18wb2lyazlqS2xzLUdSZ0tXc0lhc3pVekQxdjZtMkVWcWxDMm9MZ0VXN0hTaWgwMmw?oc=5",
       "published": "Tue, 29 Dec 2026 10:57:00 GMT"
-    },
-    {
-      "category": "general",
-      "topic": "billionaire news",
-      "title": "Saudi billionaire sells stakes in US, Chinese companies as he pivots to Saudi economy - Middle East Eye",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3NCckNaSmg4Zm1jUUZqRHlPZGE3alJhQWFCaHFlNmhSQ3Z3bHpEU2ROSzdRYmJFcUd1aUp3bTdiYjJhZHlSNlFUSmdIM0N4ci1wYllSaEo0VFA2bTB0R252MHl4VFZRejF3WU1RZXN3TTFMVWdBZWdqLTZvcHhNcG13YjljSjR3ZVVpYi1tem9IQ2w3OXNhekExc1BaQXo2MHJPWWhIcklRWDNjLXpVbQ?oc=5",
-      "published": "Tue, 29 Dec 2026 18:56:00 GMT"
     },
     {
       "category": "general",
@@ -75,23 +75,9 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "California billionaire tax defeated as oligarchs secure constitutional ban on future wealth taxes - World Socialist Web Site",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWnpqSFNGWF9xLWJzTm9iUjJxeWV6N0p2UWNPNU96Wm9RU296ZnNBOFE3dWZsdlBINXItUzJDZ1F1YjFsYWtrX2xRelg0VXJIbFU0bTVNUUZBbHZ2bS1YOGE0MV9TYWly?oc=5",
-      "published": "Mon, 28 Dec 2026 04:49:55 GMT"
-    },
-    {
-      "category": "wealth",
-      "topic": "billionaire wealth",
       "title": "Britain slides down billionaire wealth rankings after Labour tax raids - The Telegraph",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFVHRDBVZnptNGlqV2RGeDZaY3ByMWFvQTBZWUx6czB1el83YURPTnVfbnVCQ3ZoSEsyMXphdGdxTEdDRDhTNVh4VGhhNzZBcmIzY2paa1gwdEdyd20xRnh4VGRlTXBDdjhqNUFROG9yNWZNV3ZXcURtZFlSOVpPZnp2WEZSX1hHd3R3a24taUN1MTc5WXZSaUNoUUJkZFpzVU9ON0FYQXlUalU4?oc=5",
       "published": "Thu, 03 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "category": "wealth",
-      "topic": "billionaire wealth",
-      "title": "The Moguls Who Saw Their Wealth Soar or Collapse in 2026 - The Hollywood Reporter",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMXZEZWJqV2lObDg2eDhqRzJSczhsNmxNU1JGZDRfbkRJdzdia1FPTGxZZTh0T3I2aEhmMUVFRmdESE1oN3BNdnU4V0d0Z09QdXZpNkdLOHVuSWk2Q1NBU3NJaDJXQXNQVUdzWUlfWV9IekpFU213RFBCVGRmZW0wcUYwMG9oQktXQm1Tcl84dVhNOXktdGxjUElIdTMzU1lLdWdkOFQ1Y1hhUEE2Q0RZeklvZ0lBME1TM2dtWGV3?oc=5",
-      "published": "Tue, 29 Dec 2026 22:40:48 GMT"
     },
     {
       "category": "wealth",
@@ -113,6 +99,20 @@
       "title": "Oracle’s Larry Ellison and LVMH's Bernard Arnault have lost a combined $169 billion in 2026 - Fortune",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb18yREpabi1mY1ktX0p0OGp2UmdwbTd2UURfNXZFLUNscFJlTDlSdnQ4c3NyQmY4NUtVMmhNUXdZWEUxYkw3Z1hGNzAtbDB2N0J5WDhURDdMdjRtZU96VTVWcTFQYVl5QlJ6bGY1UWlyYTZoWTRSc2JPQ1RRTkJzS1Rab3VlMEY2Wll5b1RFOHNZOExqYXVQc0hfd19ibEpzS0hiVjNBbGpzMzRwZG8tSDVJdjcxWU5fTktEVjk5QUYtV1A2RG9YRUczZjNlR2Z5UUpWX2R2VXJ6MmwtZkdfQnRRVkk?oc=5",
       "published": "Tue, 29 Dec 2026 16:50:00 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "Number of billionaires hits record high - as their collective wealth nears $20trn, report says - Sky News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa29vNkJVYlFjNmhpaUJqdlJTTjg5cXBWVzBTVlBlbWN5dkVBZWtyWEROQVNKdVdqa1h1Um1lekItb2ZsSEszSE1FYWIxMXBteTRJMnNSSHFZdXRmZ1BYd2VVeDNMN3M3aUdLVllmMHlEUzMtOGRtMWVsVm9QWDRHTTdmR0trVHRtRmxpOEsta0kwckp1SXRfN3cyZVlBeGJmOTV6VmxrZDVnN3pwVDEtM0EwZzRZdlByZHRDekZ3WGdYNXRF?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "Britain loses over half its billionaire wealth in two years - City AM",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmtWOXpMYllzcGZ1Y3NQTFpMbEVZS0FkX21TT1d2bWg3RHFjUWViUHU5WHFvVXYzQXpwTGItbWRlT25mM0pwMzdtNUt3bmpzQUt4TDFrYUowM2NsVHhzeUY3Zk50dlJfR1Nacld1MmVqN2IweUNXY1A4cnVKWXB2Z3dHQ1U1SDFhekJF?oc=5",
+      "published": "Mon, 05 Oct 2026 07:00:00 GMT"
     },
     {
       "category": "influence",
@@ -180,9 +180,9 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "Tech billionaires have eroded the American dream. But voters are waking up - The Observer",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXVTTDF6YzQ5UTVIRHZVTi1ZdjlKck5kbi1ZR1JiN21jTWRqRFVZbWZldHVrUkdzZTBZZDd2LW5oRGN1RFMtbkZxZWN5dktvSzBpemZJdjdrUDh5OGhWUkRVN0o4Ym42TFlYUnlJQlZBak12WjU5MnNueVFVVzA1LWFGWmo5bkdPVzZtMlVsd0VMbVEzNW5UbU8xc2U0a3RjcGNrSWtseHNPS1pCc1JkLXl6MllKaVJVcXJ5Vg?oc=5",
-      "published": "Sat, 31 Oct 2026 07:00:00 GMT"
+      "title": "Billionaire Meta AI Chief Called Humans 'Retards' At Private Retreat, Report Says - Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXZ5S1J3aG1MUjBTUWVxajRiTUNHdzZLZF9hRkdsM0hFaVRTTVNQMC1yanJERGt2V1hSRDRRWXVnYUZFamFNeVE0U3ptSFJpbDNRc0w4ek5wNGtfczdqVkJUb0VJZ1c2Rk9FalpHQV8xVmlQQ0lhN1kxRklBQmtGYXFyMEQtM1E4ZTR2ZlM2VC1ZdGhENUl2VHFxYXFMYmtETHBvb2ZFdGVUOF9nVXVNMHRKd0t0Q2p2c1VLWDdZeklHOElFWU4wZjhWYjU5NFRmZWtERTdn?oc=5",
+      "published": "Wed, 30 Dec 2026 10:50:34 GMT"
     },
     {
       "category": "technology",
@@ -201,16 +201,9 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "How tech billionaires are disrupting biomedical science - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xbS1GOWZXOHZfZWEyRHFNbGZqN2JaX3hsTjNZdjRDRk43SzdaTzh2ZlBka25pX1F2UWFnaF9xdVYwc095Zmh2QW54TGRLQXJlVkhUemlEOThYTzdzcl9v?oc=5",
-      "published": "Wed, 21 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "category": "technology",
-      "topic": "billionaire technology companies",
-      "title": "AI is Too Important to Leave to Billionaires - Tribunemag.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa29JeW9OR3YxOTh3LURJNzNfamo1QkdXQU92Zm5zUUs5MzRZVUNQbDVNa0ktMUxLOVNoaHVUZ2FuSUNTZklJZXJydUFoVGloNUtsSUd5ZjZzLTJfWHZ2WnByZWpIR2hsNGhrOWFIaF9UdXN0NXAzc0RYeUVIajVLeDdtZw?oc=5",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT"
+      "title": "Tech billionaires have eroded the American dream. But voters are waking up - The Observer",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXVTTDF6YzQ5UTVIRHZVTi1ZdjlKck5kbi1ZR1JiN21jTWRqRFVZbWZldHVrUkdzZTBZZDd2LW5oRGN1RFMtbkZxZWN5dktvSzBpemZJdjdrUDh5OGhWUkRVN0o4Ym42TFlYUnlJQlZBak12WjU5MnNueVFVVzA1LWFGWmo5bkdPVzZtMlVsd0VMbVEzNW5UbU8xc2U0a3RjcGNrSWtseHNPS1pCc1JkLXl6MllKaVJVcXJ5Vg?oc=5",
+      "published": "Sat, 31 Oct 2026 07:00:00 GMT"
     },
     {
       "category": "technology",
@@ -222,9 +215,16 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "Why Africa is yet to have its own tech billionaire class - Businessfront",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JVk9iaE5sWWhXbjBsTER4LV9pRmkwOXk5RjM5TDkyU3lWTVk1M2hBUFhiQWUySXVJRkxRVDExSGVYWlVzWE1GYy1WNTcxVVZ4QXVockpyMHE5VzE3U1ZHc3pHbG5SMnZQcHNfUjJmYWxPcVZuOHl6MGM0eE1tQQ?oc=5",
-      "published": "Fri, 04 Sep 2026 07:00:00 GMT"
+      "title": "From Cargill to Google: Companies That Created Most Billionaires - Sada Elbalad English",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2hyR3ZXWEtKaElaZF9tYjFmQ2xTaloweXlURElGNDRkaFUySWxHV000SDBNckpSSmwwVTJiZkp6bGUtNHB6WVo4bERBSGdsVVhNcmhzdmZXZTVWVU5uT1V6ZXJ1cUpCM0Z4UlZxZm9QX1dKdWJNaW5KbU43OEh2MEIyY1JJcHM?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "category": "technology",
+      "topic": "billionaire technology companies",
+      "title": "How tech billionaires are disrupting biomedical science - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xbS1GOWZXOHZfZWEyRHFNbGZqN2JaX3hsTjNZdjRDRk43SzdaTzh2ZlBka25pX1F2UWFnaF9xdVYwc095Zmh2QW54TGRLQXJlVkhUemlEOThYTzdzcl9v?oc=5",
+      "published": "Wed, 21 Oct 2026 07:00:00 GMT"
     }
   ]
 }

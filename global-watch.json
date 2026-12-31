@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:42:32.932775+00:00",
+  "updated": "2026-12-31T00:42:52.990255+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -70,17 +70,17 @@
         },
         {
           "topic": "Evacuation and civil defence",
-          "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
-          "published": "Fri, 30 Oct 2026 15:55:49 GMT",
-          "source": "EU Perspectives"
-        },
-        {
-          "topic": "Evacuation and civil defence",
           "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
           "published": "Mon, 21 Dec 2026 08:00:00 GMT",
           "source": "DIPR Nagaland"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
+          "published": "Fri, 30 Oct 2026 15:55:49 GMT",
+          "source": "EU Perspectives"
         },
         {
           "topic": "Evacuation and civil defence",
@@ -302,17 +302,17 @@
     },
     {
       "topic": "Evacuation and civil defence",
-      "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
-      "published": "Fri, 30 Oct 2026 15:55:49 GMT",
-      "source": "EU Perspectives"
-    },
-    {
-      "topic": "Evacuation and civil defence",
       "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
       "published": "Mon, 21 Dec 2026 08:00:00 GMT",
       "source": "DIPR Nagaland"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
+      "published": "Fri, 30 Oct 2026 15:55:49 GMT",
+      "source": "EU Perspectives"
     },
     {
       "topic": "Evacuation and civil defence",
