@@ -1,7 +1,14 @@
 {
-  "updated": "2027-01-01T12:45:07.073831+00:00",
+  "updated": "2027-01-01T18:38:07.225724+00:00",
   "notice": "Headlines are collected from Google News RSS. They are not independently verified.",
   "articles": [
+    {
+      "category": "general",
+      "topic": "billionaire news",
+      "title": "Larry Ellison bought homes for staff. Now a British billionaire wants cottages for 24/7 workers - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOODNDckdHVnJYR1pIb21JSENHRW4ySWI5YU16dkQybDhEYmJVUTNaYWxjNFFBclVnbldkYjI0T2pfU3ZRak5BSFZGR2NBZjdOMmY2WnlBSkdIbG9ZSnpNM3ZBY2JleGhLUS01MzJ3UWtfZjBiaHZFSDR5b0xSUlIyMFpOMWVZeWZiNi15ckVyako0emVo?oc=5",
+      "published": "Fri, 01 Jan 2027 12:35:00 GMT"
+    },
     {
       "category": "general",
       "topic": "billionaire news",
@@ -26,6 +33,13 @@
     {
       "category": "general",
       "topic": "billionaire news",
+      "title": "94-year-old billionaire from tiny African kingdom enters 2027 worth more than Warner Music, richer than Richard Branson and George Soros combined - Business Insider Africa",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX3dMc3RieVJzS0FrYjFqdlMzREEtVTJGcVJrMGhuSUh5azFEdWVSaHplWEJTQWJ1QkZwTDJRY0pMLVdDOVAtUk5TOXNiMmlBOWVQTVZDUHdVYzl6SFBmdHBpZ1JIZEhRQS1pM0M3dVUtQjZvejM4WGxrRzFIcHM0SVpGYUl6dTlqN00wTWRNQjNzc0NGME50dW90SEViQjA4bEhoYnlzOGhCSXFwTmxSelJLU0kzQy15djE3Ty1MOXp2M0ZXaUpqWnQ0WGNxN0s2OEUtRS1FNHc?oc=5",
+      "published": "Fri, 01 Jan 2027 12:41:21 GMT"
+    },
+    {
+      "category": "general",
+      "topic": "billionaire news",
       "title": "Indonesian Billionaire Prajogo Pangestu Buys Thai Oil’s Stake In Chandra Asri For $900 Million - Forbes",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQelJDdzR6YWtfSkNoUC1XTi1ydjFhVHZiZ3g1UWpkUTNfcGg0a01rd0xOYU1oVG9UcmhQaU11UkFPWnM5bVBGbXEzSExjZ0dKRUIyOEFwY052eHI5cHpyb3d4eDJKSG9mcDUwaWNucjR1Y0dPSEJsR1JkZ1pQNG1NT3JRN3Q1ZmdnemN4ZGgzM1RrcFZxaFQ2SUVMYU51RmkzYlBEZXJjTWN3Z2FGOEU0WFpvWks1SkFiWjlZbDdmWGVjRGFpMFNHVFFR?oc=5",
       "published": "Fri, 01 Jan 2027 04:17:17 GMT"
@@ -33,30 +47,16 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Taiwan Billionaire Founder Cheng of Delta Electronics Dies - Bloomberg.com",
+      "title": "Taiwan Billionaire Founder Cheng of Delta Electronics Dies - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdDN0eTZjNl9aMDlaT1pxbmw2Q2FIblNWT2NyLWNKTFc2V005eElNa2RsdnpIUmZyN25DdU51OVBaamJMS1g1NnVtcnM4QmN1V2pJaEFQWUhxUEgzV1ZXemx5c19NWHFOMzRXNFVCcWRDVU5sUTNUYl84ZmNqaUY3Ml9BbUpHblR4bTk3V2FfR3NqNTlvLUVfR2JyY2IzQzNrWDVBUko1Y3NlMi00WHc?oc=5",
       "published": "Thu, 31 Dec 2026 08:49:12 GMT"
     },
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Billionaire ‘feels like an idiot’ after losing £350m in alleged bank fraud - The Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2dvU2RWVUs3eG4taDdSaUpMNWpWS3ZkYzZrdFN0elAyQ1BvcHZQRTJrQUp1LWsyc2FkUXJnaUJJXzE2S3hLQXd4OURxalJWbVo3ZndMRTJOMHBhVTMtYWxqcDRrOWRTcHpiM2tka01qT0VHY1pva18wb2lyazlqS2xzLUdSZ0tXc0lhc3pVekQxdjZtMkVWcWxDMm9MZ0VXN0hTaWgwMmw?oc=5",
-      "published": "Tue, 29 Dec 2026 10:57:00 GMT"
-    },
-    {
-      "category": "general",
-      "topic": "billionaire news",
-      "title": "Hedge fund billionaire Chris Rokos bags £132m payday - The Times",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMDBncFBYM0JhSjlyNTkwQmdTaFp5cWxMRzBCRUVsWXJzRGw0NzUwZWpVWnlaOE9kdW9MMG5RSGxnRVNfVXluaS1oQ3ktMFlBVDdWVFNzWURja1ZJZnJ1T3NWV1NNdFVleks1T3ViRjBKVzIwSGwtdjhMWDV0cFVYN1dYLVlEdDF5ekl2MnVBOXlBQTdrWGhnOVV6RUlNZE9HeHR6Y3lwdXJMS19mMG4ydW5LWHk4OV9wckFPai1R?oc=5",
-      "published": "Tue, 29 Dec 2026 17:41:47 GMT"
-    },
-    {
-      "category": "general",
-      "topic": "billionaire news",
-      "title": "The Billionaire Sugar Magnate Cheering Trump’s War on Cuba - Rolling Stone",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUZoelRnZkEyWmhiQzFTc19qMFdRR0tNN25ZclREZnlkazF1MlhELWNVeWZvdW9jMW1iX2tlbm43T014RFZlNmNpZFUzNElIa2hMN3dRbFR2S2JxUHNlQVc3VG5TdnpfUjlyZWZfckFkUFB6LWFYRGNCTVZGaVM0UlZiaXI5YW8tWDFfVWtwek9BZ1BtYWxHYTVKX3cxQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 20:56:59 GMT"
+      "title": "11 of the richest people in Yorkshire including little-known Sheffield billionaire - The Star",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbmRhejNxTnVKMDNXRzVKeXdhUzhFMUY4QTYzRks0TWNlWURMNkQzczNzRkltSW16U1FNdHl3R3BhNUpRRGpaVzAtVTY5YkVjLUVpbGh5SmZpWXhCazdtXzFKb3p0T05zYmdRLUp1UnUzaEUtVDlKc1VRek1MLVBrWDV4eS1xamdpdmpMblhMN2g0UnlTRFJ4Z0l4X0syQ2lxaTZQQ3F0a09sOUxMY2Npa3pJcE55aGtOdWhiTzVWNUF4b19WamlZ?oc=5",
+      "published": "Fri, 01 Jan 2027 05:00:00 GMT"
     },
     {
       "category": "wealth",
@@ -68,16 +68,9 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "Musk adds more wealth in 2026 than most billionaires are worth - Türkiye Today",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbno1UkdOYWxrb01lamo3anJpdVZlZk9Yd2c4bWQ2Z3lXNU5KV0F3V0IyVTNSS3BsNGhFTHY5Y2VyampuWVhWa2tuMEJETVU5V3BFR3hoRnhTT3dMUFQxRG9nWWNOdExFTkZoeHF0TzVudEVkeHA3ZnNyTHJQVVFTdWRjY3kzcDJ3enM1UjM0eWFUMHZYZUg1Tl9sV2Q3YWcwcGdtTWhZcHNmSVc1?oc=5",
-      "published": "Thu, 31 Dec 2026 13:44:31 GMT"
-    },
-    {
-      "category": "wealth",
-      "topic": "billionaire wealth",
-      "title": "11 of the richest people in Yorkshire including little-known Sheffield billionaire - The Star",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbmRhejNxTnVKMDNXRzVKeXdhUzhFMUY4QTYzRks0TWNlWURMNkQzczNzRkltSW16U1FNdHl3R3BhNUpRRGpaVzAtVTY5YkVjLUVpbGh5SmZpWXhCazdtXzFKb3p0T05zYmdRLUp1UnUzaEUtVDlKc1VRek1MLVBrWDV4eS1xamdpdmpMblhMN2g0UnlTRFJ4Z0l4X0syQ2lxaTZQQ3F0a09sOUxMY2Npa3pJcE55aGtOdWhiTzVWNUF4b19WamlZ?oc=5",
-      "published": "Fri, 01 Jan 2027 05:00:00 GMT"
+      "title": "94-year-old billionaire from tiny African kingdom ends 2026 worth more than Warner Music, richer than Richard Branson and George Soros combined - Business Insider Africa",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTS1nN2lCOVgwRXFENmRtR1BHY3pxZ2JvMkFfRWtOYUVaeV9LYmU5TVNsT2RteW92WmFHLUhvdGd0aGo0aXlUOVlXVGdBdlRoeTh2UFFvY3BhV2lzNFZmOGpYbHlldlRoM2ZCbWl5TWNJVURvazduQ19OV1EzdkNNbzJYTy1UenNfTG9qamhyME15RFMyQjhOVVR2LWN2cURWOFNvUlo3NmxZaU1kYTlXQnRWMWVURW1uZzhJcWphakEtSHFyTlN3X1ZscnRSQUdkSUUxSWNn?oc=5",
+      "published": "Fri, 01 Jan 2027 12:41:21 GMT"
     },
     {
       "category": "wealth",
@@ -89,6 +82,13 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
+      "title": "Musk adds more wealth in 2026 than most billionaires are worth - Türkiye Today",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbno1UkdOYWxrb01lamo3anJpdVZlZk9Yd2c4bWQ2Z3lXNU5KV0F3V0IyVTNSS3BsNGhFTHY5Y2VyampuWVhWa2tuMEJETVU5V3BFR3hoRnhTT3dMUFQxRG9nWWNOdExFTkZoeHF0TzVudEVkeHA3ZnNyTHJQVVFTdWRjY3kzcDJ3enM1UjM0eWFUMHZYZUg1Tl9sV2Q3YWcwcGdtTWhZcHNmSVc1?oc=5",
+      "published": "Thu, 31 Dec 2026 13:44:31 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
       "title": "California billionaire tax defeated as oligarchs secure constitutional ban on future wealth taxes - World Socialist Web Site",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWnpqSFNGWF9xLWJzTm9iUjJxeWV6N0p2UWNPNU96Wm9RU296ZnNBOFE3dWZsdlBINXItUzJDZ1F1YjFsYWtrX2xRelg0VXJIbFU0bTVNUUZBbHZ2bS1YOGE0MV9TYWly?oc=5",
       "published": "Mon, 28 Dec 2026 04:49:55 GMT"
@@ -96,14 +96,7 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "The world’s 500 richest people added $617 billion in 2026. They would have done better in an index fund - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMm5sV01FNlZaVGxuRU54Q3VaS3E4LWxnb1FtTFB3eWJiaUNzNWJEOTlnX0JHaGI5Nnp4VFMybC03MUdxMUczdHV3RWZOQzdNVXVBbkJLSWhBQ1gyb2xlcnBkTHUxSU5ONlRkWEhSd1RMb2FMRVM4eF9mR1FoQ0M2ZU15Vm9CcWdXTG9xM0w1YmQtQQ?oc=5",
-      "published": "Fri, 01 Jan 2027 11:00:00 GMT"
-    },
-    {
-      "category": "wealth",
-      "topic": "billionaire wealth",
-      "title": "The World’s Richest Got Richer for a Fourth Straight Year in 2026 - Bloomberg.com",
+      "title": "The World’s Richest Got Richer for a Fourth Straight Year in 2026 - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVpBWm1yS1JzRGkzbHdyNkdVN1V4VTVhdWREUkN3VDFTZnVrbGpndVdITHU2MkJnUVBnQWt4TjNqNkF2eWdTdEpRLXVhUk56a2tYRU5sNDZnTWdWLWRjRDUxX2dWS0lHdmRCWnVfLUxOWnhUX0ZES1F6Y0pZbmJ2U3FxWUZuSWp5bTZLX3JDWDExMnZQSHVBRTRZRGJhRUw4aEF0UjQzU0lOYWFtVGNianJxRk9jSWhoWkJVZTMyRUttT2RJ?oc=5",
       "published": "Thu, 31 Dec 2026 12:00:24 GMT"
     },
@@ -159,16 +152,23 @@
     {
       "category": "influence",
       "topic": "billionaires political influence",
+      "title": "DW News. . Elon Musk and other tech billionaires spent hundreds of millions trying to shape this election cycle. But money didn't always translate into victories. As voters push back against Big Tech-backed candidates and causes, Silicon Valley may be rethinking its strategy. #dwbusiness - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzlaM2U5bUs5STJiZDcyZGhTVVYxYTdtRWNUUWZjRE1NYXI4VGpXWEFXSjhJaU1jTUp4a2xCdTdGNHFJR0Y3ZHdfbkx6Z09pMFpoQjdrclNXaFh3OTNnMUdOYUZ5d2N3QVdyTFlvNHRqRzRidU1qOVpXU1o4NVRjUVdKcXlBd3A0ZkM0OWZMem1nRWNFRWNPT2wtc1hoTTM0UHZSZlVoX3QwYmotODlvQzU5N3czNXhEMkMxOUYya2t0RkY5MzlFa0I2U3NiaktBMnZYYi0wR3dsUU5zRlNDN19n?oc=5",
+      "published": "Sun, 08 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "category": "influence",
+      "topic": "billionaires political influence",
       "title": "How much influence does China have over Southeast Asia's billionaires? - DW.com",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTjI0aVc3TlpSRHdmWTF2Q1dKTXRERmR2bVVOaml1akh4QjRaNEc3djJMYk9kTk1FNk5OVkFFRS03NmpsQ0xjZ0RNWnZ3UXVGMVZwSnlPSVRIY3VMZ3p6VzFCWlVicmVSWHhMRmRnVkJpWVhMbS03VVVjckxmS0JCZ2dNY3haTjBvZUJWLU1jTU0yUDgzZV9RTzFaTXFZb1otdHNN0gGjAUFVX3lxTE0wT1l4S3g1ZEx2NlQxZ01XcGN1eHhJb2t3NENOcmUtTG5tMG9KTFRnYzItNDFKb3dJNEROZlNGcGZLa3ZYQ1NHd21sRlIwd3BZY0cxRm1uOEh5dkdLbWdMYk1PNnlpWEZpS1BpU2lIUmJyMHRyYVBLYnBLMUtvQUJwRDBROUwwbWYyQV9qMkZqLWhGeTVIWlE3UV9YOWhNRzF0eEE?oc=5",
       "published": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
-      "category": "influence",
-      "topic": "billionaires political influence",
-      "title": "DW News. . Elon Musk and other tech billionaires spent hundreds of millions trying to shape this election cycle. But money didn't always translate into victories. As voters push back against Big Tech-backed candidates and causes, Silicon Valley may be rethinking its strategy. #dwbusiness - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzlaM2U5bUs5STJiZDcyZGhTVVYxYTdtRWNUUWZjRE1NYXI4VGpXWEFXSjhJaU1jTUp4a2xCdTdGNHFJR0Y3ZHdfbkx6Z09pMFpoQjdrclNXaFh3OTNnMUdOYUZ5d2N3QVdyTFlvNHRqRzRidU1qOVpXU1o4NVRjUVdKcXlBd3A0ZkM0OWZMem1nRWNFRWNPT2wtc1hoTTM0UHZSZlVoX3QwYmotODlvQzU5N3czNXhEMkMxOUYya2t0RkY5MzlFa0I2U3NiaktBMnZYYi0wR3dsUU5zRlNDN19n?oc=5",
-      "published": "Sun, 08 Nov 2026 08:00:00 GMT"
+      "category": "technology",
+      "topic": "billionaire technology companies",
+      "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVlZjOFl3d0JlOUU4RWo2N0NTeGZrYTlxTEZPZ3lYTUc3OGpuZlg0c3FjbzdBTnRvQ1d3b3VmZGdwZ3NkOFdCVlcwcmZGbGlZWGtVR0JwLWx6bGJmNmlzTnRKR0FsOWpzWk5hajhGVHlEcVpHZWx0Yk5selMtRjE5R0ZGYnMtUkFncGc2RExaSmYwbUR4?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "technology",
@@ -180,6 +180,13 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
+      "title": "College dropout turned tech billionaire Michael Dell named best CEO of 2026 - VnExpress International",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFRpLWt6Z29kdW8xTmhvbUpud2h1V1BVbGNwUFUxTkRTU0ZhUzNNbEJXejh5bFFJNFRxUHFKV01VcTd1QXhkSG13bExoRGhBSHlVSkVyNUs5WVJpYi0wV0dYR0UxdU1pX2tURFBETm8zQ013V3J1Mkh3N1V5dmxUMGw3V3JJR3k1UWl0YWxfLWJLREFkNmk5NUdNdGRQZHhDMFV6UlRzZ1VscDAxWHR5ZkNFYw?oc=5",
+      "published": "Fri, 01 Jan 2027 00:19:52 GMT"
+    },
+    {
+      "category": "technology",
+      "topic": "billionaire technology companies",
       "title": "Tech billionaires have eroded the American dream. But voters are waking up - The Observer",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXVTTDF6YzQ5UTVIRHZVTi1ZdjlKck5kbi1ZR1JiN21jTWRqRFVZbWZldHVrUkdzZTBZZDd2LW5oRGN1RFMtbkZxZWN5dktvSzBpemZJdjdrUDh5OGhWUkRVN0o4Ym42TFlYUnlJQlZBak12WjU5MnNueVFVVzA1LWFGWmo5bkdPVzZtMlVsd0VMbVEzNW5UbU8xc2U0a3RjcGNrSWtseHNPS1pCc1JkLXl6MllKaVJVcXJ5Vg?oc=5",
       "published": "Sat, 31 Oct 2026 07:00:00 GMT"
@@ -187,9 +194,9 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "College dropout turned tech billionaire Michael Dell named best CEO of 2026 - VnExpress International",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFRpLWt6Z29kdW8xTmhvbUpud2h1V1BVbGNwUFUxTkRTU0ZhUzNNbEJXejh5bFFJNFRxUHFKV01VcTd1QXhkSG13bExoRGhBSHlVSkVyNUs5WVJpYi0wV0dYR0UxdU1pX2tURFBETm8zQ013V3J1Mkh3N1V5dmxUMGw3V3JJR3k1UWl0YWxfLWJLREFkNmk5NUdNdGRQZHhDMFV6UlRzZ1VscDAxWHR5ZkNFYw?oc=5",
-      "published": "Fri, 01 Jan 2027 00:19:52 GMT"
+      "title": "From Cargill to Google: Companies That Created Most Billionaires - Sada Elbalad English",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2hyR3ZXWEtKaElaZF9tYjFmQ2xTaloweXlURElGNDRkaFUySWxHV000SDBNckpSSmwwVTJiZkp6bGUtNHB6WVo4bERBSGdsVVhNcmhzdmZXZTVWVU5uT1V6ZXJ1cUpCM0Z4UlZxZm9QX1dKdWJNaW5KbU43OEh2MEIyY1JJcHM?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "technology",
@@ -208,23 +215,9 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "Tech barons cozied up to Trump. What will they do in newly blue America? - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVF1N0dWOW9Fa2R0WXdnZVYyLTdrRElfck9KQ3NpTzkzM3A4VUFVR0QweEhNX2NURWU2eW14bEg3eXI0MnNacUZUSGRLekczaGRsZjQ3MkNZZEVVR2t4UjdiS3BwVUY2SVZjbTdMcGNSOGtkdDNzMzBXdnE1eTNBdlctUU1ISVR5TmM2XzExSFl5bVV0a3k4?oc=5",
-      "published": "Thu, 05 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "category": "technology",
-      "topic": "billionaire technology companies",
-      "title": "Channel 4 commissions timely new factual drama Billionaires W/T from the makers of Dirty Business - Channel 4",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNamlXZEMxRHV0X3FsX0NLTjVZYnF6cXVQclVRSVBFbHkycnRWejZ3anBkSWxwOERXME9fOHJURkNZVVlDLU14Sjc3Q1ZmNUlETkQ4OGpabHVPUXp2Tk1KU3BDT0h0WHAzMXR5a3kyaVR0OTRmTXNVanNPV0lpZ1NMQU9GRGZBR2Q4UE53UnE1bTMyMWd0MGROa1NjSFlVQ0xrM29WdXJDd1h6aHZTdlE5Vjl2OEJWWXFFX1FGVw?oc=5",
-      "published": "Thu, 27 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "category": "technology",
-      "topic": "billionaire technology companies",
-      "title": "Boots sold in £7bn deal to Canadian billionaire family - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOTjh2YVIyckVlQWk1UzFWa3A1bEpJbFhXRGw1SzZxdFp0MzJlYVFsTDBGQmpvX182R18zbFZuT2tvM3Vaa29yemg0VDN0RW1HLU1xVEFIZVlrM1dlQ3c?oc=5",
-      "published": "Wed, 07 Oct 2026 07:00:00 GMT"
+      "title": "How Silicon Valley billionaires raise their kids: Screen time limits, chores, and an introduction to AI - NEWS.am TECH",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE84c0xnUzhicFFrVzRiOEhsSnIzNGhhU3lZYUpCRTJUSVpMSUVfUC1TdnhmdmF4V1lBYkJhMkttUW12QWR5OVhjLQ?oc=5",
+      "published": "Thu, 31 Dec 2026 08:30:15 GMT"
     }
   ]
 }
