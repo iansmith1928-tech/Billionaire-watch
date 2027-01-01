@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:59:10.350272+00:00",
+  "updated": "2027-01-01T12:45:13.836641+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -180,17 +180,17 @@
         },
         {
           "topic": "Critical infrastructure",
-          "title": "Load-Bearing: A Resilience Agenda for AI Use in Critical Infrastructure - Carnegie Endowment for International Peace",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmR3a2NkNFY4UmhhSjFQX0FNa2JLMjJCUVI4RURyc1RxQ2dMalVXNW0wNGtsbUxVaUFSZTBwbmR3SGhfWkZEb1hidDQtY1BzYm5XWlZsX1NnZElQc2xNQmZxN2xJZ0V0b0lwOTV2NjhFRXVfUXRYaG0tUmdLMUppS0ZIengtY2NadVY4NlkzT1gxMlYtbGRoV3Vzb2lIYlNmZEthX0tPZUJXRjVRWFVUX2s5Nm1qVDB0?oc=5",
-          "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "source": "Carnegie Endowment for International Peace"
-        },
-        {
-          "topic": "Critical infrastructure",
           "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
           "published": "Tue, 20 Oct 2026 07:00:00 GMT",
           "source": "Network Rail media centre"
+        },
+        {
+          "topic": "Critical infrastructure",
+          "title": "Total National Resilience: The Often-Neglected Dimension - King's College London",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSldlY19OZHJDeVpXdTExcGRVTVVHcWxOLWQ2VzdlZ01feTE3MGs3aVVoM1V0M18weEEtWGV0LWpHSlJ4RmR2X21oWmRjOGg2Tk0wMnZ6eG5GSGFqcUlUbWVfLXdyZFFqMTRheUlwQzFxWGJ6VVUxaGRPSnNWd2JvVXlERQ?oc=5",
+          "published": "Tue, 24 Nov 2026 14:19:28 GMT",
+          "source": "King's College London"
         }
       ]
     },
@@ -214,9 +214,9 @@
         },
         {
           "topic": "Official travel and safety advisories",
-          "title": "Is it safe to travel to Saudi Arabia? The latest advice amid ongoing Houthi attacks - Condé Nast Traveller Middle East",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa24zNmtSUkpmekhjOWEzNVFSQzNLdVFJeGlDZzJsWGdsNnU2RDVFQ2o4NGZMQnM0NXhnTERhQWpHVzZPakEzVFhQdW5VZ0Y2SThEUzE1YmJFRmxxMW9SZHM2WGlTbjlMNUtZLUk4ZURTNkxNVjFYM0ZPX0FUYXo2OUJnQnMzeXNISDloSFFSajltek9WVmlMQUwyS1hzS083c0c5YUstYVU4VmdpSWRPWGRqTWVzNjBrOHc?oc=5",
-          "published": "Mon, 28 Dec 2026 10:11:45 GMT",
+          "title": "Is it safe to travel to Saudi Arabia? The latest advice as the kingdom continues to intercept aerial fire - Condé Nast Traveller Middle East",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTzFmdmlMWFVWZjBQZ3ZmeWVBdlR6M0twZG9SRm8tU3VNbVNoa3ZsTF9xOUNkcVFmTVFBQWV6VnhzUmxsWnZud1lmcENYMllWckg0UXdJczZEeXE4eHExVDlXSks3S0FFeDVpVUQyYzRuTUNDQVZNQWtub2o1OUdGa1RFaml6WTRFUEtzZGhrNC1OZGRGclc0WGlxX0lQLWJta09lNzNUYkdlNDNzc0tQeElHTGY1Y3dIbmNhWDdZSzZpNWdvdUVNSThfQTloZi1Kamc?oc=5",
+          "published": "Mon, 14 Dec 2026 09:08:04 GMT",
           "source": "Condé Nast Traveller Middle East"
         },
         {
@@ -235,10 +235,10 @@
         },
         {
           "topic": "Official travel and safety advisories",
-          "title": "Is it safe to travel to Saudi Arabia? The latest advice as the kingdom continues to intercept aerial fire - Condé Nast Traveller Middle East",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTzFmdmlMWFVWZjBQZ3ZmeWVBdlR6M0twZG9SRm8tU3VNbVNoa3ZsTF9xOUNkcVFmTVFBQWV6VnhzUmxsWnZud1lmcENYMllWckg0UXdJczZEeXE4eHExVDlXSks3S0FFeDVpVUQyYzRuTUNDQVZNQWtub2o1OUdGa1RFaml6WTRFUEtzZGhrNC1OZGRGclc0WGlxX0lQLWJta09lNzNUYkdlNDNzc0tQeElHTGY1Y3dIbmNhWDdZSzZpNWdvdUVNSThfQTloZi1Kamc?oc=5",
-          "published": "Mon, 14 Dec 2026 09:08:04 GMT",
-          "source": "Condé Nast Traveller Middle East"
+          "title": "Is it safe to travel to Turkey? Foreign Office updates advice for tourists - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source": "The Independent"
         }
       ]
     }
@@ -400,17 +400,17 @@
     },
     {
       "topic": "Critical infrastructure",
-      "title": "Load-Bearing: A Resilience Agenda for AI Use in Critical Infrastructure - Carnegie Endowment for International Peace",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmR3a2NkNFY4UmhhSjFQX0FNa2JLMjJCUVI4RURyc1RxQ2dMalVXNW0wNGtsbUxVaUFSZTBwbmR3SGhfWkZEb1hidDQtY1BzYm5XWlZsX1NnZElQc2xNQmZxN2xJZ0V0b0lwOTV2NjhFRXVfUXRYaG0tUmdLMUppS0ZIengtY2NadVY4NlkzT1gxMlYtbGRoV3Vzb2lIYlNmZEthX0tPZUJXRjVRWFVUX2s5Nm1qVDB0?oc=5",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "source": "Carnegie Endowment for International Peace"
-    },
-    {
-      "topic": "Critical infrastructure",
       "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
       "published": "Tue, 20 Oct 2026 07:00:00 GMT",
       "source": "Network Rail media centre"
+    },
+    {
+      "topic": "Critical infrastructure",
+      "title": "Total National Resilience: The Often-Neglected Dimension - King's College London",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSldlY19OZHJDeVpXdTExcGRVTVVHcWxOLWQ2VzdlZ01feTE3MGs3aVVoM1V0M18weEEtWGV0LWpHSlJ4RmR2X21oWmRjOGg2Tk0wMnZ6eG5GSGFqcUlUbWVfLXdyZFFqMTRheUlwQzFxWGJ6VVUxaGRPSnNWd2JvVXlERQ?oc=5",
+      "published": "Tue, 24 Nov 2026 14:19:28 GMT",
+      "source": "King's College London"
     },
     {
       "topic": "Official travel and safety advisories",
@@ -428,9 +428,9 @@
     },
     {
       "topic": "Official travel and safety advisories",
-      "title": "Is it safe to travel to Saudi Arabia? The latest advice amid ongoing Houthi attacks - Condé Nast Traveller Middle East",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa24zNmtSUkpmekhjOWEzNVFSQzNLdVFJeGlDZzJsWGdsNnU2RDVFQ2o4NGZMQnM0NXhnTERhQWpHVzZPakEzVFhQdW5VZ0Y2SThEUzE1YmJFRmxxMW9SZHM2WGlTbjlMNUtZLUk4ZURTNkxNVjFYM0ZPX0FUYXo2OUJnQnMzeXNISDloSFFSajltek9WVmlMQUwyS1hzS083c0c5YUstYVU4VmdpSWRPWGRqTWVzNjBrOHc?oc=5",
-      "published": "Mon, 28 Dec 2026 10:11:45 GMT",
+      "title": "Is it safe to travel to Saudi Arabia? The latest advice as the kingdom continues to intercept aerial fire - Condé Nast Traveller Middle East",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTzFmdmlMWFVWZjBQZ3ZmeWVBdlR6M0twZG9SRm8tU3VNbVNoa3ZsTF9xOUNkcVFmTVFBQWV6VnhzUmxsWnZud1lmcENYMllWckg0UXdJczZEeXE4eHExVDlXSks3S0FFeDVpVUQyYzRuTUNDQVZNQWtub2o1OUdGa1RFaml6WTRFUEtzZGhrNC1OZGRGclc0WGlxX0lQLWJta09lNzNUYkdlNDNzc0tQeElHTGY1Y3dIbmNhWDdZSzZpNWdvdUVNSThfQTloZi1Kamc?oc=5",
+      "published": "Mon, 14 Dec 2026 09:08:04 GMT",
       "source": "Condé Nast Traveller Middle East"
     },
     {
@@ -449,10 +449,10 @@
     },
     {
       "topic": "Official travel and safety advisories",
-      "title": "Is it safe to travel to Saudi Arabia? The latest advice as the kingdom continues to intercept aerial fire - Condé Nast Traveller Middle East",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTzFmdmlMWFVWZjBQZ3ZmeWVBdlR6M0twZG9SRm8tU3VNbVNoa3ZsTF9xOUNkcVFmTVFBQWV6VnhzUmxsWnZud1lmcENYMllWckg0UXdJczZEeXE4eHExVDlXSks3S0FFeDVpVUQyYzRuTUNDQVZNQWtub2o1OUdGa1RFaml6WTRFUEtzZGhrNC1OZGRGclc0WGlxX0lQLWJta09lNzNUYkdlNDNzc0tQeElHTGY1Y3dIbmNhWDdZSzZpNWdvdUVNSThfQTloZi1Kamc?oc=5",
-      "published": "Mon, 14 Dec 2026 09:08:04 GMT",
-      "source": "Condé Nast Traveller Middle East"
+      "title": "Is it safe to travel to Turkey? Foreign Office updates advice for tourists - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlctSlF3UkJLMXNMbVRZemZncFQ0WkZMVnBlR21fTXRnRDI0a1lZcURZNmF6bF82NkQ3T1R5QVBuSU5aXzQyajg1bGVtOWtWUjBzVDV6eWhUeVRub2ozT0hTWTJWNnRtZTQxclBzWlRLMzQ2Qzh2anhJbG5pSk9BR3ZFSUllR3hNM21hU3JMd2w2bGgwcWRZTHVIdDliMzQ2VllUOVVicGFFV1JmWFE?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "The Independent"
     }
   ]
 }
