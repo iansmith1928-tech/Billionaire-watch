@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:47:44.472715+00:00",
+  "updated": "2027-01-01T06:59:10.350272+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -56,6 +56,13 @@
       "articles": [
         {
           "topic": "Evacuation and civil defence",
+          "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
+          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "source": "European Civil Protection and Humanitarian Aid Operations"
+        },
+        {
+          "topic": "Evacuation and civil defence",
           "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
           "published": "Tue, 03 Nov 2026 08:00:00 GMT",
@@ -63,10 +70,10 @@
         },
         {
           "topic": "Evacuation and civil defence",
-          "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
-          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "source": "European Civil Protection and Humanitarian Aid Operations"
+          "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
+          "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+          "source": "DIPR Nagaland"
         },
         {
           "topic": "Evacuation and civil defence",
@@ -81,13 +88,6 @@
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
           "published": "Mon, 12 Oct 2026 07:00:00 GMT",
           "source": "Facebook"
-        },
-        {
-          "topic": "Evacuation and civil defence",
-          "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
-          "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-          "source": "DIPR Nagaland"
         },
         {
           "topic": "Evacuation and civil defence",
@@ -180,17 +180,17 @@
         },
         {
           "topic": "Critical infrastructure",
+          "title": "Load-Bearing: A Resilience Agenda for AI Use in Critical Infrastructure - Carnegie Endowment for International Peace",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmR3a2NkNFY4UmhhSjFQX0FNa2JLMjJCUVI4RURyc1RxQ2dMalVXNW0wNGtsbUxVaUFSZTBwbmR3SGhfWkZEb1hidDQtY1BzYm5XWlZsX1NnZElQc2xNQmZxN2xJZ0V0b0lwOTV2NjhFRXVfUXRYaG0tUmdLMUppS0ZIengtY2NadVY4NlkzT1gxMlYtbGRoV3Vzb2lIYlNmZEthX0tPZUJXRjVRWFVUX2s5Nm1qVDB0?oc=5",
+          "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "source": "Carnegie Endowment for International Peace"
+        },
+        {
+          "topic": "Critical infrastructure",
           "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
           "published": "Tue, 20 Oct 2026 07:00:00 GMT",
           "source": "Network Rail media centre"
-        },
-        {
-          "topic": "Critical infrastructure",
-          "title": "Total National Resilience: The Often-Neglected Dimension - King's College London",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSldlY19OZHJDeVpXdTExcGRVTVVHcWxOLWQ2VzdlZ01feTE3MGs3aVVoM1V0M18weEEtWGV0LWpHSlJ4RmR2X21oWmRjOGg2Tk0wMnZ6eG5GSGFqcUlUbWVfLXdyZFFqMTRheUlwQzFxWGJ6VVUxaGRPSnNWd2JvVXlERQ?oc=5",
-          "published": "Tue, 24 Nov 2026 14:19:28 GMT",
-          "source": "King's College London"
         }
       ]
     },
@@ -288,6 +288,13 @@
     },
     {
       "topic": "Evacuation and civil defence",
+      "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "source": "European Civil Protection and Humanitarian Aid Operations"
+    },
+    {
+      "topic": "Evacuation and civil defence",
       "title": "Commission takes new steps to prepare Europeans for growing crisis risks - European Civil Protection and Humanitarian Aid Operations",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmI4aHpIYlpZNjdtOW1xXzlPaDFvbE1QWDMzUFpXQkRwTTR6TUFJNjdOU0owSkJPbFhLblkwbW1sbE9NbWxwV25uZ0RLWHY0SEVFVUxqd0JRdmM2SWdCVXE0REw1SzFYYjY0UHFaclNZdTF5YkYwMjB2WGh6RThWU1NtMEpnbkd5Z0xXa2l4blVQVWF0WDVjOUlqSVo0YkxlQTVoWjNpOVFldFVCX3Q4WDEzVENiTGppTHNUZjE5Zm9mTndaZFZvVGFISUhMdERSYk1vdEtNSVVpcDFITDYtbDU3eG0wYU0?oc=5",
       "published": "Tue, 03 Nov 2026 08:00:00 GMT",
@@ -295,10 +302,10 @@
     },
     {
       "topic": "Evacuation and civil defence",
-      "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "European Civil Protection and Humanitarian Aid Operations"
+      "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "source": "DIPR Nagaland"
     },
     {
       "topic": "Evacuation and civil defence",
@@ -313,13 +320,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
       "published": "Mon, 12 Oct 2026 07:00:00 GMT",
       "source": "Facebook"
-    },
-    {
-      "topic": "Evacuation and civil defence",
-      "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
-      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "source": "DIPR Nagaland"
     },
     {
       "topic": "Evacuation and civil defence",
@@ -400,17 +400,17 @@
     },
     {
       "topic": "Critical infrastructure",
+      "title": "Load-Bearing: A Resilience Agenda for AI Use in Critical Infrastructure - Carnegie Endowment for International Peace",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmR3a2NkNFY4UmhhSjFQX0FNa2JLMjJCUVI4RURyc1RxQ2dMalVXNW0wNGtsbUxVaUFSZTBwbmR3SGhfWkZEb1hidDQtY1BzYm5XWlZsX1NnZElQc2xNQmZxN2xJZ0V0b0lwOTV2NjhFRXVfUXRYaG0tUmdLMUppS0ZIengtY2NadVY4NlkzT1gxMlYtbGRoV3Vzb2lIYlNmZEthX0tPZUJXRjVRWFVUX2s5Nm1qVDB0?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "source": "Carnegie Endowment for International Peace"
+    },
+    {
+      "topic": "Critical infrastructure",
       "title": "Major new study to examine interconnected climate risks to Scotland’s infrastructure - Network Rail media centre",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGx5Y1pEa0NDMWpJYWRvZXpPZkxkR1h1VXpFcUJPWWxyd0Q1SzNpZzFOQWZodEJuSzl2WW1kSjVBM0VFS3htU010a3B3MEFVaTJUc05hTFhYdVRtQnpvQmZ0YlYwN2o2X2g4WkFOLVlpekRTLUxhaVBUVUFnZ213NXF5OEFuMkJwaUNIZGIyWGx2eWlIRG5sRU1BZno2ZmJMTm92Z3EwZGR1c1U2MzU5RXM0bDhyYjRKSWFvTldzblZ2WUNqQlpJbA?oc=5",
       "published": "Tue, 20 Oct 2026 07:00:00 GMT",
       "source": "Network Rail media centre"
-    },
-    {
-      "topic": "Critical infrastructure",
-      "title": "Total National Resilience: The Often-Neglected Dimension - King's College London",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSldlY19OZHJDeVpXdTExcGRVTVVHcWxOLWQ2VzdlZ01feTE3MGs3aVVoM1V0M18weEEtWGV0LWpHSlJ4RmR2X21oWmRjOGg2Tk0wMnZ6eG5GSGFqcUlUbWVfLXdyZFFqMTRheUlwQzFxWGJ6VVUxaGRPSnNWd2JvVXlERQ?oc=5",
-      "published": "Tue, 24 Nov 2026 14:19:28 GMT",
-      "source": "King's College London"
     },
     {
       "topic": "Official travel and safety advisories",
