@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:38:14.353166+00:00",
+  "updated": "2027-01-02T00:43:57.777170+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -63,20 +63,6 @@
         },
         {
           "topic": "Evacuation and civil defence",
-          "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
-          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "source": "European Civil Protection and Humanitarian Aid Operations"
-        },
-        {
-          "topic": "Evacuation and civil defence",
-          "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
-          "published": "Fri, 30 Oct 2026 15:55:49 GMT",
-          "source": "EU Perspectives"
-        },
-        {
-          "topic": "Evacuation and civil defence",
           "title": "𝗙𝗶𝗿𝗲 𝗦𝘁𝗮𝗿𝘁𝘀 𝗪𝗵𝗲𝗻 𝗔𝘁𝘁𝗲𝗻𝘁𝗶𝗼𝗻 𝗦𝘁𝗼𝗽𝘀 | 𝗕𝗲𝘄𝗮𝗿𝗲 𝗼𝗳 𝗨𝗻𝗮𝘁𝘁𝗲𝗻𝗱𝗲𝗱 𝗖𝗼𝗼𝗸𝗶𝗻𝗴 \n\nMeet the Flamions! These mischievous flame-like characters are here to show how a little distraction in the kitchen can lead to a fire. \n\nUnattended cooking is one of the top three causes of residential fires in Singapore. Stay fire-safe by observing the fire safety tips in the video. \n\nThis video is also available in other languages:\nChinese: https://youtu.be/dNXIaqzdsoA\nMalay: https://youtu.be/gzotMybQbek\nTamil: https://youtu.be/atce5DR0BY8\nHokkien: https://youtu.be/2Fjwqt-csBs\nCantonese: https://youtu.be/ySKT1ClnFC4\n\nRemember, fire safety is our collective responsibility. Let’s keep our homes and loved ones safe. - Facebook",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
           "published": "Mon, 12 Oct 2026 07:00:00 GMT",
@@ -91,10 +77,24 @@
         },
         {
           "topic": "Evacuation and civil defence",
-          "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
-          "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-          "source": "DIPR Nagaland"
+          "title": "Iceland Urges Households to Prepare for Power Cuts and Emergencies - Iceland Review",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlBWYmJKU1BQNUpOTDk4ODZNVktEd2JHbTh0Z2FWbGlRZ2JKVFEzMnBRcWxYSGgta2plZlVQVXBWMjh2TW80VHU1Ymo4ZzZhdlZ2MGJJWFFHT25JTGxLZHpXOHdCT0UzSnB0TXNScWJGYk5pUHN0UlFpNkZNd25tYUdqZHhLU09WZzNveDVSUmc?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "source": "Iceland Review"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "EU 72-Hour Emergency Plan: Is Europe Prepared for Crisis? - EU Today",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVbXVubERqcUpQeEJJZUhLajVlWkxXckpMaWVHVzZQZUZaMTRfNHlBNXMzUENpeExmUDgzZndUeFd3R1hDTjZUZGEzM2lCTGhSS0hNZm5FbWx3QW5selhKcnFEWjNKMl9uZ1pYRmJZa0c2cWlOdGU0Y2wxOA?oc=5",
+          "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+          "source": "EU Today"
+        },
+        {
+          "topic": "Evacuation and civil defence",
+          "title": "Is the world preparing for war? Why US, UK, Japan and Europe are ringing emergency alarm bells - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZUJFUE01OGdSTko5clVXQ29HYmlyQno3RjRyN1FvZC1QaEp5MURCNTlWWnBiWXRDX3pnNGkyMERjXzhKZGVPYmF1TWlGai1PRmd2b3dBeHNNWTBhS0ctMFJfZk53VFFjWUtxaXlMdVhka2hQYjN5dEtfUndzbWZ5TEZ1STNZb0x4SVV0NGgwemtJaWZNdF80aFR6WGxmNW1sSVpzQ1M4LWNIaGRZTWlpZ3dwVEt0Qnd0ZXd6QVRzZi1UTnRhblkwRGJjWVhDdzNpc011dXBCZE5ISHp2UFBXREQya1RpVWVFb1VGM21mN3dpVnV50gH6AUFVX3lxTE80T1FaWmoxdlFaUVB6SWhqX0hFOElrLWItSlBta0pOSVQ3OEtUZlR3MXdabVhQcThDUWI3WThRdmZrb0hwYUpEb1dhdWZaejZxSzVmZk4xcVptd3VyT1YzYUdiOGhDS1hzQnlGR0VNbWZlT3U5X3lRSGdWU1JHcmp4UGFKSXpxX3BrQjRHWEt1S2NBcFlpMW90c3M3TlNzYk80OVJfRDNrWlZmbG95a09pTi1aZFI5RXlpMjNWa3BsSElaWkhRR2F2dkktaEsteFFUdWozejIxWmZ1SmQyenBiYkJjVHpiVGlsN0k4al9HMzBqR1VnOVVvaXc?oc=5",
+          "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+          "source": "The Economic Times"
         }
       ]
     },
@@ -295,20 +295,6 @@
     },
     {
       "topic": "Evacuation and civil defence",
-      "title": "Poland - European Civil Protection and Humanitarian Aid Operations",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW9FUEo0Zy1uWU1LY3lPMVhxcWkxQ0UyZVlmVFBqenBySU9ZNGxWV2RhdW5QWEtaWFZDZnZtdS1yM3ZiX0dIS19SenJIYTBlcm5UYmNMdXhnT0dfVy10QjVhajZhWG8zbG1fXzNpMndpWDhPcWNNbkdmaThwdVFUYUIyeTFrVWctNXRDLWU4Tzh6WnU2SlByUWxfVldNV3UycHAtVm5sZXNlY3NMdnAyeEQ5RlR1TjdEX0VEVW14dw?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "European Civil Protection and Humanitarian Aid Operations"
-    },
-    {
-      "topic": "Evacuation and civil defence",
-      "title": "Ready for next disaster? Firefighters and scientists to show Europe what it takes - EU Perspectives",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFl5enB1bUlGeUp6WXlGbjVMRzFfR2twaVJhV3NlTXZITGRZVW5JUllKdS1FZmZiVlBoWG1ubUlabnNfS0Q0SDJRZ2JIeHdpbW1ueFdCdU1qaG1GVE85RHhSZjRRdkg2Sk9PYlpjaUh1SzVGckl2MlJqVkxPVnltMDZ6T05zRjAzOUxhSnFsUnFWeFBhdFlVOEszTy1WRzYwaExvN043RmdrZHc?oc=5",
-      "published": "Fri, 30 Oct 2026 15:55:49 GMT",
-      "source": "EU Perspectives"
-    },
-    {
-      "topic": "Evacuation and civil defence",
       "title": "𝗙𝗶𝗿𝗲 𝗦𝘁𝗮𝗿𝘁𝘀 𝗪𝗵𝗲𝗻 𝗔𝘁𝘁𝗲𝗻𝘁𝗶𝗼𝗻 𝗦𝘁𝗼𝗽𝘀 | 𝗕𝗲𝘄𝗮𝗿𝗲 𝗼𝗳 𝗨𝗻𝗮𝘁𝘁𝗲𝗻𝗱𝗲𝗱 𝗖𝗼𝗼𝗸𝗶𝗻𝗴 \n\nMeet the Flamions! These mischievous flame-like characters are here to show how a little distraction in the kitchen can lead to a fire. \n\nUnattended cooking is one of the top three causes of residential fires in Singapore. Stay fire-safe by observing the fire safety tips in the video. \n\nThis video is also available in other languages:\nChinese: https://youtu.be/dNXIaqzdsoA\nMalay: https://youtu.be/gzotMybQbek\nTamil: https://youtu.be/atce5DR0BY8\nHokkien: https://youtu.be/2Fjwqt-csBs\nCantonese: https://youtu.be/ySKT1ClnFC4\n\nRemember, fire safety is our collective responsibility. Let’s keep our homes and loved ones safe. - Facebook",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
       "published": "Mon, 12 Oct 2026 07:00:00 GMT",
@@ -323,10 +309,24 @@
     },
     {
       "topic": "Evacuation and civil defence",
-      "title": "NEPEX 2026 AND ‘OPERATION NIGHT GUARD’ TO STRENGTHEN DISASTER PREPAREDNESS IN NAGALAND - DIPR Nagaland",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamhpcTEwZ3pwdmxuWkJHNzBzNXNKcTNWRURuamlINTczdC1IblRETzZyS2FEdEtTcVVqWnpMamdDZlRVb1pyMnN6NThzSnVKZTZ5ZV9CaHZ1TG1uWlo1NE1DQ3RZekRJQkd1NmNEcTJHM0Q1VDFvcHRMMTFueExvVmFpNW1ucDl3UnhsMktiT09LUGsxNzQ0aUFWd2pIVzdQTW9ZcDVKX2t3amcyNW42Tl9SdjFIbERMQjIwR2tEZ2dJdFZ0cTBJdWJ3?oc=5",
-      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "source": "DIPR Nagaland"
+      "title": "Iceland Urges Households to Prepare for Power Cuts and Emergencies - Iceland Review",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlBWYmJKU1BQNUpOTDk4ODZNVktEd2JHbTh0Z2FWbGlRZ2JKVFEzMnBRcWxYSGgta2plZlVQVXBWMjh2TW80VHU1Ymo4ZzZhdlZ2MGJJWFFHT25JTGxLZHpXOHdCT0UzSnB0TXNScWJGYk5pUHN0UlFpNkZNd25tYUdqZHhLU09WZzNveDVSUmc?oc=5",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "source": "Iceland Review"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "EU 72-Hour Emergency Plan: Is Europe Prepared for Crisis? - EU Today",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVbXVubERqcUpQeEJJZUhLajVlWkxXckpMaWVHVzZQZUZaMTRfNHlBNXMzUENpeExmUDgzZndUeFd3R1hDTjZUZGEzM2lCTGhSS0hNZm5FbWx3QW5selhKcnFEWjNKMl9uZ1pYRmJZa0c2cWlOdGU0Y2wxOA?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "source": "EU Today"
+    },
+    {
+      "topic": "Evacuation and civil defence",
+      "title": "Is the world preparing for war? Why US, UK, Japan and Europe are ringing emergency alarm bells - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZUJFUE01OGdSTko5clVXQ29HYmlyQno3RjRyN1FvZC1QaEp5MURCNTlWWnBiWXRDX3pnNGkyMERjXzhKZGVPYmF1TWlGai1PRmd2b3dBeHNNWTBhS0ctMFJfZk53VFFjWUtxaXlMdVhka2hQYjN5dEtfUndzbWZ5TEZ1STNZb0x4SVV0NGgwemtJaWZNdF80aFR6WGxmNW1sSVpzQ1M4LWNIaGRZTWlpZ3dwVEt0Qnd0ZXd6QVRzZi1UTnRhblkwRGJjWVhDdzNpc011dXBCZE5ISHp2UFBXREQya1RpVWVFb1VGM21mN3dpVnV50gH6AUFVX3lxTE80T1FaWmoxdlFaUVB6SWhqX0hFOElrLWItSlBta0pOSVQ3OEtUZlR3MXdabVhQcThDUWI3WThRdmZrb0hwYUpEb1dhdWZaejZxSzVmZk4xcVptd3VyT1YzYUdiOGhDS1hzQnlGR0VNbWZlT3U5X3lRSGdWU1JHcmp4UGFKSXpxX3BrQjRHWEt1S2NBcFlpMW90c3M3TlNzYk80OVJfRDNrWlZmbG95a09pTi1aZFI5RXlpMjNWa3BsSElaWkhRR2F2dkktaEsteFFUdWozejIxWmZ1SmQyenBiYkJjVHpiVGlsN0k4al9HMzBqR1VnOVVvaXc?oc=5",
+      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "source": "The Economic Times"
     },
     {
       "topic": "Airspace and aviation disruption",

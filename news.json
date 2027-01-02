@@ -1,20 +1,13 @@
 {
-  "updated": "2027-01-01T18:38:07.225724+00:00",
+  "updated": "2027-01-02T00:43:51.372650+00:00",
   "notice": "Headlines are collected from Google News RSS. They are not independently verified.",
   "articles": [
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Larry Ellison bought homes for staff. Now a British billionaire wants cottages for 24/7 workers - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOODNDckdHVnJYR1pIb21JSENHRW4ySWI5YU16dkQybDhEYmJVUTNaYWxjNFFBclVnbldkYjI0T2pfU3ZRak5BSFZGR2NBZjdOMmY2WnlBSkdIbG9ZSnpNM3ZBY2JleGhLUS01MzJ3UWtfZjBiaHZFSDR5b0xSUlIyMFpOMWVZeWZiNi15ckVyako0emVo?oc=5",
-      "published": "Fri, 01 Jan 2027 12:35:00 GMT"
-    },
-    {
-      "category": "general",
-      "topic": "billionaire news",
       "title": "Billionaires gather on Caribbean island for £390bn New Year’s Eve party - The Independent",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2NWOUJTdGpIaUtFazdSSVNLNTBOZndpY3dZMDB1N2lmTEI4ajFSdDdDWjRHdXh5V2dZdWpDanE0ZTFyeUpDSTZfWWQ3WGVMUDkyNjhFRWNEd3NPWnphY1VRakJOSnJYekQ3bGd0cFE3OGJnUFJMVi1kMG5TRW5UNEZqQUNFTk1MU2pYOGF4RUVBczNlTVc1RUxiYWtTQWN6RWtBbDEyMHdObU5kcVNfbFIwd21UTFNE?oc=5",
-      "published": "Thu, 31 Dec 2026 15:10:00 GMT"
+      "published": "Fri, 01 Jan 2027 19:55:00 GMT"
     },
     {
       "category": "general",
@@ -47,7 +40,7 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Taiwan Billionaire Founder Cheng of Delta Electronics Dies - Bloomberg",
+      "title": "Taiwan Billionaire Founder Cheng of Delta Electronics Dies - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdDN0eTZjNl9aMDlaT1pxbmw2Q2FIblNWT2NyLWNKTFc2V005eElNa2RsdnpIUmZyN25DdU51OVBaamJMS1g1NnVtcnM4QmN1V2pJaEFQWUhxUEgzV1ZXemx5c19NWHFOMzRXNFVCcWRDVU5sUTNUYl84ZmNqaUY3Ml9BbUpHblR4bTk3V2FfR3NqNTlvLUVfR2JyY2IzQzNrWDVBUko1Y3NlMi00WHc?oc=5",
       "published": "Thu, 31 Dec 2026 08:49:12 GMT"
     },
@@ -59,18 +52,18 @@
       "published": "Fri, 01 Jan 2027 05:00:00 GMT"
     },
     {
+      "category": "general",
+      "topic": "billionaire news",
+      "title": "Celebrity billionaire's shock rugby links revealed – he explains why he hasn't bought a club - Ruck.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjZ0NWk2V3JWb1psTkc4VTBjdm9wQzRzRUF4QkRrbVY0RS1kTmlVQkQtOWdrdDBSUlFqQTh5RlVJMDF2SElMZTN4dFI0OWdKcjd1bEtSNU9PeEozNHJxcU1mN0dTN1U2ZE9ueFFaU0pfS0R5aUZyYi1ramp6MGRNRFdPR2pHSF9NaWh0THJ6NWl5QjR5NkJFeG1FdDZWcjVNbDVQS2wta0h1VFBDS3FtUUlic1JiektXTDBMRS1DNA?oc=5",
+      "published": "Wed, 30 Dec 2026 13:58:00 GMT"
+    },
+    {
       "category": "wealth",
       "topic": "billionaire wealth",
       "title": "Crypto Fortunes Account for 29 Percent of Top 10 Finance Billionaire Wealth - CEOWORLD magazine",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVlMzX3AweU56aUlkN0dFZFdoaHZCQVRrdVh5YXVUUXBtTFdPbF9WY0JMTGRpRlA1TEwyaE5xZlZPV3RJUV9waVI2NHMzSkdaRzZQYTcyRlNJV1VBMVVMS0F0c3hwQl9yRzRTYzFuSmJxcWNSNTVnVnJzUUFGcUZ0cktMYjZ2N09fVHBmdmNpdm4xV3FVaFdjeVlneVIyVERkYW5mTjdXQk5ZcU1m?oc=5",
       "published": "Tue, 29 Dec 2026 13:40:37 GMT"
-    },
-    {
-      "category": "wealth",
-      "topic": "billionaire wealth",
-      "title": "94-year-old billionaire from tiny African kingdom ends 2026 worth more than Warner Music, richer than Richard Branson and George Soros combined - Business Insider Africa",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTS1nN2lCOVgwRXFENmRtR1BHY3pxZ2JvMkFfRWtOYUVaeV9LYmU5TVNsT2RteW92WmFHLUhvdGd0aGo0aXlUOVlXVGdBdlRoeTh2UFFvY3BhV2lzNFZmOGpYbHlldlRoM2ZCbWl5TWNJVURvazduQ19OV1EzdkNNbzJYTy1UenNfTG9qamhyME15RFMyQjhOVVR2LWN2cURWOFNvUlo3NmxZaU1kYTlXQnRWMWVURW1uZzhJcWphakEtSHFyTlN3X1ZscnRSQUdkSUUxSWNn?oc=5",
-      "published": "Fri, 01 Jan 2027 12:41:21 GMT"
     },
     {
       "category": "wealth",
@@ -96,9 +89,16 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "The World’s Richest Got Richer for a Fourth Straight Year in 2026 - Bloomberg",
+      "title": "The World’s Richest Got Richer for a Fourth Straight Year in 2026 - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVpBWm1yS1JzRGkzbHdyNkdVN1V4VTVhdWREUkN3VDFTZnVrbGpndVdITHU2MkJnUVBnQWt4TjNqNkF2eWdTdEpRLXVhUk56a2tYRU5sNDZnTWdWLWRjRDUxX2dWS0lHdmRCWnVfLUxOWnhUX0ZES1F6Y0pZbmJ2U3FxWUZuSWp5bTZLX3JDWDExMnZQSHVBRTRZRGJhRUw4aEF0UjQzU0lOYWFtVGNianJxRk9jSWhoWkJVZTMyRUttT2RJ?oc=5",
       "published": "Thu, 31 Dec 2026 12:00:24 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "Britain loses over half its billionaire wealth in two years - City AM",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmtWOXpMYllzcGZ1Y3NQTFpMbEVZS0FkX21TT1d2bWg3RHFjUWViUHU5WHFvVXYzQXpwTGItbWRlT25mM0pwMzdtNUt3bmpzQUt4TDFrYUowM2NsVHhzeUY3Zk50dlJfR1Nacld1MmVqN2IweUNXY1A4cnVKWXB2Z3dHQ1U1SDFhekJF?oc=5",
+      "published": "Mon, 05 Oct 2026 07:00:00 GMT"
     },
     {
       "category": "wealth",
@@ -180,16 +180,23 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "College dropout turned tech billionaire Michael Dell named best CEO of 2026 - VnExpress International",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFRpLWt6Z29kdW8xTmhvbUpud2h1V1BVbGNwUFUxTkRTU0ZhUzNNbEJXejh5bFFJNFRxUHFKV01VcTd1QXhkSG13bExoRGhBSHlVSkVyNUs5WVJpYi0wV0dYR0UxdU1pX2tURFBETm8zQ013V3J1Mkh3N1V5dmxUMGw3V3JJR3k1UWl0YWxfLWJLREFkNmk5NUdNdGRQZHhDMFV6UlRzZ1VscDAxWHR5ZkNFYw?oc=5",
-      "published": "Fri, 01 Jan 2027 00:19:52 GMT"
+      "title": "Tech billionaires have eroded the American dream. But voters are waking up - The Observer",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXVTTDF6YzQ5UTVIRHZVTi1ZdjlKck5kbi1ZR1JiN21jTWRqRFVZbWZldHVrUkdzZTBZZDd2LW5oRGN1RFMtbkZxZWN5dktvSzBpemZJdjdrUDh5OGhWUkRVN0o4Ym42TFlYUnlJQlZBak12WjU5MnNueVFVVzA1LWFGWmo5bkdPVzZtMlVsd0VMbVEzNW5UbU8xc2U0a3RjcGNrSWtseHNPS1pCc1JkLXl6MllKaVJVcXJ5Vg?oc=5",
+      "published": "Sat, 31 Oct 2026 07:00:00 GMT"
     },
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "Tech billionaires have eroded the American dream. But voters are waking up - The Observer",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXVTTDF6YzQ5UTVIRHZVTi1ZdjlKck5kbi1ZR1JiN21jTWRqRFVZbWZldHVrUkdzZTBZZDd2LW5oRGN1RFMtbkZxZWN5dktvSzBpemZJdjdrUDh5OGhWUkRVN0o4Ym42TFlYUnlJQlZBak12WjU5MnNueVFVVzA1LWFGWmo5bkdPVzZtMlVsd0VMbVEzNW5UbU8xc2U0a3RjcGNrSWtseHNPS1pCc1JkLXl6MllKaVJVcXJ5Vg?oc=5",
-      "published": "Sat, 31 Oct 2026 07:00:00 GMT"
+      "title": "These are the world’s youngest self-made AI billionaires - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1ZybkM1cFE5VTFYRVhlSkZqNkFrWTdsVDA1OTNraU5MUlZvSlRRQzlrbmlVRXFtVVhEZ29kNnRackF4My1qMlBSb1pIRHBCdkdlZklJaWVTbTc4Zm5xTHhudmNaYU05OFV3N2ZtTEZEM213WDF2clROdTc4aFFhQVk2c2hVaTFvSFF6SFBzaUpyd0dDbjNCSUVoWVZBRUZHRy01Ng?oc=5",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "category": "technology",
+      "topic": "billionaire technology companies",
+      "title": "College dropout turned tech billionaire Michael Dell named best CEO of 2026 - VnExpress International",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFRpLWt6Z29kdW8xTmhvbUpud2h1V1BVbGNwUFUxTkRTU0ZhUzNNbEJXejh5bFFJNFRxUHFKV01VcTd1QXhkSG13bExoRGhBSHlVSkVyNUs5WVJpYi0wV0dYR0UxdU1pX2tURFBETm8zQ013V3J1Mkh3N1V5dmxUMGw3V3JJR3k1UWl0YWxfLWJLREFkNmk5NUdNdGRQZHhDMFV6UlRzZ1VscDAxWHR5ZkNFYw?oc=5",
+      "published": "Fri, 01 Jan 2027 00:19:52 GMT"
     },
     {
       "category": "technology",
@@ -211,13 +218,6 @@
       "title": "AI is Too Important to Leave to Billionaires - Tribunemag.co.uk",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa29JeW9OR3YxOTh3LURJNzNfamo1QkdXQU92Zm5zUUs5MzRZVUNQbDVNa0ktMUxLOVNoaHVUZ2FuSUNTZklJZXJydUFoVGloNUtsSUd5ZjZzLTJfWHZ2WnByZWpIR2hsNGhrOWFIaF9UdXN0NXAzc0RYeUVIajVLeDdtZw?oc=5",
       "published": "Tue, 13 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "category": "technology",
-      "topic": "billionaire technology companies",
-      "title": "How Silicon Valley billionaires raise their kids: Screen time limits, chores, and an introduction to AI - NEWS.am TECH",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE84c0xnUzhicFFrVzRiOEhsSnIzNGhhU3lZYUpCRTJUSVpMSUVfUC1TdnhmdmF4V1lBYkJhMkttUW12QWR5OVhjLQ?oc=5",
-      "published": "Thu, 31 Dec 2026 08:30:15 GMT"
     }
   ]
 }
