@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:44:11.781101+00:00",
+  "updated": "2027-01-02T12:37:24.038208+00:00",
   "notice": "Public news coverage indicators only. Not an intelligence assessment, threat score, or prediction.",
   "groups": [
     {
@@ -84,17 +84,17 @@
         },
         {
           "topic": "Evacuation and civil defence",
+          "title": "Prep for disaster, ministers said – and millions stocked up. It’s the UK government that’s not ready | Jean Coussins - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGZrczN1OW1udFhmVFRmQ1ljbDN3dEVkSlZxdGFhQklZc0twVFhGVWdaMnozQnZ0YURMZTJGUV9tRXRRX1ZMN2J6SF91V3Bpc0M1ZnIzZWRucFVQcXNQdkVZcWtYb1pHZEN1LWhmT2xVOTFkZVZJWk5TTTkwQU04Q3lpYjFobUJva1NDbVV2aUtPcWFLU2tOeFV5OWNjcHlFYkZaa0tCa3JHTzc3ZmFjZjFaWjJjcmRkQzBfMw?oc=5",
+          "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+          "source": "The Guardian"
+        },
+        {
+          "topic": "Evacuation and civil defence",
           "title": "𝗙𝗶𝗿𝗲 𝗦𝘁𝗮𝗿𝘁𝘀 𝗪𝗵𝗲𝗻 𝗔𝘁𝘁𝗲𝗻𝘁𝗶𝗼𝗻 𝗦𝘁𝗼𝗽𝘀 | 𝗕𝗲𝘄𝗮𝗿𝗲 𝗼𝗳 𝗨𝗻𝗮𝘁𝘁𝗲𝗻𝗱𝗲𝗱 𝗖𝗼𝗼𝗸𝗶𝗻𝗴 \n\nMeet the Flamions! These mischievous flame-like characters are here to show how a little distraction in the kitchen can lead to a fire. \n\nUnattended cooking is one of the top three causes of residential fires in Singapore. Stay fire-safe by observing the fire safety tips in the video. \n\nThis video is also available in other languages:\nChinese: https://youtu.be/dNXIaqzdsoA\nMalay: https://youtu.be/gzotMybQbek\nTamil: https://youtu.be/atce5DR0BY8\nHokkien: https://youtu.be/2Fjwqt-csBs\nCantonese: https://youtu.be/ySKT1ClnFC4\n\nRemember, fire safety is our collective responsibility. Let’s keep our homes and loved ones safe. - Facebook",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
           "published": "Mon, 12 Oct 2026 07:00:00 GMT",
           "source": "Facebook"
-        },
-        {
-          "topic": "Evacuation and civil defence",
-          "title": "Several exercises on Gotland - Krisinformation.se",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWk5vdUQ5eHdlZERnSjlSOE5UUjczV2lmZTJNTG1RYnVfM1NlQXA1MVVkR2gtUTcwa2J1ZVF3RGV6VmhDMkJjSzRkMnhrYlRDc1lrTU1UaXduSExzbVJJNmFFam5yalNUTjlFNjJVVlJZSlAtSkFYOXJCNkV2eGdMZQ?oc=5",
-          "published": "Mon, 05 Oct 2026 07:00:00 GMT",
-          "source": "Krisinformation.se"
         }
       ]
     },
@@ -108,6 +108,13 @@
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVZlRLWUpzNFFXNmpIX2Y4ci1sZENCck5EVm9DM0ZLNl9ydGw4Ym1MRWFrTU9CSGlVb0c1VS1yNE85dVRHMmpJZ2xlZ3JHUXAwVTI0YzBWVGxvU0pBZndKUDN5OW1hZlZIMF9CWi1hQzdfUGZGUHFBRjZiY2J0em8?oc=5",
           "published": "Tue, 18 Aug 2026 07:00:00 GMT",
           "source": "OpsGroup"
+        },
+        {
+          "topic": "Airspace and aviation disruption",
+          "title": "UPDATED: Middle East airspace closures ground major airlines and disrupt flights worldwide - Airline Ratings",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYU95dGh3VHV6UDh3TFg1bjJ3UnlNMlYtSkNSbk9QZHMwckVnMWxGcXpVNHR6QXlSR1FYanZpZy0xNWRZOWszWlZ4ZkxkU3hHd0RtN2VPTEk4eHcycTROem1DSmJTVl84X0t2Y3o5bkRtdndyLVlIYm56TGNsVlhlcmlGRkNTT3FXbEdHZy1YUDF6R2RCdjhDQVdYLUl4U0tLWVk5ZTdsb1QtUXVHQ3IwNmtuUEpnTW50TDBVU09ZNld6cHBUaldTMDlUaERwNF9jOUVjbQ?oc=5",
+          "published": "Mon, 02 Mar 2026 08:00:00 GMT",
+          "source": "Airline Ratings"
         },
         {
           "topic": "Airspace and aviation disruption",
@@ -125,24 +132,17 @@
         },
         {
           "topic": "Airspace and aviation disruption",
-          "title": "WHEN AMERICA'S SKY STOPPED: FAA's Nationwide Grounding Exposes Vulnerabilities in US Air Traffic Control - FL360aero",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd2lhZDFoUU1lQlBIdnU0OFRSWWJCVDdEZ3NOMXNUazVSQkRnaXltcnhlbFQ1dVJHejctRlFIWUtwUWJVdVJ1RmdMTS1fa3NGRHp2UGluNmxySjNJSm1fSW96UW41emdoQllvVGl0QUNFbTlnSFJBUmdpNmZEeWxIa1c4QjVmYzdaeGQ2UUROeXpEOGc0TmUxSXd2bFNqbWpqMmdXa21KbFktVUwtd0hhdUtZTWliZzV2dTdGdjQ3aUVmcEZ3UnpnUm1mRk1oaU9tdTJV?oc=5",
-          "published": "Sat, 14 Nov 2026 08:00:00 GMT",
-          "source": "FL360aero"
+          "title": "Airport in Texas closed after Mexican drone breaches US airspace - Sky News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVpjaF9ZWFU1ZE4ta3BUa1BZTlowWUZva3FpUUk1YVFHN0p0U1YtY3VTQWlYaW5XUWVROVlLVjVxY3kyaEVzY0xMdVBSZXFzV3RlOWY5bDZhUVNIS1oyVTMyN2JqQklXc2NwMVFDTWFFS3ExUnlVbnMyNGh5M1RoV2REYktwTUdzWE15UUE5WG03RGs?oc=5",
+          "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+          "source": "Sky News"
         },
         {
           "topic": "Airspace and aviation disruption",
-          "title": "FAA grounded flights nationwide. Here’s the last time it happened and why - Cleveland.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkdmQTVnY2lPVFdEVFVpSFNJaUx2N1F3TW54M1JpanJEcHpESXpUdnNweVBvdWt3T3hfQU5GSFdIVHFhYk1TSU4yTFNBNGlvajFvRFhQUU0ybmRZNHlDMm1fdEp2b3ZseDJ1LTQwZWlTYWpXZXZTOEwycTZmNWYwbl84SmhmUU1zNXVGd3hQU2F0VDV4MHNRNksySE11VUJPYzFINTRfLUZVRFlCVi1SVnNqSlM0QdIBygFBVV95cUxPQUgyTlZVWW5vZldzUXBSXzVFek9EZ24tSWlBYTl4bW5CdXYzN1VINXh4U3BBSWlHV2NlWlNDOExwbU9YVURKUFZIUzVXZDFaclFMQ0pvLUdiRFF2cE1QbFplRHVuaGkyRXo4Rnk4WWQ2TGFGVTVCYU9NRmFTVXdIQTFXckFvWXFRQUpYZVpkdHlQeWdHOWRnMk1TQ0gyaENoUnhKOHBORE9SSS1YbmpGWkZLcHF0RHRlWC1SbVV4RklNSzB6TkttOVpR?oc=5",
-          "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "source": "Cleveland.com"
-        },
-        {
-          "topic": "Airspace and aviation disruption",
-          "title": "Qatar Airways suspends Riyadh, Dammam flights as Saudi airport closure extended - Gulf News",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmtPT0pvQVNJeUpkQlc0Sl9Femh0bVdWeno2YW5oWDdIeGlGb1R5dnZobF84RWhsSVFucVZqMF9iOENZU21KRGtRcEFERjZ2YVRoMUNMYUVTb18ySldZOVhEWXpmdnRHSkUzUTU3aGFpaUhmNXd2eS1CZkFSLWdmZEtaVmxKbFhpQy0zN1Z4aVU2REVUZGR6Q2JtZUZoYk9YUzJDV3hxaHdrOTNLX185UWNOMVRsYXFyVDdweUg2N3V6cTBoSFNDbtIB2wFBVV95cUxPOVQwWFZiZ3FMOTRodkZaOEZCb2tmdm53MU5uVTgtcDh5MWwwczZSdndVaXA0UmtIQjBPM1ptbEIybUFYbjBDWG4wY2Q4cDdiYXlsTlUyVmdDd3lFN1FoX2NrOTBzX1dfclIzdERpWklJNERWWEZydTlrdTIyQ09xQWhZTGZuV0plRS04V2lkQkNTcC1JVFBjcTcxSXUycWo3M2dYSlIzRFhpN1NHT1ZEWUlMU1pBdlhCMzF2X3Nfd3RlNTF5TC1OSTN3V2ZzN29YMmVzVk1SZzhldzA?oc=5",
-          "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "source": "Gulf News"
+          "title": "Iran impact: These airlines have cut or adjusted Middle East flights - Aerospace Global News",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm5BZi13aFFkUURfNDBacVpyX0RaUlR4MFRsV3pzbFV3WnFDV0ViLUVYYVlacE1YWUJZR0FCTjhtY3RqdE1seXlpa09DeFZoYUFMLTR5UGE3NGtsRkQ3UF93LU5VYUxnX243Y3pPMy1SQ2Nra3pIc3dmSE13S0l2RFVnTUl1MDJfOWc?oc=5",
+          "published": "Fri, 27 Feb 2026 08:00:00 GMT",
+          "source": "Aerospace Global News"
         }
       ]
     },
@@ -191,6 +191,54 @@
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT3g2SkxVVktLM1BwRl9HRkhwTjE0QThOVVI3bXZZNUV3NDhsYWdQVFR2VDZvUTlRczJlYWt2b2ZFMEtvcFJfcFBsclVwSDdtV01YaGR1QQ?oc=5",
           "published": "Mon, 16 Nov 2026 08:00:00 GMT",
           "source": "DIGIT.FYI"
+        }
+      ]
+    },
+    {
+      "label": "Official travel and safety advisories",
+      "headline": "6 recent public reports found",
+      "articles": [
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Britain advises against travel to Middle Eastern countries - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUJzWjZtM1Z3WTRRTC16aFNvcnlrLXpzWG9POXJfVnpLRld2VGU5VVFFTElZWVQzbTN3bFRRdnhCaVdXUXJpWU50OHRPQmtzTVREOElVdENPMmNpOWh4V25xcFRsTEJnaVhJSzBETzRkRFFzZFJQUHVVOEZ0NzhqdWpqanlSb3pmcTc0SmljZ0V4czNGUUx4cmlWbHhoT0tGTGd0YzZKOExzSXJhMkE1RkVZWjAtdXZQX3c?oc=5",
+          "published": "Sat, 02 Jan 2027 00:33:58 GMT",
+          "source": "Reuters"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Iran war: US issues ‘Do not travel’ warnings, UK tightens advice - Gulf News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjA0UVdrOWZlWkZVdEZiY1ZZbU9YQV9UbHlnN0RHZU4waE5nNUc4dUxFam5VNU1uMkFLWFdnVmhXMjMteEZKM1FpSUlEcF9oM2oya0NwTElybi1vei1pYXRxNHlJc1dGYjdLWF81NHd2NjlPMGc3NmIxYUNYU1otODY5Uk8td0FTd09zYi16bmdUN0lqcGU4eENodG8zUlBMVzNfTFNqVdIBugFBVV95cUxNNTVCLXNSTWNibWM5aVpsTVNBSy1XbWIyOE51NXZWT3l4LW5XTWI3TzhQa2FNakhNNElTMEFkaU5LTVkySFVzcEVIZWxWQWg0SXJlSmhsRUpKbVNuQ0lmWE1wSjFBazl0c0pnemRkMkx4S1FLcTgxREx0NmQxRFVMTUM3MDRMM3pYckRSOHpLak85dHFQQm5sZ0Z1bTd0WDVqUWNtWGNOeEFRT0pBWkRNX1R0WFBxVFdaSVE?oc=5",
+          "published": "Sat, 02 Jan 2027 02:27:47 GMT",
+          "source": "Gulf News"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Thailand travel advice - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKTUZFYVFJUnlNeTF3NnlJc25LRlMzd1pBVkJpSU9yUmRMdmRJd21Ta2tQeTA2Y0t0WWhzekp6RjFVZVR0cVF5YkpWUmNnRTRvb0JKYm9leW8zZnFMdkE?oc=5",
+          "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+          "source": "GOV.UK"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Travel Advisory: United Arab Emirates - https://ae.usembassy.gov/",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLSlY3NTZTc0FDTGJrQ0lXOHlybnYzU2pMdzlIaUJyb2RSUjNyLXVFRWxhR2p1dmQwcG9fYnA1ZENzSWJ4aV9uWFZYMVNnOXZ0Yk4yVDdoMUZ1ZF9zanZNM2lYNXVuZExhV3ZuNmlfS2FLZw?oc=5",
+          "published": "Sat, 02 Jan 2027 00:22:18 GMT",
+          "source": "https://ae.usembassy.gov/"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Travel Advisory: Qatar – January 1, 2027 - U.S. Embassy Doha – Qatar (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43ZGZFeDBNa1pkdGVSZTJaYUQzcUo0ek1xU2NDNlhxRlE1NmdCdHE4RmV1bUs2ZE1uWGlBd0tVNWIyVUVUc3kzYzFVMzk3UV8tR0N1akZVXzNLa00?oc=5",
+          "published": "Sat, 02 Jan 2027 01:47:26 GMT",
+          "source": "U.S. Embassy Doha – Qatar (.gov)"
+        },
+        {
+          "topic": "Official travel and safety advisories",
+          "title": "Laos travel advice - GOV.UK",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yakdmeXM4M0h4Z0dzSi1ULWV3SWxpLUxFZlo2eGxNcDBGZnRwOHJGQVhaY19Ebk0zcGlXVl94VC1NaXlHcElTd2tfSW9oYXpLWkYtV3Z0ci0?oc=5",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source": "GOV.UK"
         }
       ]
     }
@@ -268,17 +316,17 @@
     },
     {
       "topic": "Evacuation and civil defence",
+      "title": "Prep for disaster, ministers said – and millions stocked up. It’s the UK government that’s not ready | Jean Coussins - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGZrczN1OW1udFhmVFRmQ1ljbDN3dEVkSlZxdGFhQklZc0twVFhGVWdaMnozQnZ0YURMZTJGUV9tRXRRX1ZMN2J6SF91V3Bpc0M1ZnIzZWRucFVQcXNQdkVZcWtYb1pHZEN1LWhmT2xVOTFkZVZJWk5TTTkwQU04Q3lpYjFobUJva1NDbVV2aUtPcWFLU2tOeFV5OWNjcHlFYkZaa0tCa3JHTzc3ZmFjZjFaWjJjcmRkQzBfMw?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "topic": "Evacuation and civil defence",
       "title": "𝗙𝗶𝗿𝗲 𝗦𝘁𝗮𝗿𝘁𝘀 𝗪𝗵𝗲𝗻 𝗔𝘁𝘁𝗲𝗻𝘁𝗶𝗼𝗻 𝗦𝘁𝗼𝗽𝘀 | 𝗕𝗲𝘄𝗮𝗿𝗲 𝗼𝗳 𝗨𝗻𝗮𝘁𝘁𝗲𝗻𝗱𝗲𝗱 𝗖𝗼𝗼𝗸𝗶𝗻𝗴 \n\nMeet the Flamions! These mischievous flame-like characters are here to show how a little distraction in the kitchen can lead to a fire. \n\nUnattended cooking is one of the top three causes of residential fires in Singapore. Stay fire-safe by observing the fire safety tips in the video. \n\nThis video is also available in other languages:\nChinese: https://youtu.be/dNXIaqzdsoA\nMalay: https://youtu.be/gzotMybQbek\nTamil: https://youtu.be/atce5DR0BY8\nHokkien: https://youtu.be/2Fjwqt-csBs\nCantonese: https://youtu.be/ySKT1ClnFC4\n\nRemember, fire safety is our collective responsibility. Let’s keep our homes and loved ones safe. - Facebook",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ3RzRlMExMVENUMDJRNzdEbTYzaDVrbkl0b3l5a2tOZ0RxeE5MWFFPNzlGZDFJaEh1djdBOVBnZEJQd3F5ZkNTWko4QUlvSDByTGJLTHJiR0FVT2szZTFaVkRkbzFaUl9MVnc3VmNCZV9mWGlKMExtYk5ZX2hMVWMtSjhOaFJQdGVteUNNNVJseTc2LTdDY0lmbURCaHlBWjBfT0RuTExOOWhQVXRjTDVBWnpKMEtheVRyOGV6WUM0Z2laYVpGa1RDTlhyQm5jY0YxRA?oc=5",
       "published": "Mon, 12 Oct 2026 07:00:00 GMT",
       "source": "Facebook"
-    },
-    {
-      "topic": "Evacuation and civil defence",
-      "title": "Several exercises on Gotland - Krisinformation.se",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWk5vdUQ5eHdlZERnSjlSOE5UUjczV2lmZTJNTG1RYnVfM1NlQXA1MVVkR2gtUTcwa2J1ZVF3RGV6VmhDMkJjSzRkMnhrYlRDc1lrTU1UaXduSExzbVJJNmFFam5yalNUTjlFNjJVVlJZSlAtSkFYOXJCNkV2eGdMZQ?oc=5",
-      "published": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "Krisinformation.se"
     },
     {
       "topic": "Airspace and aviation disruption",
@@ -286,6 +334,13 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVZlRLWUpzNFFXNmpIX2Y4ci1sZENCck5EVm9DM0ZLNl9ydGw4Ym1MRWFrTU9CSGlVb0c1VS1yNE85dVRHMmpJZ2xlZ3JHUXAwVTI0YzBWVGxvU0pBZndKUDN5OW1hZlZIMF9CWi1hQzdfUGZGUHFBRjZiY2J0em8?oc=5",
       "published": "Tue, 18 Aug 2026 07:00:00 GMT",
       "source": "OpsGroup"
+    },
+    {
+      "topic": "Airspace and aviation disruption",
+      "title": "UPDATED: Middle East airspace closures ground major airlines and disrupt flights worldwide - Airline Ratings",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYU95dGh3VHV6UDh3TFg1bjJ3UnlNMlYtSkNSbk9QZHMwckVnMWxGcXpVNHR6QXlSR1FYanZpZy0xNWRZOWszWlZ4ZkxkU3hHd0RtN2VPTEk4eHcycTROem1DSmJTVl84X0t2Y3o5bkRtdndyLVlIYm56TGNsVlhlcmlGRkNTT3FXbEdHZy1YUDF6R2RCdjhDQVdYLUl4U0tLWVk5ZTdsb1QtUXVHQ3IwNmtuUEpnTW50TDBVU09ZNld6cHBUaldTMDlUaERwNF9jOUVjbQ?oc=5",
+      "published": "Mon, 02 Mar 2026 08:00:00 GMT",
+      "source": "Airline Ratings"
     },
     {
       "topic": "Airspace and aviation disruption",
@@ -303,24 +358,17 @@
     },
     {
       "topic": "Airspace and aviation disruption",
-      "title": "WHEN AMERICA'S SKY STOPPED: FAA's Nationwide Grounding Exposes Vulnerabilities in US Air Traffic Control - FL360aero",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd2lhZDFoUU1lQlBIdnU0OFRSWWJCVDdEZ3NOMXNUazVSQkRnaXltcnhlbFQ1dVJHejctRlFIWUtwUWJVdVJ1RmdMTS1fa3NGRHp2UGluNmxySjNJSm1fSW96UW41emdoQllvVGl0QUNFbTlnSFJBUmdpNmZEeWxIa1c4QjVmYzdaeGQ2UUROeXpEOGc0TmUxSXd2bFNqbWpqMmdXa21KbFktVUwtd0hhdUtZTWliZzV2dTdGdjQ3aUVmcEZ3UnpnUm1mRk1oaU9tdTJV?oc=5",
-      "published": "Sat, 14 Nov 2026 08:00:00 GMT",
-      "source": "FL360aero"
+      "title": "Airport in Texas closed after Mexican drone breaches US airspace - Sky News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVpjaF9ZWFU1ZE4ta3BUa1BZTlowWUZva3FpUUk1YVFHN0p0U1YtY3VTQWlYaW5XUWVROVlLVjVxY3kyaEVzY0xMdVBSZXFzV3RlOWY5bDZhUVNIS1oyVTMyN2JqQklXc2NwMVFDTWFFS3ExUnlVbnMyNGh5M1RoV2REYktwTUdzWE15UUE5WG03RGs?oc=5",
+      "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+      "source": "Sky News"
     },
     {
       "topic": "Airspace and aviation disruption",
-      "title": "FAA grounded flights nationwide. Here’s the last time it happened and why - Cleveland.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkdmQTVnY2lPVFdEVFVpSFNJaUx2N1F3TW54M1JpanJEcHpESXpUdnNweVBvdWt3T3hfQU5GSFdIVHFhYk1TSU4yTFNBNGlvajFvRFhQUU0ybmRZNHlDMm1fdEp2b3ZseDJ1LTQwZWlTYWpXZXZTOEwycTZmNWYwbl84SmhmUU1zNXVGd3hQU2F0VDV4MHNRNksySE11VUJPYzFINTRfLUZVRFlCVi1SVnNqSlM0QdIBygFBVV95cUxPQUgyTlZVWW5vZldzUXBSXzVFek9EZ24tSWlBYTl4bW5CdXYzN1VINXh4U3BBSWlHV2NlWlNDOExwbU9YVURKUFZIUzVXZDFaclFMQ0pvLUdiRFF2cE1QbFplRHVuaGkyRXo4Rnk4WWQ2TGFGVTVCYU9NRmFTVXdIQTFXckFvWXFRQUpYZVpkdHlQeWdHOWRnMk1TQ0gyaENoUnhKOHBORE9SSS1YbmpGWkZLcHF0RHRlWC1SbVV4RklNSzB6TkttOVpR?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "source": "Cleveland.com"
-    },
-    {
-      "topic": "Airspace and aviation disruption",
-      "title": "Qatar Airways suspends Riyadh, Dammam flights as Saudi airport closure extended - Gulf News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmtPT0pvQVNJeUpkQlc0Sl9Femh0bVdWeno2YW5oWDdIeGlGb1R5dnZobF84RWhsSVFucVZqMF9iOENZU21KRGtRcEFERjZ2YVRoMUNMYUVTb18ySldZOVhEWXpmdnRHSkUzUTU3aGFpaUhmNXd2eS1CZkFSLWdmZEtaVmxKbFhpQy0zN1Z4aVU2REVUZGR6Q2JtZUZoYk9YUzJDV3hxaHdrOTNLX185UWNOMVRsYXFyVDdweUg2N3V6cTBoSFNDbtIB2wFBVV95cUxPOVQwWFZiZ3FMOTRodkZaOEZCb2tmdm53MU5uVTgtcDh5MWwwczZSdndVaXA0UmtIQjBPM1ptbEIybUFYbjBDWG4wY2Q4cDdiYXlsTlUyVmdDd3lFN1FoX2NrOTBzX1dfclIzdERpWklJNERWWEZydTlrdTIyQ09xQWhZTGZuV0plRS04V2lkQkNTcC1JVFBjcTcxSXUycWo3M2dYSlIzRFhpN1NHT1ZEWUlMU1pBdlhCMzF2X3Nfd3RlNTF5TC1OSTN3V2ZzN29YMmVzVk1SZzhldzA?oc=5",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "source": "Gulf News"
+      "title": "Iran impact: These airlines have cut or adjusted Middle East flights - Aerospace Global News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm5BZi13aFFkUURfNDBacVpyX0RaUlR4MFRsV3pzbFV3WnFDV0ViLUVYYVlacE1YWUJZR0FCTjhtY3RqdE1seXlpa09DeFZoYUFMLTR5UGE3NGtsRkQ3UF93LU5VYUxnX243Y3pPMy1SQ2Nra3pIc3dmSE13S0l2RFVnTUl1MDJfOWc?oc=5",
+      "published": "Fri, 27 Feb 2026 08:00:00 GMT",
+      "source": "Aerospace Global News"
     },
     {
       "topic": "Critical infrastructure",
@@ -363,6 +411,48 @@
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT3g2SkxVVktLM1BwRl9HRkhwTjE0QThOVVI3bXZZNUV3NDhsYWdQVFR2VDZvUTlRczJlYWt2b2ZFMEtvcFJfcFBsclVwSDdtV01YaGR1QQ?oc=5",
       "published": "Mon, 16 Nov 2026 08:00:00 GMT",
       "source": "DIGIT.FYI"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Britain advises against travel to Middle Eastern countries - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUJzWjZtM1Z3WTRRTC16aFNvcnlrLXpzWG9POXJfVnpLRld2VGU5VVFFTElZWVQzbTN3bFRRdnhCaVdXUXJpWU50OHRPQmtzTVREOElVdENPMmNpOWh4V25xcFRsTEJnaVhJSzBETzRkRFFzZFJQUHVVOEZ0NzhqdWpqanlSb3pmcTc0SmljZ0V4czNGUUx4cmlWbHhoT0tGTGd0YzZKOExzSXJhMkE1RkVZWjAtdXZQX3c?oc=5",
+      "published": "Sat, 02 Jan 2027 00:33:58 GMT",
+      "source": "Reuters"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Iran war: US issues ‘Do not travel’ warnings, UK tightens advice - Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjA0UVdrOWZlWkZVdEZiY1ZZbU9YQV9UbHlnN0RHZU4waE5nNUc4dUxFam5VNU1uMkFLWFdnVmhXMjMteEZKM1FpSUlEcF9oM2oya0NwTElybi1vei1pYXRxNHlJc1dGYjdLWF81NHd2NjlPMGc3NmIxYUNYU1otODY5Uk8td0FTd09zYi16bmdUN0lqcGU4eENodG8zUlBMVzNfTFNqVdIBugFBVV95cUxNNTVCLXNSTWNibWM5aVpsTVNBSy1XbWIyOE51NXZWT3l4LW5XTWI3TzhQa2FNakhNNElTMEFkaU5LTVkySFVzcEVIZWxWQWg0SXJlSmhsRUpKbVNuQ0lmWE1wSjFBazl0c0pnemRkMkx4S1FLcTgxREx0NmQxRFVMTUM3MDRMM3pYckRSOHpLak85dHFQQm5sZ0Z1bTd0WDVqUWNtWGNOeEFRT0pBWkRNX1R0WFBxVFdaSVE?oc=5",
+      "published": "Sat, 02 Jan 2027 02:27:47 GMT",
+      "source": "Gulf News"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Thailand travel advice - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKTUZFYVFJUnlNeTF3NnlJc25LRlMzd1pBVkJpSU9yUmRMdmRJd21Ta2tQeTA2Y0t0WWhzekp6RjFVZVR0cVF5YkpWUmNnRTRvb0JKYm9leW8zZnFMdkE?oc=5",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "source": "GOV.UK"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Travel Advisory: United Arab Emirates - https://ae.usembassy.gov/",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLSlY3NTZTc0FDTGJrQ0lXOHlybnYzU2pMdzlIaUJyb2RSUjNyLXVFRWxhR2p1dmQwcG9fYnA1ZENzSWJ4aV9uWFZYMVNnOXZ0Yk4yVDdoMUZ1ZF9zanZNM2lYNXVuZExhV3ZuNmlfS2FLZw?oc=5",
+      "published": "Sat, 02 Jan 2027 00:22:18 GMT",
+      "source": "https://ae.usembassy.gov/"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Travel Advisory: Qatar – January 1, 2027 - U.S. Embassy Doha – Qatar (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43ZGZFeDBNa1pkdGVSZTJaYUQzcUo0ek1xU2NDNlhxRlE1NmdCdHE4RmV1bUs2ZE1uWGlBd0tVNWIyVUVUc3kzYzFVMzk3UV8tR0N1akZVXzNLa00?oc=5",
+      "published": "Sat, 02 Jan 2027 01:47:26 GMT",
+      "source": "U.S. Embassy Doha – Qatar (.gov)"
+    },
+    {
+      "topic": "Official travel and safety advisories",
+      "title": "Laos travel advice - GOV.UK",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yakdmeXM4M0h4Z0dzSi1ULWV3SWxpLUxFZlo2eGxNcDBGZnRwOHJGQVhaY19Ebk0zcGlXVl94VC1NaXlHcElTd2tfSW9oYXpLWkYtV3Z0ci0?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "GOV.UK"
     }
   ]
 }

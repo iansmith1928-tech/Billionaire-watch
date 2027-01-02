@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:44:05.540416+00:00",
+  "updated": "2027-01-02T12:37:17.640912+00:00",
   "notice": "Headlines are collected from Google News RSS. They are not independently verified.",
   "articles": [
     {
@@ -8,6 +8,13 @@
       "title": "Billionaires gather on Caribbean island for £390bn New Year’s Eve party - The Independent",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2NWOUJTdGpIaUtFazdSSVNLNTBOZndpY3dZMDB1N2lmTEI4ajFSdDdDWjRHdXh5V2dZdWpDanE0ZTFyeUpDSTZfWWQ3WGVMUDkyNjhFRWNEd3NPWnphY1VRakJOSnJYekQ3bGd0cFE3OGJnUFJMVi1kMG5TRW5UNEZqQUNFTk1MU2pYOGF4RUVBczNlTVc1RUxiYWtTQWN6RWtBbDEyMHdObU5kcVNfbFIwd21UTFNE?oc=5",
       "published": "Fri, 01 Jan 2027 19:55:00 GMT"
+    },
+    {
+      "category": "general",
+      "topic": "billionaire news",
+      "title": "94-year-old billionaire from tiny African kingdom enters 2027 worth more than Warner Music, richer than Richard Branson and George Soros combined - Business Insider Africa",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX3dMc3RieVJzS0FrYjFqdlMzREEtVTJGcVJrMGhuSUh5azFEdWVSaHplWEJTQWJ1QkZwTDJRY0pMLVdDOVAtUk5TOXNiMmlBOWVQTVZDUHdVYzl6SFBmdHBpZ1JIZEhRQS1pM0M3dVUtQjZvejM4WGxrRzFIcHM0SVpGYUl6dTlqN00wTWRNQjNzc0NGME50dW90SEViQjA4bEhoYnlzOGhCSXFwTmxSelJLU0kzQy15djE3Ty1MOXp2M0ZXaUpqWnQ0WGNxN0s2OEUtRS1FNHc?oc=5",
+      "published": "Fri, 01 Jan 2027 12:41:21 GMT"
     },
     {
       "category": "general",
@@ -26,16 +33,9 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "94-year-old billionaire from tiny African kingdom enters 2027 worth more than Warner Music, richer than Richard Branson and George Soros combined - Business Insider Africa",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX3dMc3RieVJzS0FrYjFqdlMzREEtVTJGcVJrMGhuSUh5azFEdWVSaHplWEJTQWJ1QkZwTDJRY0pMLVdDOVAtUk5TOXNiMmlBOWVQTVZDUHdVYzl6SFBmdHBpZ1JIZEhRQS1pM0M3dVUtQjZvejM4WGxrRzFIcHM0SVpGYUl6dTlqN00wTWRNQjNzc0NGME50dW90SEViQjA4bEhoYnlzOGhCSXFwTmxSelJLU0kzQy15djE3Ty1MOXp2M0ZXaUpqWnQ0WGNxN0s2OEUtRS1FNHc?oc=5",
-      "published": "Fri, 01 Jan 2027 12:41:21 GMT"
-    },
-    {
-      "category": "general",
-      "topic": "billionaire news",
-      "title": "The World’s Richest Got Richer for a Fourth Straight Year in 2026 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVpBWm1yS1JzRGkzbHdyNkdVN1V4VTVhdWREUkN3VDFTZnVrbGpndVdITHU2MkJnUVBnQWt4TjNqNkF2eWdTdEpRLXVhUk56a2tYRU5sNDZnTWdWLWRjRDUxX2dWS0lHdmRCWnVfLUxOWnhUX0ZES1F6Y0pZbmJ2U3FxWUZuSWp5bTZLX3JDWDExMnZQSHVBRTRZRGJhRUw4aEF0UjQzU0lOYWFtVGNianJxRk9jSWhoWkJVZTMyRUttT2RJ?oc=5",
-      "published": "Thu, 31 Dec 2026 12:00:24 GMT"
+      "title": "Taiwan Billionaire Founder Cheng of Delta Electronics Dies - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdDN0eTZjNl9aMDlaT1pxbmw2Q2FIblNWT2NyLWNKTFc2V005eElNa2RsdnpIUmZyN25DdU51OVBaamJMS1g1NnVtcnM4QmN1V2pJaEFQWUhxUEgzV1ZXemx5c19NWHFOMzRXNFVCcWRDVU5sUTNUYl84ZmNqaUY3Ml9BbUpHblR4bTk3V2FfR3NqNTlvLUVfR2JyY2IzQzNrWDVBUko1Y3NlMi00WHc?oc=5",
+      "published": "Thu, 31 Dec 2026 08:49:12 GMT"
     },
     {
       "category": "general",
@@ -47,9 +47,9 @@
     {
       "category": "general",
       "topic": "billionaire news",
-      "title": "Celebrity billionaire's shock rugby links revealed – he explains why he hasn't bought a club - Ruck.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjZ0NWk2V3JWb1psTkc4VTBjdm9wQzRzRUF4QkRrbVY0RS1kTmlVQkQtOWdrdDBSUlFqQTh5RlVJMDF2SElMZTN4dFI0OWdKcjd1bEtSNU9PeEozNHJxcU1mN0dTN1U2ZE9ueFFaU0pfS0R5aUZyYi1ramp6MGRNRFdPR2pHSF9NaWh0THJ6NWl5QjR5NkJFeG1FdDZWcjVNbDVQS2wta0h1VFBDS3FtUUlic1JiektXTDBMRS1DNA?oc=5",
-      "published": "Wed, 30 Dec 2026 13:58:00 GMT"
+      "title": "Suspended Wolves chief pictured alongside Saudi billionaire at Derby County - Express and Star",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQWUtTl9xRzkxWURjTlkwYTRyU1JBY1JmTVZMdzg2N2NyYkJSeVB4Mi1qY1N5MEloY0JCZ0xoaEgzNXpQd203VU8wQ2hjMUpCWjY0UWVVTzdwS0M5YUNUMFR4VXhRX3dsTk91ZXdfOU84MXc4N3Uzcms1YjJLcHRTS1lQcFNpTFVjY0dhaTVaU1BXLTVTYXV1TFd1V1hKTDJIeExqeldBX0dmUGduWlhjUDZ1S2R0QjhBeFktWlhqUFp5RGtGcFNwYjFIeG8zQTdGSFN6Q20xMmEzMHhreHR3bjVsOUNBRHYz?oc=5",
+      "published": "Sat, 02 Jan 2027 06:30:00 GMT"
     },
     {
       "category": "general",
@@ -61,16 +61,23 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "Crypto Fortunes Account for 29 Percent of Top 10 Finance Billionaire Wealth - CEOWORLD magazine",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVlMzX3AweU56aUlkN0dFZFdoaHZCQVRrdVh5YXVUUXBtTFdPbF9WY0JMTGRpRlA1TEwyaE5xZlZPV3RJUV9waVI2NHMzSkdaRzZQYTcyRlNJV1VBMVVMS0F0c3hwQl9yRzRTYzFuSmJxcWNSNTVnVnJzUUFGcUZ0cktMYjZ2N09fVHBmdmNpdm4xV3FVaFdjeVlneVIyVERkYW5mTjdXQk5ZcU1m?oc=5",
-      "published": "Tue, 29 Dec 2026 13:40:37 GMT"
+      "title": "Billionaires Index - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUa1lZWm1DSjJFUXdYU1lIQjNoNS1MQlNfU0F4elNZRkZpMmxlcFdPV2lrUzZVT0NGX3dNX3RFYWUwOXRuSHcxSDJiTk9WcWk4?oc=5",
+      "published": "Thu, 31 Dec 2026 21:32:51 GMT"
     },
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "Billionaires no longer dream of yachts and planes: the wealthy are investing record sums in extending life - Українські Національні Новини (УНН)",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTFNR2Q4NV9tSndwNElyVGlJTVZGSkV6bDgxXzRqbGJkQjV2bkZwUHozNGhuUjEzajd3Vl83X3FDUjJQY0pkaHhYcFlVOWhuSmJyVlY0cGtjSDRrcHFRNzBZZkEyQ3YwRU9PNW1TX0FhM1cycXpUZlZLUkhLRDdMOEgtSHJDWGNhUGtWYVctVTNwR1ptRUlQVWpKakp3dDNhSS1tQ3gtU2kybmd2OUNOd1FoZXRLM0NhMTRoeF9BRmdrQUF0SDk40gHGAUFVX3lxTE9CdEowbURuRmY4c0NzMTkzd0hxdXJ5enVwb0RHaW5WcmFtZ3A3d2RpZHcyU2ZkaFNCYmZCcnVfeUVSVWNiQUJ1YnR0bk1oWWpYajNsVmJqRzM0ZTR6T3pCLUNFSGpxSlhiSEVsNmdhX1BIQ2Jpajd6MkJKcTd1bFo4Zm80bkNSdGtnNElFaXpyVTZ1WUdIVURXZUNBYWtiakIway1pVGZwTUZUd200Y0otNDZEYnlNTENSd08zS2VWcy0weWxaZw?oc=5",
-      "published": "Sat, 02 Jan 2027 04:36:19 GMT"
+      "title": "Egypt’s Samih Sawiris replaces Nigeria’s Femi Otedola as Africa’s poorest billionaire entering 2027 - Business Insider Africa",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFlLTjE2RnN6SlpyaEJWdU03aVZMaDlhYjJoNUU0dmxaVklVa01Lc0RZWnFiQ0JienRRSDNwVkpDVXg3ck03d1JLNHJyMzNGbWpVNW9xeFl1RTNjUm0zU29UYlU3Q053YXJkRlFtNVdTWHRPNGFMb3A4dzJpRGs4dGM0Z1c4T3ZTSWEzY05La0xvWnJQLURWekxHa2RIRC1sWEdjQVczOVN2OUpJRjVxNVlRRnd5ZloyYmpob2lYSnYyczJsSlRoQkJuTUdHTHJDOHZ2aW93?oc=5",
+      "published": "Sat, 02 Jan 2027 10:13:33 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
+      "title": "Crypto Fortunes Account for 29 Percent of Top 10 Finance Billionaire Wealth - CEOWORLD magazine",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVlMzX3AweU56aUlkN0dFZFdoaHZCQVRrdVh5YXVUUXBtTFdPbF9WY0JMTGRpRlA1TEwyaE5xZlZPV3RJUV9waVI2NHMzSkdaRzZQYTcyRlNJV1VBMVVMS0F0c3hwQl9yRzRTYzFuSmJxcWNSNTVnVnJzUUFGcUZ0cktMYjZ2N09fVHBmdmNpdm4xV3FVaFdjeVlneVIyVERkYW5mTjdXQk5ZcU1m?oc=5",
+      "published": "Tue, 29 Dec 2026 13:40:37 GMT"
     },
     {
       "category": "wealth",
@@ -89,6 +96,13 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
+      "title": "Billionaires Name the Main Sources of Wealth for the Next 15 Years - Наша Ніва",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WTmI0VEJ6aDY0REFxRmdhWF9CeS1nZzNXY1YzUTlMS3J4ckF3b2NVODctM1pobTI2VXNYWS1GWVBOZWNfSnfSAUtBVV95cUxQVlRNRXc2ckFzSVBXVEM2RndoczNOMGJKZF9jdjNBT2dubllCSHdCektzcnRQN3F3czIwNzYzbGVlY2Z0X2h4Unk3R1E?oc=5",
+      "published": "Sat, 02 Jan 2027 03:50:08 GMT"
+    },
+    {
+      "category": "wealth",
+      "topic": "billionaire wealth",
       "title": "California billionaire tax defeated as oligarchs secure constitutional ban on future wealth taxes - World Socialist Web Site",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWnpqSFNGWF9xLWJzTm9iUjJxeWV6N0p2UWNPNU96Wm9RU296ZnNBOFE3dWZsdlBINXItUzJDZ1F1YjFsYWtrX2xRelg0VXJIbFU0bTVNUUZBbHZ2bS1YOGE0MV9TYWly?oc=5",
       "published": "Mon, 28 Dec 2026 04:49:55 GMT"
@@ -96,16 +110,9 @@
     {
       "category": "wealth",
       "topic": "billionaire wealth",
-      "title": "Britain loses over half its billionaire wealth in two years - City AM",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmtWOXpMYllzcGZ1Y3NQTFpMbEVZS0FkX21TT1d2bWg3RHFjUWViUHU5WHFvVXYzQXpwTGItbWRlT25mM0pwMzdtNUt3bmpzQUt4TDFrYUowM2NsVHhzeUY3Zk50dlJfR1Nacld1MmVqN2IweUNXY1A4cnVKWXB2Z3dHQ1U1SDFhekJF?oc=5",
-      "published": "Mon, 05 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "category": "wealth",
-      "topic": "billionaire wealth",
-      "title": "Global billionaire wealth reaches record $19.7 trillion, UBS report finds - Channel Eye",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa2l4YUZyUWliZWQzMW5ydnlwYUd1cXVsWWRpa3hOc2hVSDdFOWEtc0xaUU1veTZnazlLbkhMSGZqTW1OZXQ5a2diYV9tTk13TnR6Z1BETl96OFRiOFVKY2Fra0V3ZEtaQjRxMlE4dGZQRzlMRUVUZEtoWkJIMF9VMkNzTFRlMkt6OGRWQmxTN21wMktkMl9RZ01hS1ViQQ?oc=5",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+      "title": "Billionaires no longer dream of yachts and planes: the wealthy are investing record sums in extending life - Українські Національні Новини (УНН)",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTFNR2Q4NV9tSndwNElyVGlJTVZGSkV6bDgxXzRqbGJkQjV2bkZwUHozNGhuUjEzajd3Vl83X3FDUjJQY0pkaHhYcFlVOWhuSmJyVlY0cGtjSDRrcHFRNzBZZkEyQ3YwRU9PNW1TX0FhM1cycXpUZlZLUkhLRDdMOEgtSHJDWGNhUGtWYVctVTNwR1ptRUlQVWpKakp3dDNhSS1tQ3gtU2kybmd2OUNOd1FoZXRLM0NhMTRoeF9BRmdrQUF0SDk40gHGAUFVX3lxTE9CdEowbURuRmY4c0NzMTkzd0hxdXJ5enVwb0RHaW5WcmFtZ3A3d2RpZHcyU2ZkaFNCYmZCcnVfeUVSVWNiQUJ1YnR0bk1oWWpYajNsVmJqRzM0ZTR6T3pCLUNFSGpxSlhiSEVsNmdhX1BIQ2Jpajd6MkJKcTd1bFo4Zm80bkNSdGtnNElFaXpyVTZ1WUdIVURXZUNBYWtiakIway1pVGZwTUZUd200Y0otNDZEYnlNTENSd08zS2VWcy0weWxaZw?oc=5",
+      "published": "Sat, 02 Jan 2027 04:36:19 GMT"
     },
     {
       "category": "influence",
@@ -194,16 +201,16 @@
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "College dropout turned tech billionaire Michael Dell named best CEO of 2026 - VnExpress International",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFRpLWt6Z29kdW8xTmhvbUpud2h1V1BVbGNwUFUxTkRTU0ZhUzNNbEJXejh5bFFJNFRxUHFKV01VcTd1QXhkSG13bExoRGhBSHlVSkVyNUs5WVJpYi0wV0dYR0UxdU1pX2tURFBETm8zQ013V3J1Mkh3N1V5dmxUMGw3V3JJR3k1UWl0YWxfLWJLREFkNmk5NUdNdGRQZHhDMFV6UlRzZ1VscDAxWHR5ZkNFYw?oc=5",
-      "published": "Fri, 01 Jan 2027 00:19:52 GMT"
+      "title": "From Cargill to Google: Companies That Created Most Billionaires - Sada Elbalad English",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2hyR3ZXWEtKaElaZF9tYjFmQ2xTaloweXlURElGNDRkaFUySWxHV000SDBNckpSSmwwVTJiZkp6bGUtNHB6WVo4bERBSGdsVVhNcmhzdmZXZTVWVU5uT1V6ZXJ1cUpCM0Z4UlZxZm9QX1dKdWJNaW5KbU43OEh2MEIyY1JJcHM?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "technology",
       "topic": "billionaire technology companies",
-      "title": "From Cargill to Google: Companies That Created Most Billionaires - Sada Elbalad English",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2hyR3ZXWEtKaElaZF9tYjFmQ2xTaloweXlURElGNDRkaFUySWxHV000SDBNckpSSmwwVTJiZkp6bGUtNHB6WVo4bERBSGdsVVhNcmhzdmZXZTVWVU5uT1V6ZXJ1cUpCM0Z4UlZxZm9QX1dKdWJNaW5KbU43OEh2MEIyY1JJcHM?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+      "title": "College dropout turned tech billionaire Michael Dell named best CEO of 2026 - VnExpress International",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFRpLWt6Z29kdW8xTmhvbUpud2h1V1BVbGNwUFUxTkRTU0ZhUzNNbEJXejh5bFFJNFRxUHFKV01VcTd1QXhkSG13bExoRGhBSHlVSkVyNUs5WVJpYi0wV0dYR0UxdU1pX2tURFBETm8zQ013V3J1Mkh3N1V5dmxUMGw3V3JJR3k1UWl0YWxfLWJLREFkNmk5NUdNdGRQZHhDMFV6UlRzZ1VscDAxWHR5ZkNFYw?oc=5",
+      "published": "Fri, 01 Jan 2027 00:19:52 GMT"
     },
     {
       "category": "technology",
